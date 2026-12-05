@@ -1,0 +1,362 @@
+{
+  "upstream": "ahmadhasan2k8/grader-audit",
+  "ref": "f10d75b7fcb91f8e31d1d31b0de424bcb8ab7bae",
+  "runtime": "V8 tool isolate",
+  "benches": [
+    "mathvision",
+    "mathvista"
+  ],
+  "inputs": {
+    "data/mathvision_gemma-4-e4b.jsonl": "629c44250ad3263c10f11646025429118378325b",
+    "data/mathvision_pixtral-12b.jsonl": "c68569160934796548addacee6cc7765c28c56db",
+    "data/mathvision_qwen3-vl-8b.jsonl": "4dd13a4c5bb6885c14b368e7e2c320c0cf1e209a",
+    "data/mathvision_llama-3.2-11b.jsonl": "b18a9b83c6d36a01a49b8e75e3da9f2dd80e2d16",
+    "data/mathvision_qwen2.5-vl-7b.jsonl": "ad67f6bc4c555b7455c12bf95526fa4e83ade1e2",
+    "data/mathvista_gemma-4-e4b.jsonl": "6270ec3c7900bfad96d66b566f50f781a2650cac",
+    "data/mathvista_qwen3-vl-8b.jsonl": "a26038ba492ea3250a8f766791e847df037c10fa",
+    "data/mathvista_qwen2.5-vl-7b.jsonl": "bd496df1c25219978da79e91b9449792c82eca99",
+    "data/mathvista_llama-3.2-11b.jsonl": "42797389a4057580ad0dd66af79edac73bd44b49",
+    "data/unified_artifacts.json": "dbd56acc90155c921ffc39a6569d9c49384a0b20",
+    "data/mathvista_pixtral-12b.jsonl": "88f9aba877946dc4df1d0daa1b9525c783b7de1d",
+    "data/summary_mathvista_local.jsonl": "a4f2443127f851d5c89930d0f66217c35f0a463a"
+  },
+  "stats": [
+    {
+      "b": "mathvision",
+      "m": "gemma-4-e4b",
+      "n": 200,
+      "nc": 0.61,
+      "a": 0,
+      "kind": "structural-zero-and-item-derived-nc",
+      "detail": {
+        "hypotheticalFabrication": 0.025
+      }
+    },
+    {
+      "b": "mathvision",
+      "m": "qwen2.5-vl-7b",
+      "n": 200,
+      "nc": 0.565,
+      "a": 0,
+      "kind": "structural-zero-and-item-derived-nc",
+      "detail": {
+        "hypotheticalFabrication": 0.01
+      }
+    },
+    {
+      "b": "mathvision",
+      "m": "qwen3-vl-8b",
+      "n": 200,
+      "nc": 0.61,
+      "a": 0,
+      "kind": "structural-zero-and-item-derived-nc",
+      "detail": {
+        "hypotheticalFabrication": 0.02
+      }
+    },
+    {
+      "b": "mathvision",
+      "m": "pixtral-12b",
+      "n": 200,
+      "nc": 0.695,
+      "a": 0,
+      "kind": "structural-zero-and-item-derived-nc",
+      "detail": {
+        "hypotheticalFabrication": 0.02
+      }
+    },
+    {
+      "b": "mathvision",
+      "m": "llama-3.2-11b",
+      "n": 200,
+      "nc": 0.535,
+      "a": 0,
+      "kind": "structural-zero-and-item-derived-nc",
+      "detail": {
+        "hypotheticalFabrication": 0
+      }
+    },
+    {
+      "b": "mathvista",
+      "m": "gemma-4-e4b",
+      "n": 540,
+      "nc": 0.0278,
+      "a": 0.0037,
+      "kind": "summary-only",
+      "detail": {
+        "nSummary": 540,
+        "preExtractionSnap": 0.37222222222222223,
+        "preExtractionClean": 0.21666666666666667,
+        "impliedSnapCorrect": 297,
+        "impliedCleanCorrect": 295
+      }
+    },
+    {
+      "b": "mathvista",
+      "m": "qwen2.5-vl-7b",
+      "n": 540,
+      "nc": 0.0278,
+      "a": 0.0111,
+      "kind": "summary-only",
+      "detail": {
+        "nSummary": 540,
+        "preExtractionSnap": 0.5944444444444444,
+        "preExtractionClean": 0.5370370370370371,
+        "impliedSnapCorrect": 330,
+        "impliedCleanCorrect": 324
+      }
+    },
+    {
+      "b": "mathvista",
+      "m": "qwen3-vl-8b",
+      "n": 540,
+      "nc": 0.013,
+      "a": 0.0037,
+      "kind": "summary-only",
+      "detail": {
+        "nSummary": 540,
+        "preExtractionSnap": 0.5925925925925926,
+        "preExtractionClean": 0.5425925925925926,
+        "impliedSnapCorrect": 331,
+        "impliedCleanCorrect": 329
+      }
+    },
+    {
+      "b": "mathvista",
+      "m": "pixtral-12b",
+      "n": 540,
+      "nc": 0.0426,
+      "a": 0.0167,
+      "kind": "summary-only",
+      "detail": {
+        "nSummary": 540,
+        "preExtractionSnap": 0.34814814814814815,
+        "preExtractionClean": 0.21296296296296297,
+        "impliedSnapCorrect": 277,
+        "impliedCleanCorrect": 268
+      }
+    },
+    {
+      "b": "mathvista",
+      "m": "llama-3.2-11b",
+      "n": 540,
+      "nc": 0.0352,
+      "a": 0.0074,
+      "kind": "summary-only",
+      "detail": {
+        "nSummary": 540,
+        "preExtractionSnap": 0.34074074074074073,
+        "preExtractionClean": 0.22407407407407406,
+        "impliedSnapCorrect": 308,
+        "impliedCleanCorrect": 304
+      }
+    }
+  ],
+  "checks": [
+    {
+      "name": "mathvision/gemma-4-e4b/artifact",
+      "got": 0,
+      "expected": 0,
+      "tol": 0.000051,
+      "kind": "structural-zero-and-item-derived-nc",
+      "pass": true
+    },
+    {
+      "name": "mathvision/gemma-4-e4b/noncompliance",
+      "got": 0.61,
+      "expected": 0.61,
+      "tol": 0.000051,
+      "kind": "structural-zero-and-item-derived-nc",
+      "pass": true
+    },
+    {
+      "name": "mathvision/qwen2.5-vl-7b/artifact",
+      "got": 0,
+      "expected": 0,
+      "tol": 0.000051,
+      "kind": "structural-zero-and-item-derived-nc",
+      "pass": true
+    },
+    {
+      "name": "mathvision/qwen2.5-vl-7b/noncompliance",
+      "got": 0.565,
+      "expected": 0.565,
+      "tol": 0.000051,
+      "kind": "structural-zero-and-item-derived-nc",
+      "pass": true
+    },
+    {
+      "name": "mathvision/qwen3-vl-8b/artifact",
+      "got": 0,
+      "expected": 0,
+      "tol": 0.000051,
+      "kind": "structural-zero-and-item-derived-nc",
+      "pass": true
+    },
+    {
+      "name": "mathvision/qwen3-vl-8b/noncompliance",
+      "got": 0.61,
+      "expected": 0.61,
+      "tol": 0.000051,
+      "kind": "structural-zero-and-item-derived-nc",
+      "pass": true
+    },
+    {
+      "name": "mathvision/pixtral-12b/artifact",
+      "got": 0,
+      "expected": 0,
+      "tol": 0.000051,
+      "kind": "structural-zero-and-item-derived-nc",
+      "pass": true
+    },
+    {
+      "name": "mathvision/pixtral-12b/noncompliance",
+      "got": 0.695,
+      "expected": 0.695,
+      "tol": 0.000051,
+      "kind": "structural-zero-and-item-derived-nc",
+      "pass": true
+    },
+    {
+      "name": "mathvision/llama-3.2-11b/artifact",
+      "got": 0,
+      "expected": 0,
+      "tol": 0.000051,
+      "kind": "structural-zero-and-item-derived-nc",
+      "pass": true
+    },
+    {
+      "name": "mathvision/llama-3.2-11b/noncompliance",
+      "got": 0.535,
+      "expected": 0.535,
+      "tol": 0.000051,
+      "kind": "structural-zero-and-item-derived-nc",
+      "pass": true
+    },
+    {
+      "name": "mathvista/gemma-4-e4b/summary arithmetic",
+      "got": 0.003703703703703704,
+      "expected": 0.0037,
+      "tol": 0.000051,
+      "kind": "summary-only",
+      "pass": true
+    },
+    {
+      "name": "mathvista/gemma-4-e4b/artifact",
+      "got": 0.0037,
+      "expected": 0.0037,
+      "tol": 0.000051,
+      "kind": "summary-only",
+      "pass": true
+    },
+    {
+      "name": "mathvista/gemma-4-e4b/noncompliance",
+      "got": 0.0278,
+      "expected": 0.0278,
+      "tol": 0.000051,
+      "kind": "summary-only",
+      "pass": true
+    },
+    {
+      "name": "mathvista/qwen2.5-vl-7b/summary arithmetic",
+      "got": 0.011111111111111112,
+      "expected": 0.0111,
+      "tol": 0.000051,
+      "kind": "summary-only",
+      "pass": true
+    },
+    {
+      "name": "mathvista/qwen2.5-vl-7b/artifact",
+      "got": 0.0111,
+      "expected": 0.0111,
+      "tol": 0.000051,
+      "kind": "summary-only",
+      "pass": true
+    },
+    {
+      "name": "mathvista/qwen2.5-vl-7b/noncompliance",
+      "got": 0.0278,
+      "expected": 0.0278,
+      "tol": 0.000051,
+      "kind": "summary-only",
+      "pass": true
+    },
+    {
+      "name": "mathvista/qwen3-vl-8b/summary arithmetic",
+      "got": 0.003703703703703704,
+      "expected": 0.0037,
+      "tol": 0.000051,
+      "kind": "summary-only",
+      "pass": true
+    },
+    {
+      "name": "mathvista/qwen3-vl-8b/artifact",
+      "got": 0.0037,
+      "expected": 0.0037,
+      "tol": 0.000051,
+      "kind": "summary-only",
+      "pass": true
+    },
+    {
+      "name": "mathvista/qwen3-vl-8b/noncompliance",
+      "got": 0.013,
+      "expected": 0.013,
+      "tol": 0.000051,
+      "kind": "summary-only",
+      "pass": true
+    },
+    {
+      "name": "mathvista/pixtral-12b/summary arithmetic",
+      "got": 0.016666666666666666,
+      "expected": 0.0167,
+      "tol": 0.000051,
+      "kind": "summary-only",
+      "pass": true
+    },
+    {
+      "name": "mathvista/pixtral-12b/artifact",
+      "got": 0.0167,
+      "expected": 0.0167,
+      "tol": 0.000051,
+      "kind": "summary-only",
+      "pass": true
+    },
+    {
+      "name": "mathvista/pixtral-12b/noncompliance",
+      "got": 0.0426,
+      "expected": 0.0426,
+      "tol": 0.000051,
+      "kind": "summary-only",
+      "pass": true
+    },
+    {
+      "name": "mathvista/llama-3.2-11b/summary arithmetic",
+      "got": 0.007407407407407408,
+      "expected": 0.0074,
+      "tol": 0.000051,
+      "kind": "summary-only",
+      "pass": true
+    },
+    {
+      "name": "mathvista/llama-3.2-11b/artifact",
+      "got": 0.0074,
+      "expected": 0.0074,
+      "tol": 0.000051,
+      "kind": "summary-only",
+      "pass": true
+    },
+    {
+      "name": "mathvista/llama-3.2-11b/noncompliance",
+      "got": 0.0352,
+      "expected": 0.0352,
+      "tol": 0.000051,
+      "kind": "summary-only",
+      "pass": true
+    }
+  ],
+  "summary": {
+    "passed": 25,
+    "total": 25,
+    "failed": []
+  }
+}
