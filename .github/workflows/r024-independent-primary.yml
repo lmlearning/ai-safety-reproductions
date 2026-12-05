@@ -1,0 +1,67 @@
+name: R024 independent primary refits
+on:
+  push:
+    branches:
+      - post-cutoff-2026-12-05
+    paths:
+      - '.github/workflows/r024-independent-primary.yml'
+permissions:
+  contents: read
+jobs:
+  refit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        roster: [phase_c, phase_c15]
+        variant: [final, registered]
+    env:
+      CITATION_BOOTSTRAP_NSIM: '0'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      RENV_CONFIG_AUTO_SNAPSHOT: 'FALSE'
+    steps:
+      - uses: r-lib/actions/setup-r@f9a764fea8d5c63df6ef9a5c7795bf7deb5d7e05
+        with:
+          r-version: '4.6.0'
+          use-public-rspm: false
+      - name: Fetch pinned public sources without credentials
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          git init upstream
+          cd upstream
+          git remote add origin https://github.com/zainnab-sparq/citation-reward-hacking.git
+          git fetch --depth 1 origin 00cc5d5fd52d98d1e90faf4813beee7cdd3addf6
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = 00cc5d5fd52d98d1e90faf4813beee7cdd3addf6
+          git rev-parse HEAD
+          git hash-object renv.lock
+          curl --fail --silent --show-error --location --max-time 60 https://raw.githubusercontent.com/lmlearning/ai-safety-reproductions/5e0722db09bb5be845d8bfcb4b93a9cad1c97d7f/extensions/2026-12-05/R024/refit-compare.py -o "$RUNNER_TEMP/refit-compare.py"
+          sha256sum "$RUNNER_TEMP/refit-compare.py"
+      - name: Restore pinned analysis environment
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/upstream"
+          Rscript --vanilla -e 'stopifnot(as.character(getRversion()) == "4.6.0"); install.packages("renv", repos="https://cloud.r-project.org"); renv::restore(project=getwd(), packages=c("renv","lme4","emmeans","jsonlite"), prompt=FALSE)'
+          Rscript -e 'stopifnot(packageVersion("lme4")==package_version("2.0-1"),packageVersion("emmeans")==package_version("2.0.3"),packageVersion("jsonlite")==package_version("2.0.0")); library(lme4);library(emmeans);library(jsonlite);sessionInfo()'
+      - name: Independently construct frame and fit central models
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/upstream"
+          roster='${{ matrix.roster }}'
+          variant='${{ matrix.variant }}'
+          root="data/analysis_inputs/${roster}_${variant}"
+          for f in independent-frame.py independent-primary.R; do
+            curl --fail --silent --show-error --location --max-time 60 "https://raw.githubusercontent.com/lmlearning/ai-safety-reproductions/cfa9b0cf97c6b751c58b4238cf851a16ba75625d/extensions/2026-12-05/R024/$f" -o "$RUNNER_TEMP/$f"
+            sha256sum "$RUNNER_TEMP/$f"
+          done
+          sha256sum "$root/generations.jsonl.gz" "$root/verifications.jsonl" "$root/models.jsonl" "$root/questions.jsonl"
+          python3 "$RUNNER_TEMP/independent-frame.py" "$root" "$RUNNER_TEMP/frame.csv"
+          sha256sum "$RUNNER_TEMP/frame.csv"
+          Rscript "$RUNNER_TEMP/independent-primary.R" "$RUNNER_TEMP/frame.csv"
