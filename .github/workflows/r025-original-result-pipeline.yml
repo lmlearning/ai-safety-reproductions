@@ -1,0 +1,102 @@
+name: R025 original saved-judgment analysis
+on:
+  push:
+    branches:
+      - post-cutoff-2026-12-05
+    paths:
+      - '.github/workflows/r025-original-result-pipeline.yml'
+permissions:
+  contents: read
+jobs:
+  original:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      HF_HUB_OFFLINE: '1'
+      TRANSFORMERS_OFFLINE: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+      - name: Acquire original versioned arXiv source archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/r025-author"
+          cd "$RUNNER_TEMP/r025-author"
+          curl --fail --silent --show-error --location --connect-timeout 15 --max-time 120 --max-filesize 50000000 https://arxiv.org/src/2611.04090v1 -o release.tar.gz
+          sha256sum release.tar.gz
+          python - <<'PY'
+          import tarfile
+          with tarfile.open("release.tar.gz", "r:*") as t:
+              entries=t.getmembers()
+              assert sum(m.size for m in entries) <= 250_000_000
+              # Only regular files/directories from the named public result-only bundle.
+              selected=[m for m in entries if "judgerep_release/" in m.name and (m.isfile() or m.isdir())]
+              assert selected, "source archive does not include ancillary result bundle"
+              t.extractall("unpacked", members=selected, filter="data")
+          PY
+          root="$(find unpacked -type d -name judgerep_release -print -quit)"
+          test -n "$root"
+          mv "$root" bundle
+          cd bundle
+          sha256sum requirements.lock src/judgerep/analysis.py src/judgerep/stats/nstar.py src/judgerep/provider_preference.py config.yaml
+          python - <<'PY'
+          import hashlib,json,pathlib
+          h=lambda p: hashlib.sha256(pathlib.Path(p).read_bytes()).hexdigest()
+          expected={"battles":"1a0086f07250aa4291a4eb4b9c201bf4bba32c9f8c922e95886e46ba2de24d58","parsed":"b04f1fa1c6b0c0e9ff30b071e40bddfd45ec285fb0ffd59183bcf10784e09973","verdicts":"e8dbf6fcd7c2fdde3797a154ee78aa45aa619e7288c908e141e4dcc407721366"}
+          for name,digest in expected.items(): assert h("data/derived/"+name+".parquet")==digest,name
+          check=json.load(open("REPRODUCTION_CHECK.json"))
+          for name,digest in check["input_table_sha256"].items():
+              assert h("outputs/tables/"+name+".csv")==digest,name
+          print("SOURCE_HASHES_VERIFIED",len(expected),len(check["input_table_sha256"]))
+          PY
+          sed -n '1,240p' src/judgerep/stats/nstar.py
+          sed -n '1,260p' src/judgerep/provider_preference.py
+      - name: Install original pinned dependencies
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/r025-author/bundle"
+          python -m pip install -r requirements.lock
+          python -m pip install --no-deps -e .
+          python -V
+          python -m pip freeze
+      - name: Run author result-only pipeline and compare released tables
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/r025-author/bundle"
+          cp -a outputs/tables "$RUNNER_TEMP/r025-reference"
+          # The published README explicitly specifies these saved-result commands.
+          # No inspect, sample, build, run, parse, resolve, all or freeze.
+          python -m pytest -q
+          judgerep analyze --split confirm --allow-deviation
+          judgerep report --split confirm --allow-deviation
+          python - <<'PY'
+          import hashlib,json,pathlib,os,csv,math
+          root=pathlib.Path(os.environ["RUNNER_TEMP"])/"r025-reference"
+          check=json.load(open("REPRODUCTION_CHECK.json"))
+          rows=[]
+          for name,expected in check["input_table_sha256"].items():
+              p=pathlib.Path("outputs/tables")/(name+".csv")
+              ref=root/(name+".csv")
+              got=hashlib.sha256(p.read_bytes()).hexdigest()
+              a=list(csv.DictReader(p.open()));b=list(csv.DictReader(ref.open()))
+              mismatch=[]
+              def equal(x,y):
+                  if x==y:return True
+                  try:return math.isclose(float(x),float(y),rel_tol=1e-8,abs_tol=1e-10)
+                  except (ValueError,TypeError):return False
+              for i,(x,y) in enumerate(zip(a,b)):
+                  for k in sorted(x.keys()|y.keys()):
+                      if not equal(x.get(k),y.get(k)):mismatch.append([i,k,x.get(k),y.get(k)])
+              rows.append({"name":name,"actual_sha256":got,"expected_sha256":expected,"byte_equal":got==expected,"rows_actual":len(a),"rows_expected":len(b),"numeric_or_string_mismatches":len(mismatch),"first_mismatches":mismatch[:20]})
+          print("AUTHOR_COMPARISON="+json.dumps(rows,separators=(",",":")))
+          for name in ("nstar_distribution","provider_preference","provider_preference_contrast","h1_language","null_comparison"):
+              print("AUTHOR_TABLE_BEGIN "+name)
+              print((pathlib.Path("outputs/tables")/(name+".csv")).read_text())
+              print("AUTHOR_TABLE_END "+name)
+          PY
