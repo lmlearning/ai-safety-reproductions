@@ -1,0 +1,85 @@
+name: R025 independent verdict and schema audit
+on:
+  push:
+    branches: [post-cutoff-2026-12-05]
+    paths: ['.github/workflows/r025-independent-verdict-audit.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Fetch pinned inputs and independent audit
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          mkdir r025 && cd r025
+          base=https://arxiv.org/src/2611.04090v1/anc/judgerep_release
+          for name in battles parsed verdicts; do
+            curl -fsSL --max-time 60 --max-filesize 30000000 "$base/data/derived/$name.parquet" -o "$name.parquet"
+          done
+          cat <<'HASHES' | sha256sum --check
+          1a0086f07250aa4291a4eb4b9c201bf4bba32c9f8c922e95886e46ba2de24d58  battles.parquet
+          b04f1fa1c6b0c0e9ff30b071e40bddfd45ec285fb0ffd59183bcf10784e09973  parsed.parquet
+          e8dbf6fcd7c2fdde3797a154ee78aa45aa619e7288c908e141e4dcc407721366  verdicts.parquet
+          HASHES
+          python3 -m pip install --disable-pip-version-check pyarrow==22.0.0
+          python3 --version
+          python3 - <<'PY'
+          import pyarrow, pyarrow.parquet as pq, json, collections, math
+          print("pyarrow",pyarrow.__version__)
+          data={}
+          for name in ("battles","parsed","verdicts"):
+              t=pq.read_table(name+".parquet")
+              data[name]=t.to_pylist()
+              print("SCHEMA", name,t.num_rows, [(f.name,str(f.type)) for f in t.schema])
+              # Only categorical metadata, never raw text.
+              for col in ("split","rep","judge","verdict_ab","verdict_ba","resolved","winner","human_winner","human_vote","vote","score","order_consistent","order","verdict","status"):
+                  if col in t.column_names:
+                      print("COUNTS",name,col,collections.Counter(t[col].to_pylist()).most_common(20))
+          b={r["battle_id"]:r for r in data["battles"]}
+          assert len(b)==len(data["battles"])
+          assert "split" in next(iter(b.values()))
+          confirm={k for k,r in b.items() if r["split"]=="confirm"}
+          assert len(confirm)==4000
+          rows=[r for r in data["verdicts"] if r["battle_id"] in confirm]
+          ids=[(r["battle_id"],r["judge"],r["rep"]) for r in rows]
+          assert len(ids)==len(set(ids))
+          def resolve(a,b):
+              a,b=str(a).lower(),str(b).lower()
+              if a not in ("a","b","tie") or b not in ("a","b","tie"): return None,None
+              flip={"a":"b","b":"a","tie":"tie"}[b]
+              return (a if a==flip else "tie"), a==flip
+          result={}
+          reps=sorted(set(r["rep"] for r in rows))
+          print("REPS",reps)
+          for judge in sorted(set(r["judge"] for r in rows)):
+              rr=[r for r in rows if r["judge"]==judge]
+              base=[r for r in rr if r["rep"]==reps[0]]
+              valid=[]; errors=[]; counts=collections.Counter(); by_battle=collections.defaultdict(list)
+              for r in rr:
+                  y,c=resolve(r["verdict_ab"],r["verdict_ba"])
+                  stored=r["resolved"]
+                  stored=str(stored).lower() if stored is not None else None
+                  if stored not in ("a","b","tie"): stored=None
+                  if y!=stored or (y is not None and c!=r["order_consistent"]):
+                      errors.append({"battle_id":r["battle_id"],"rep":r["rep"],"computed":y,"stored":stored,"computed_consistency":c,"stored_consistency":r["order_consistent"]})
+                  by_battle[r["battle_id"]].append(y)
+                  if r["rep"]==reps[0] and y is not None:
+                      valid.append((y,c))
+              repeat=[v for v in by_battle.values() if len(v)==3 and None not in v]
+              result[judge]={"rows":len(rr),"base_rows":len(base),"valid":len(valid),"ties":sum(y=="tie" for y,c in valid),"consistent":sum(c for y,c in valid),"repeat_valid":len(repeat),"repeat_same":sum(len(set(v))==1 for v in repeat),"resolution_mismatch_count":len(errors),"first_mismatches":errors[:3]}
+          print("INDEPENDENT_VERDICT_AUDIT",json.dumps(result,sort_keys=True))
+          PY
+          for name in requirements.lock src/judgerep/analysis.py outputs/tables/h1.csv outputs/tables/h2_precision.csv outputs/tables/error_correlations.csv outputs/tables/nstar_distribution.csv; do
+            curl -fsSL --max-time 60 --max-filesize 3000000 "$base/$name" -o "$(basename "$name")"
+            sha256sum "$(basename "$name")"
+          done
+          for name in requirements.lock h1.csv h2_precision.csv error_correlations.csv nstar_distribution.csv; do
+            echo "REFERENCE $name"
+            cat "$name"
+          done
+          echo "AUTHOR ANALYSIS FUNCTIONS"
+          grep -nE '^def |^class ' analysis.py
