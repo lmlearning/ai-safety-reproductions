@@ -1,0 +1,13 @@
+# Post-cutoff campaign status — 2026-12-05
+
+Read this with individual reports; these are scientific outcomes under the stated constraints, not paper-validity judgements. No candidate has verified the frozen 20-citation criterion; original 12 strict + 9 near successes unchanged. Work is isolated to branch post-cutoff-2026-12-05. Do not retry terminal blockers absent genuinely new inputs or authorized compute.
+
+| ID | Status | Evidence / next concrete work |
+|---|---|---|
+| R022 | OPEN | R022/REPORT.md, audit.cjs, audit-results.json. Core Table 3/held-out numeric match; resolve Fig. 2 and qualitative Gemini recognition count (initial 67/100 proxy, provisional 76 if positives validated vs 82 target). |
+| R023 | TERMINAL partial agreement / blocked under present constraints | R023/REPORT.md and executable audit/results. 35 item-derived or structural-zero Table 4 cells; 5 MathVista post-extraction cells summary-only, missing per-item extraction outputs, local model regeneration infeasible. 167/168 comparison checks, separate ScienceQA source-corrected parser audit; descriptive 412/507 vs 460 mismatch retained. No strict/near label. No repeated MathVista attempt without new data/compute. |
+| R024 | OPEN | R024/audit.cjs, audit-results.json, run-local.cjs. 368/368 descriptive targets, E1/E2 inferential mixed-model refit outstanding. Consider genuinely free standard public GitHub runner for pinned R/lme4 environment, if workflow runs are available; local R absent. Do not silently substitute unadjusted estimates. |
+| R025 | OPEN, alternate acquisition pending | R025/ACQUISITION.md. Original arXiv ancillary Parquet listed but local retrieval blocked. Branch-only public-runner probe commit f2d133c3f2484f82569d11e7fee99577d5767786: fetch push workflow run once; if available inspect real logs and pursue original H1-H4 reconstruction; if no execution/acquisition path, mark terminal blocked. No results tested. |
+| R026 | OPEN | DailySafe historical judge equivalence unresolved. Retrieve exact original data and code; assess historical judge dependence, separate release aggregation vs model replay; document hard constraints. |
+
+Execution decision: local network DNS failed, no GPU detected, no R/transformers/pyarrow installed. GitHub text and base64 acquisition previously worked for pinned repos. Standard public GitHub runner acquisition probe is an additional route chosen for the campaign because standard hosted runner compute is documented free for public repos. It is not a paid or credentialed service and no successful CI run is claimed. No automatic changes to main or counted release.
