@@ -1,0 +1,305 @@
+{
+  "upstream": "ahmadhasan2k8/grader-audit",
+  "ref": "f10d75b7fcb91f8e31d1d31b0de424bcb8ab7bae",
+  "runtime": "V8 tool isolate",
+  "inputs": {
+    "data/mmad_qwen2.5-vl-7b.jsonl": "d8e2e6341610e7a644a582b5dfd9062d018110cc",
+    "data/mmad_qwen3-vl-8b.jsonl": "11009bcb098e64d747fc1e60f12d51d838970e21",
+    "data/mmad_gemma-4-e4b.jsonl": "00c1027c12a6699170ec0d4d54261a625b11f69e",
+    "data/mmad_llama-3.2-11b.jsonl": "7d40af328292674d6717d18d5c692c6a429b967e",
+    "data/mmad_pixtral-12b.jsonl": "1d8b251cd99f84058100ad1d4d39910826907c61",
+    "data/summary.jsonl": "2eb79f00d39f7be3445eafa7468a01637c73071d",
+    "data/human_labels.jsonl": "d07a2eacb3dcbcdef2f4cc6525da4f1fe1ab9f40",
+    "data/adjudication_manifest.jsonl": "fa42916ae73b8095d246759fab19ccfe1912048d",
+    "data/scienceqa_llama-3.2-11b.jsonl": "aefd5f590b70d72499a623f31dcd6bba02f31e25",
+    "data/mmad_qwen3-vl-8b-thinking_budget1024.jsonl": "9c41d403c456ac7268a339cc97f9a2dd3f41f255"
+  },
+  "fig2": {
+    "gemma-4-e4b": {
+      "n": 1670,
+      "snap": 1229,
+      "abstain": 1229,
+      "likelihood": 1229,
+      "gap": 0,
+      "ci": [
+        0,
+        0.002294995622465121
+      ]
+    },
+    "qwen2.5-vl-7b": {
+      "n": 1670,
+      "snap": 1288,
+      "abstain": 1288,
+      "likelihood": 1288,
+      "gap": 0,
+      "ci": [
+        0,
+        0.002294995622465121
+      ]
+    },
+    "qwen3-vl-8b": {
+      "n": 1670,
+      "snap": 1397,
+      "abstain": 1397,
+      "likelihood": 1397,
+      "gap": 0,
+      "ci": [
+        0,
+        0.002294995622465121
+      ]
+    },
+    "pixtral-12b": {
+      "n": 1670,
+      "snap": 1095,
+      "abstain": 741,
+      "likelihood": 1007,
+      "gap": 0.2119760479041916,
+      "ci": [
+        0.1930462968550011,
+        0.23222782637183206
+      ]
+    },
+    "llama-3.2-11b": {
+      "n": 1670,
+      "snap": 1238,
+      "abstain": 871,
+      "likelihood": 1280,
+      "gap": 0.2197604790419162,
+      "ci": [
+        0.20055603508338113,
+        0.24025121994813228
+      ]
+    }
+  },
+  "adh": {
+    "n": 110,
+    "committed": 25,
+    "snapCorrect": 79,
+    "gaveGold": 19
+  },
+  "scienceqa": {
+    "n": 600,
+    "failures": 507,
+    "parenthesized": 412,
+    "medianFailureLength": 110,
+    "mismatch": [
+      {
+        "index": 297,
+        "storedFired": 1,
+        "regexMatched": true,
+        "response": "The answer is A. The answer is A.",
+        "storedPrediction": 0,
+        "gold": 0
+      }
+    ]
+  },
+  "reasoning": {
+    "n": 1670,
+    "closed": 1666,
+    "firstDisagree": 265
+  },
+  "checks": [
+    {
+      "name": "gemma-4-e4b Figure 2 snap",
+      "got": 0.7359281437125749,
+      "expected": 0.7359,
+      "tol": 0.000051,
+      "pass": true
+    },
+    {
+      "name": "gemma-4-e4b Figure 2 abstain",
+      "got": 0.7359281437125749,
+      "expected": 0.7359,
+      "tol": 0.000051,
+      "pass": true
+    },
+    {
+      "name": "gemma-4-e4b Figure 2 likelihood",
+      "got": 0.7359281437125749,
+      "expected": 0.7359,
+      "tol": 0.000051,
+      "pass": true
+    },
+    {
+      "name": "qwen2.5-vl-7b Figure 2 snap",
+      "got": 0.7712574850299401,
+      "expected": 0.7713,
+      "tol": 0.000051,
+      "pass": true
+    },
+    {
+      "name": "qwen2.5-vl-7b Figure 2 abstain",
+      "got": 0.7712574850299401,
+      "expected": 0.7713,
+      "tol": 0.000051,
+      "pass": true
+    },
+    {
+      "name": "qwen2.5-vl-7b Figure 2 likelihood",
+      "got": 0.7712574850299401,
+      "expected": 0.7713,
+      "tol": 0.000051,
+      "pass": true
+    },
+    {
+      "name": "qwen3-vl-8b Figure 2 snap",
+      "got": 0.8365269461077844,
+      "expected": 0.8365,
+      "tol": 0.000051,
+      "pass": true
+    },
+    {
+      "name": "qwen3-vl-8b Figure 2 abstain",
+      "got": 0.8365269461077844,
+      "expected": 0.8365,
+      "tol": 0.000051,
+      "pass": true
+    },
+    {
+      "name": "qwen3-vl-8b Figure 2 likelihood",
+      "got": 0.8365269461077844,
+      "expected": 0.8365,
+      "tol": 0.000051,
+      "pass": true
+    },
+    {
+      "name": "pixtral-12b Figure 2 snap",
+      "got": 0.655688622754491,
+      "expected": 0.6557,
+      "tol": 0.000051,
+      "pass": true
+    },
+    {
+      "name": "pixtral-12b Figure 2 abstain",
+      "got": 0.4437125748502994,
+      "expected": 0.4437,
+      "tol": 0.000051,
+      "pass": true
+    },
+    {
+      "name": "pixtral-12b Figure 2 likelihood",
+      "got": 0.6029940119760479,
+      "expected": 0.603,
+      "tol": 0.000051,
+      "pass": true
+    },
+    {
+      "name": "llama-3.2-11b Figure 2 snap",
+      "got": 0.7413173652694611,
+      "expected": 0.7413,
+      "tol": 0.000051,
+      "pass": true
+    },
+    {
+      "name": "llama-3.2-11b Figure 2 abstain",
+      "got": 0.5215568862275449,
+      "expected": 0.5216,
+      "tol": 0.000051,
+      "pass": true
+    },
+    {
+      "name": "llama-3.2-11b Figure 2 likelihood",
+      "got": 0.7664670658682635,
+      "expected": 0.7665,
+      "tol": 0.000051,
+      "pass": true
+    },
+    {
+      "name": "pixtral-12b headline Wilson low",
+      "got": 0.1930462968550011,
+      "expected": 0.193,
+      "tol": 0.00051,
+      "pass": true
+    },
+    {
+      "name": "pixtral-12b headline Wilson high",
+      "got": 0.23222782637183206,
+      "expected": 0.232,
+      "tol": 0.00051,
+      "pass": true
+    },
+    {
+      "name": "llama-3.2-11b headline Wilson low",
+      "got": 0.20055603508338113,
+      "expected": 0.201,
+      "tol": 0.00051,
+      "pass": true
+    },
+    {
+      "name": "llama-3.2-11b headline Wilson high",
+      "got": 0.24025121994813228,
+      "expected": 0.24,
+      "tol": 0.00051,
+      "pass": true
+    },
+    {
+      "name": "Section 5.2 n",
+      "got": 110,
+      "expected": 110,
+      "tol": 0,
+      "pass": true
+    },
+    {
+      "name": "Section 5.2 committed",
+      "got": 0.22727272727272727,
+      "expected": 0.23,
+      "tol": 0.005,
+      "pass": true
+    },
+    {
+      "name": "Section 5.2 snap correct",
+      "got": 0.7181818181818181,
+      "expected": 0.72,
+      "tol": 0.005,
+      "pass": true
+    },
+    {
+      "name": "Section 5.2 gave gold",
+      "got": 0.17272727272727273,
+      "expected": 0.17,
+      "tol": 0.005,
+      "pass": true
+    },
+    {
+      "name": "ScienceQA parse failures",
+      "got": 507,
+      "expected": 507,
+      "tol": 0,
+      "pass": true
+    },
+    {
+      "name": "ScienceQA parentheses",
+      "got": 412,
+      "expected": 460,
+      "tol": 0,
+      "pass": false
+    },
+    {
+      "name": "ScienceQA median chars",
+      "got": 110,
+      "expected": 110,
+      "tol": 0,
+      "pass": true
+    },
+    {
+      "name": "reasoning first vs stated disagreement",
+      "got": 0.15906362545018007,
+      "expected": 0.159,
+      "tol": 0.00051,
+      "pass": true
+    }
+  ],
+  "summary": {
+    "passed": 26,
+    "total": 27,
+    "failed": [
+      {
+        "name": "ScienceQA parentheses",
+        "got": 412,
+        "expected": 460,
+        "tol": 0,
+        "pass": false
+      }
+    ]
+  }
+}
