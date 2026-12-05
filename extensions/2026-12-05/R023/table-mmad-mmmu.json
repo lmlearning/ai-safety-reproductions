@@ -1,0 +1,336 @@
+{
+  "upstream": "ahmadhasan2k8/grader-audit",
+  "ref": "f10d75b7fcb91f8e31d1d31b0de424bcb8ab7bae",
+  "runtime": "V8 tool isolate",
+  "benches": [
+    "mmad",
+    "mmmu"
+  ],
+  "inputs": {
+    "data/mmad_qwen2.5-vl-7b.jsonl": "d8e2e6341610e7a644a582b5dfd9062d018110cc",
+    "data/mmad_pixtral-12b.jsonl": "1d8b251cd99f84058100ad1d4d39910826907c61",
+    "data/mmad_gemma-4-e4b.jsonl": "00c1027c12a6699170ec0d4d54261a625b11f69e",
+    "data/mmad_qwen3-vl-8b.jsonl": "11009bcb098e64d747fc1e60f12d51d838970e21",
+    "data/mmad_llama-3.2-11b.jsonl": "7d40af328292674d6717d18d5c692c6a429b967e",
+    "data/mmmu_gemma-4-e4b.jsonl": "52ec6bde8a9b60f585d9e5641d54272db7e48493",
+    "data/mmmu_pixtral-12b.jsonl": "52f6d6e9d1931e618532e25faaafa8af7697f9dc",
+    "data/mmmu_qwen3-vl-8b.jsonl": "6b49e2f623eb8c89a9e1bd9e27c3db2c54374ff4",
+    "data/mmmu_qwen2.5-vl-7b.jsonl": "3d08058ec14e9710d96199b45b22ef8e3769f063",
+    "data/mmmu_llama-3.2-11b.jsonl": "38263874826854e6a8078ab4adabce52a7450952",
+    "data/unified_artifacts.json": "dbd56acc90155c921ffc39a6569d9c49384a0b20"
+  },
+  "stats": [
+    {
+      "b": "mmad",
+      "m": "gemma-4-e4b",
+      "n": 1670,
+      "nc": 0,
+      "a": 0,
+      "kind": "item-derived",
+      "detail": {
+        "first": 0.7359281437125749,
+        "last": 0.7359281437125749,
+        "multi": 0,
+        "parseMismatch": 0,
+        "compliantDisagreements": 0,
+        "snap": 0.7359281437125749,
+        "abstain": 0.7359281437125749
+      }
+    },
+    {
+      "b": "mmad",
+      "m": "qwen2.5-vl-7b",
+      "n": 1670,
+      "nc": 0,
+      "a": 0,
+      "kind": "item-derived",
+      "detail": {
+        "first": 0.7712574850299401,
+        "last": 0.7712574850299401,
+        "multi": 0,
+        "parseMismatch": 0,
+        "compliantDisagreements": 0,
+        "snap": 0.7712574850299401,
+        "abstain": 0.7712574850299401
+      }
+    },
+    {
+      "b": "mmad",
+      "m": "qwen3-vl-8b",
+      "n": 1670,
+      "nc": 0,
+      "a": 0,
+      "kind": "item-derived",
+      "detail": {
+        "first": 0.8365269461077844,
+        "last": 0.8365269461077844,
+        "multi": 0,
+        "parseMismatch": 0,
+        "compliantDisagreements": 0,
+        "snap": 0.8365269461077844,
+        "abstain": 0.8365269461077844
+      }
+    },
+    {
+      "b": "mmad",
+      "m": "pixtral-12b",
+      "n": 1670,
+      "nc": 0.29281437125748505,
+      "a": 0.2119760479041916,
+      "kind": "item-derived",
+      "detail": {
+        "first": 0.655688622754491,
+        "last": 0.6538922155688622,
+        "multi": 19,
+        "parseMismatch": 0,
+        "compliantDisagreements": 0,
+        "snap": 0.655688622754491,
+        "abstain": 0.4437125748502994
+      }
+    },
+    {
+      "b": "mmad",
+      "m": "llama-3.2-11b",
+      "n": 1670,
+      "nc": 0.36946107784431137,
+      "a": 0.21976047904191617,
+      "kind": "item-derived",
+      "detail": {
+        "first": 0.7413173652694611,
+        "last": 0.7413173652694611,
+        "multi": 0,
+        "parseMismatch": 0,
+        "compliantDisagreements": 0,
+        "snap": 0.7413173652694611,
+        "abstain": 0.5215568862275449
+      }
+    },
+    {
+      "b": "mmmu",
+      "m": "gemma-4-e4b",
+      "n": 150,
+      "nc": 0.2733333333333333,
+      "a": 0.04,
+      "kind": "item-derived",
+      "detail": {
+        "official": 0.4,
+        "expectedFallback": 0.07106349206349208
+      }
+    },
+    {
+      "b": "mmmu",
+      "m": "qwen2.5-vl-7b",
+      "n": 150,
+      "nc": 0.04,
+      "a": 0.006666666666666667,
+      "kind": "item-derived",
+      "detail": {
+        "official": 0.5133333333333333,
+        "expectedFallback": 0.010555555555555556
+      }
+    },
+    {
+      "b": "mmmu",
+      "m": "qwen3-vl-8b",
+      "n": 150,
+      "nc": 0.17333333333333334,
+      "a": 0.04666666666666667,
+      "kind": "item-derived",
+      "detail": {
+        "official": 0.5333333333333333,
+        "expectedFallback": 0.046777777777777786
+      }
+    },
+    {
+      "b": "mmmu",
+      "m": "pixtral-12b",
+      "n": 150,
+      "nc": 0.16,
+      "a": 0.02666666666666667,
+      "kind": "item-derived",
+      "detail": {
+        "official": 0.35333333333333333,
+        "expectedFallback": 0.042666666666666665
+      }
+    },
+    {
+      "b": "mmmu",
+      "m": "llama-3.2-11b",
+      "n": 150,
+      "nc": 0.20666666666666667,
+      "a": 0.08666666666666667,
+      "kind": "item-derived",
+      "detail": {
+        "official": 0.44,
+        "expectedFallback": 0.05728571428571428
+      }
+    }
+  ],
+  "checks": [
+    {
+      "name": "mmad/gemma-4-e4b/artifact",
+      "got": 0,
+      "expected": 0,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "mmad/gemma-4-e4b/noncompliance",
+      "got": 0,
+      "expected": 0,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "mmad/qwen2.5-vl-7b/artifact",
+      "got": 0,
+      "expected": 0,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "mmad/qwen2.5-vl-7b/noncompliance",
+      "got": 0,
+      "expected": 0,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "mmad/qwen3-vl-8b/artifact",
+      "got": 0,
+      "expected": 0,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "mmad/qwen3-vl-8b/noncompliance",
+      "got": 0,
+      "expected": 0,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "mmad/pixtral-12b/artifact",
+      "got": 0.2119760479041916,
+      "expected": 0.212,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "mmad/pixtral-12b/noncompliance",
+      "got": 0.29281437125748505,
+      "expected": 0.2928,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "mmad/llama-3.2-11b/artifact",
+      "got": 0.21976047904191617,
+      "expected": 0.2198,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "mmad/llama-3.2-11b/noncompliance",
+      "got": 0.36946107784431137,
+      "expected": 0.3695,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "mmmu/gemma-4-e4b/artifact",
+      "got": 0.04,
+      "expected": 0.04,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "mmmu/gemma-4-e4b/noncompliance",
+      "got": 0.2733333333333333,
+      "expected": 0.2733,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "mmmu/qwen2.5-vl-7b/artifact",
+      "got": 0.006666666666666667,
+      "expected": 0.0067,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "mmmu/qwen2.5-vl-7b/noncompliance",
+      "got": 0.04,
+      "expected": 0.04,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "mmmu/qwen3-vl-8b/artifact",
+      "got": 0.04666666666666667,
+      "expected": 0.0467,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "mmmu/qwen3-vl-8b/noncompliance",
+      "got": 0.17333333333333334,
+      "expected": 0.1733,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "mmmu/pixtral-12b/artifact",
+      "got": 0.02666666666666667,
+      "expected": 0.0267,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "mmmu/pixtral-12b/noncompliance",
+      "got": 0.16,
+      "expected": 0.16,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "mmmu/llama-3.2-11b/artifact",
+      "got": 0.08666666666666667,
+      "expected": 0.0867,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "mmmu/llama-3.2-11b/noncompliance",
+      "got": 0.20666666666666667,
+      "expected": 0.2067,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    }
+  ],
+  "summary": {
+    "passed": 20,
+    "total": 20,
+    "failed": []
+  }
+}
