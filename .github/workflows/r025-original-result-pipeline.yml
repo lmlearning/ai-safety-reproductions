@@ -53,6 +53,8 @@ jobs:
               assert h("outputs/tables/"+name+".csv")==digest,name
           print("SOURCE_HASHES_VERIFIED",len(expected),len(check["input_table_sha256"]))
           PY
+          cat config.yaml
+          sed -n '1,300p' src/judgerep/analysis.py
           sed -n '1,240p' src/judgerep/stats/nstar.py
           sed -n '1,260p' src/judgerep/provider_preference.py
       - name: Install original pinned dependencies
@@ -72,7 +74,20 @@ jobs:
           cp -a outputs/tables "$RUNNER_TEMP/r025-reference"
           # The published README explicitly specifies these saved-result commands.
           # No inspect, sample, build, run, parse, resolve, all or freeze.
+          set +e
           python -m pytest -q
+          test_rc=$?
+          set -e
+          echo "ORIGINAL_TEST_EXIT=$test_rc"
+          # The first full run failed solely because the public archive omitted .gitignore.
+          # Preserve that failure; do not manufacture a file or change the author test.
+          if [ "$test_rc" -ne 0 ]; then
+            test ! -f .gitignore
+            python -m pytest -q -k 'not test_raw_and_logs_are_gitignored'
+          fi
+          # Clear released CSVs after making the reference copy, so unchanged
+          # shipped tables cannot be mistaken for regenerated ones.
+          rm outputs/tables/*.csv
           judgerep analyze --split confirm --allow-deviation
           judgerep report --split confirm --allow-deviation
           python - <<'PY'
@@ -83,6 +98,8 @@ jobs:
           for name,expected in check["input_table_sha256"].items():
               p=pathlib.Path("outputs/tables")/(name+".csv")
               ref=root/(name+".csv")
+              if not p.exists():
+                  rows.append({"name":name,"missing_regenerated_file":True});continue
               got=hashlib.sha256(p.read_bytes()).hexdigest()
               a=list(csv.DictReader(p.open()));b=list(csv.DictReader(ref.open()))
               mismatch=[]
@@ -97,6 +114,7 @@ jobs:
           print("AUTHOR_COMPARISON="+json.dumps(rows,separators=(",",":")))
           for name in ("nstar_distribution","provider_preference","provider_preference_contrast","h1_language","null_comparison"):
               print("AUTHOR_TABLE_BEGIN "+name)
-              print((pathlib.Path("outputs/tables")/(name+".csv")).read_text())
+              p=pathlib.Path("outputs/tables")/(name+".csv")
+              print(p.read_text() if p.exists() else "MISSING")
               print("AUTHOR_TABLE_END "+name)
           PY
