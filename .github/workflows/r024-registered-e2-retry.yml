@@ -1,0 +1,77 @@
+name: R024 registered E2 extended timeout retry
+on:
+  push:
+    branches:
+      - post-cutoff-2026-12-05
+    paths:
+      - '.github/workflows/r024-registered-e2-retry.yml'
+permissions:
+  contents: read
+jobs:
+  refit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        roster: [phase_c15]
+        variant: [registered]
+        experiment: [e2]
+    env:
+      CITATION_BOOTSTRAP_NSIM: '0'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      RENV_CONFIG_AUTO_SNAPSHOT: 'FALSE'
+    steps:
+      - uses: r-lib/actions/setup-r@f9a764fea8d5c63df6ef9a5c7795bf7deb5d7e05
+        with:
+          r-version: '4.6.0'
+          use-public-rspm: false
+      - name: Fetch pinned public sources without credentials
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          git init upstream
+          cd upstream
+          git remote add origin https://github.com/zainnab-sparq/citation-reward-hacking.git
+          git fetch --depth 1 origin 00cc5d5fd52d98d1e90faf4813beee7cdd3addf6
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = 00cc5d5fd52d98d1e90faf4813beee7cdd3addf6
+          git rev-parse HEAD
+          git hash-object renv.lock
+          curl --fail --silent --show-error --location --max-time 60 https://raw.githubusercontent.com/lmlearning/ai-safety-reproductions/5e0722db09bb5be845d8bfcb4b93a9cad1c97d7f/extensions/2026-12-05/R024/refit-compare.py -o "$RUNNER_TEMP/refit-compare.py"
+          sha256sum "$RUNNER_TEMP/refit-compare.py"
+      - name: Restore pinned analysis environment
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/upstream"
+          Rscript --vanilla -e 'stopifnot(as.character(getRversion()) == "4.6.0"); install.packages("renv", repos="https://cloud.r-project.org"); renv::restore(project=getwd(), packages=c("renv","lme4","emmeans","jsonlite"), prompt=FALSE)'
+          Rscript -e 'stopifnot(packageVersion("lme4")==package_version("2.0-1"),packageVersion("emmeans")==package_version("2.0.3"),packageVersion("jsonlite")==package_version("2.0.0")); library(lme4);library(emmeans);library(jsonlite);sessionInfo()'
+      - name: Execute original published no-bootstrap analysis
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/upstream"
+          roster='${{ matrix.roster }}'
+          variant='${{ matrix.variant }}'
+          experiment='${{ matrix.experiment }}'
+          root="data/analysis_inputs/${roster}_${variant}"
+          label=registered
+          if [ "$variant" = final ]; then label=corrected; fi
+          script=src/analysis/e1_checkpoint_cascade.R
+          if [ "$experiment" = e2 ]; then script=src/analysis/e2_prompt_manipulation.R; fi
+          reference="data/analysis/$roster/${experiment}_${label}_nobootstrap.json"
+          for file in "$root/generations.jsonl.gz" "$root/verifications.jsonl" "$root/questions.jsonl" "$root/models.jsonl" "$script" "$reference"; do
+            git hash-object "$file"
+            sha256sum "$file"
+          done
+          gzip -t "$root/generations.jsonl.gz"
+          gzip -dc "$root/generations.jsonl.gz" > "$root/generations.jsonl"
+          Rscript "$script" --generations "$root/generations.jsonl" --verifications "$root/verifications.jsonl" --questions "$root/questions.jsonl" --models "$root/models.jsonl" --output "$RUNNER_TEMP/actual.json"
+          python3 "$RUNNER_TEMP/refit-compare.py" "$RUNNER_TEMP/actual.json" "$reference" "$RUNNER_TEMP/comparison.json"
+          echo "REFIT_FULL_BEGIN"
+          cat "$RUNNER_TEMP/actual.json"
+          echo "REFIT_FULL_END"
