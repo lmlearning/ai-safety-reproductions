@@ -1,0 +1,38 @@
+name: R025 public release acquisition probe
+on:
+  push:
+    branches:
+      - post-cutoff-2026-12-05
+    paths:
+      - '.github/workflows/reproduction-acquisition-2026-12-05.yml'
+permissions:
+  contents: read
+jobs:
+  acquisition:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Fetch and verify published binary files without credentials
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/r025"
+          cd "$RUNNER_TEMP/r025"
+          python3 --version
+          uname -a
+          for name in battles parsed verdicts; do
+            ok=0
+            for host in arxiv.org arxiv.cnoctave.top; do
+              url="https://$host/src/2611.04090v1/anc/judgerep_release/data/derived/$name.parquet"
+              echo "Acquisition attempt: $url"
+              if curl --fail --location --silent --show-error --connect-timeout 10 --max-time 45 --max-filesize 30000000 "$url" -o "$name.parquet" && python3 -c 'import sys,pathlib; b=pathlib.Path(sys.argv[1]).read_bytes(); assert b[:4]==b"PAR1" and b[-4:]==b"PAR1", "invalid parquet framing"' "$name.parquet"; then
+                sha256sum "$name.parquet"
+                wc -c "$name.parquet"
+                ok=1
+                break
+              fi
+              rm -f "$name.parquet"
+            done
+            if [ "$ok" != 1 ]; then echo "FAILED: $name"; exit 1; fi
+          done
+          echo "All three released Parquet files acquired; no scientific calculations in this probe."
