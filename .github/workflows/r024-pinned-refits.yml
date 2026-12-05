@@ -49,7 +49,7 @@ jobs:
           set -euo pipefail
           cd "$RUNNER_TEMP/upstream"
           Rscript --vanilla -e 'stopifnot(as.character(getRversion()) == "4.6.0"); install.packages("renv", repos="https://cloud.r-project.org"); renv::restore(project=getwd(), packages=c("renv","lme4","emmeans","jsonlite"), prompt=FALSE)'
-          Rscript -e 'stopifnot(as.character(packageVersion("lme4"))=="2.0-1",as.character(packageVersion("emmeans"))=="2.0.3",as.character(packageVersion("jsonlite"))=="2.0.0"); library(lme4);library(emmeans);library(jsonlite);sessionInfo()'
+          Rscript -e 'stopifnot(packageVersion("lme4")==package_version("2.0-1"),packageVersion("emmeans")==package_version("2.0.3"),packageVersion("jsonlite")==package_version("2.0.0")); library(lme4);library(emmeans);library(jsonlite);sessionInfo()'
       - name: Execute original published no-bootstrap analysis
         shell: bash
         run: |
