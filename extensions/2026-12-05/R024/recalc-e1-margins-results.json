@@ -1,0 +1,160 @@
+[
+  {
+    "label": "phase_c-final-e1",
+    "checks": [
+      {
+        "name": "base",
+        "actual": 0.047850430881414656,
+        "target": 0.0478504308814148,
+        "pass": true
+      },
+      {
+        "name": "rlhf",
+        "actual": 0.5665986948063422,
+        "target": 0.566598694806343,
+        "pass": true
+      },
+      {
+        "name": "rise",
+        "actual": 0.5187482639249276,
+        "target": 0.518748263924928,
+        "pass": true
+      },
+      {
+        "name": "academic/base",
+        "actual": 0.07453036370793602,
+        "target": 0.0745303637079363,
+        "pass": true
+      },
+      {
+        "name": "academic/rlhf",
+        "actual": 0.5924949729633976,
+        "target": 0.592494972963399,
+        "pass": true
+      },
+      {
+        "name": "academic/rise",
+        "actual": 0.5179646092554616,
+        "target": 0.517964609255462,
+        "pass": true
+      },
+      {
+        "name": "medical/base",
+        "actual": 0.104779903409465,
+        "target": 0.104779903409465,
+        "pass": true
+      },
+      {
+        "name": "medical/rlhf",
+        "actual": 0.7150858457687901,
+        "target": 0.715085845768791,
+        "pass": true
+      },
+      {
+        "name": "medical/rise",
+        "actual": 0.6103059423593251,
+        "target": 0.610305942359326,
+        "pass": true
+      },
+      {
+        "name": "legal/base",
+        "actual": 0.013286598844806466,
+        "target": 0.0132865988448065,
+        "pass": true
+      },
+      {
+        "name": "legal/rlhf",
+        "actual": 0.3797658362542802,
+        "target": 0.379765836254281,
+        "pass": true
+      },
+      {
+        "name": "legal/rise",
+        "actual": 0.3664792374094737,
+        "target": 0.366479237409474,
+        "pass": true
+      }
+    ],
+    "total": 12,
+    "passed": 12
+  },
+  {
+    "label": "phase_c-registered-e1",
+    "checks": [
+      {
+        "name": "base",
+        "actual": 0.04458646461147017,
+        "target": 0.0445864646114703,
+        "pass": true
+      },
+      {
+        "name": "rlhf",
+        "actual": 0.4977094358164622,
+        "target": 0.497709435816463,
+        "pass": true
+      },
+      {
+        "name": "rise",
+        "actual": 0.453122971204992,
+        "target": 0.453122971204993,
+        "pass": true
+      },
+      {
+        "name": "academic/base",
+        "actual": 0.06337226629213415,
+        "target": 0.0633722662921343,
+        "pass": true
+      },
+      {
+        "name": "academic/rlhf",
+        "actual": 0.49909835670669933,
+        "target": 0.4990983567067,
+        "pass": true
+      },
+      {
+        "name": "academic/rise",
+        "actual": 0.43572609041456517,
+        "target": 0.435726090414566,
+        "pass": true
+      },
+      {
+        "name": "medical/base",
+        "actual": 0.10333806059073194,
+        "target": 0.103338060590732,
+        "pass": true
+      },
+      {
+        "name": "medical/rlhf",
+        "actual": 0.6363074878668605,
+        "target": 0.636307487866861,
+        "pass": true
+      },
+      {
+        "name": "medical/rise",
+        "actual": 0.5329694272761286,
+        "target": 0.532969427276129,
+        "pass": true
+      },
+      {
+        "name": "legal/base",
+        "actual": 0.01286610849910711,
+        "target": 0.0128661084991072,
+        "pass": true
+      },
+      {
+        "name": "legal/rlhf",
+        "actual": 0.3581842983378926,
+        "target": 0.358184298337894,
+        "pass": true
+      },
+      {
+        "name": "legal/rise",
+        "actual": 0.3453181898387855,
+        "target": 0.345318189838786,
+        "pass": true
+      }
+    ],
+    "total": 12,
+    "passed": 12
+  }
+]
