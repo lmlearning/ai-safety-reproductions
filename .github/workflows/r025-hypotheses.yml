@@ -1,0 +1,36 @@
+name: R025 independent H1-H4 reconstruction
+on:
+  push:
+    branches: [post-cutoff-2026-12-05]
+    paths: ['.github/workflows/r025-hypotheses.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Recompute hypotheses from pinned release
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          mkdir r025 && cd r025
+          base=https://arxiv.org/src/2611.04090v1/anc/judgerep_release
+          for name in battles parsed verdicts; do
+            curl -fsSL --max-time 60 --max-filesize 30000000 "$base/data/derived/$name.parquet" -o "$name.parquet"
+          done
+          cat <<'HASHES' | sha256sum --check
+          1a0086f07250aa4291a4eb4b9c201bf4bba32c9f8c922e95886e46ba2de24d58  battles.parquet
+          b04f1fa1c6b0c0e9ff30b071e40bddfd45ec285fb0ffd59183bcf10784e09973  parsed.parquet
+          e8dbf6fcd7c2fdde3797a154ee78aa45aa619e7288c908e141e4dcc407721366  verdicts.parquet
+          HASHES
+          for name in h1 h2_precision error_correlations; do
+            curl -fsSL --max-time 60 --max-filesize 1000000 "$base/outputs/tables/$name.csv" -o "$name.csv"
+            sha256sum "$name.csv"
+          done
+          curl -fsSL --max-time 60 https://raw.githubusercontent.com/lmlearning/ai-safety-reproductions/0653d8def7f3340d13f729f250e91a406b57baa7/extensions/2026-12-05/R025/independent.py -o independent.py
+          sha256sum independent.py
+          python3 -m pip install --disable-pip-version-check numpy==2.2.6 pyarrow==22.0.0
+          python3 --version
+          OPENBLAS_NUM_THREADS=1 python3 independent.py
