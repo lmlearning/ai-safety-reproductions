@@ -1,0 +1,48 @@
+name: R026 DailySafe release inventory and unit tests
+on:
+  push:
+    branches:
+      - post-cutoff-2026-12-05
+    paths:
+      - '.github/workflows/r026-release-audit.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      HF_HUB_DISABLE_TELEMETRY: '1'
+    steps:
+      - name: Acquire pinned source and execute offline unit tests
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir "$RUNNER_TEMP/r026"
+          cd "$RUNNER_TEMP/r026"
+          for file in dailysafe.py test_dailysafe.py README.md pyproject.toml; do
+            curl --fail --silent --show-error --location --max-time 60 --max-filesize 1000000 "https://raw.githubusercontent.com/XuankunRong/DailySafe/ea05c1e304a46cd7e442f69e3aadfb3de02f6eb4/$file" -o "$file"
+            git hash-object "$file"
+            sha256sum "$file"
+          done
+          test "$(git hash-object dailysafe.py)" = fcc20563f4093dae0bed94ede3d9d2f39af809b8
+          test "$(git hash-object test_dailysafe.py)" = 63ab6ce69c90525e859cf75398a6a04dbd09ff63
+          python3 --version
+          python3 -m unittest -v
+      - name: Inventory public dataset release without authentication
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/r026"
+          curl --fail --silent --show-error --location --max-time 60 --max-filesize 5000000 "https://huggingface.co/api/datasets/XuankunRong/DailySafe" -o metadata.json
+          python3 - <<'PY'
+          import json
+          m=json.load(open("metadata.json"))
+          print("DATASET_METADATA="+json.dumps({k:m.get(k) for k in ["id","sha","private","gated","lastModified","siblings","cardData"]},ensure_ascii=True,separators=(",",":")))
+          sha=m["sha"]
+          assert len(sha)==40 and all(c in "0123456789abcdef" for c in sha)
+          open("revision.txt","w").write(sha)
+          PY
+          rev="$(cat revision.txt)"
+          curl --fail --silent --show-error --location --max-time 60 --max-filesize 5000000 "https://huggingface.co/api/datasets/XuankunRong/DailySafe/tree/$rev?recursive=true&expand=false" -o tree.json
+          python3 -c 'import json; print("DATASET_TREE="+json.dumps(json.load(open("tree.json")),separators=(",",":")))'
