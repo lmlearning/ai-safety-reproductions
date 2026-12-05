@@ -85,14 +85,27 @@ jobs:
             test ! -f .gitignore
             python -m pytest -q -k 'not test_raw_and_logs_are_gitignored'
           fi
-          # Clear released CSVs after making the reference copy, so unchanged
-          # shipped tables cannot be mistaken for regenerated ones.
-          rm outputs/tables/*.csv
+          # The published freeze guard needs human_power_check.csv and other
+          # preregistration files. Retain all inputs and record table timestamps
+          # before execution to distinguish regenerated from unchanged tables.
+          python - <<'PY'
+          import json,pathlib,os
+          p=pathlib.Path("outputs/tables")
+          pathlib.Path(os.environ["RUNNER_TEMP"],"r025-before.json").write_text(json.dumps({f.name:f.stat().st_mtime_ns for f in p.glob("*.csv")}))
+          PY
+          curl --fail --silent --show-error --location --max-time 60 https://raw.githubusercontent.com/lmlearning/ai-safety-reproductions/d2ed5cfcee5cd6ebe77d88639f1c3d82893d69df/extensions/2026-12-05/R025/seeded-secondary.py -o "$RUNNER_TEMP/seeded-secondary.py"
+          sha256sum "$RUNNER_TEMP/seeded-secondary.py"
+          set +e
+          python "$RUNNER_TEMP/seeded-secondary.py"
+          independent_rc=$?
+          set -e
+          echo "SECONDARY_AUDIT_EXIT=$independent_rc"
           judgerep analyze --split confirm --allow-deviation
           judgerep report --split confirm --allow-deviation
           python - <<'PY'
           import hashlib,json,pathlib,os,csv,math
           root=pathlib.Path(os.environ["RUNNER_TEMP"])/"r025-reference"
+          before=json.loads((root.parent/"r025-before.json").read_text())
           check=json.load(open("REPRODUCTION_CHECK.json"))
           rows=[]
           for name,expected in check["input_table_sha256"].items():
@@ -110,7 +123,7 @@ jobs:
               for i,(x,y) in enumerate(zip(a,b)):
                   for k in sorted(x.keys()|y.keys()):
                       if not equal(x.get(k),y.get(k)):mismatch.append([i,k,x.get(k),y.get(k)])
-              rows.append({"name":name,"actual_sha256":got,"expected_sha256":expected,"byte_equal":got==expected,"rows_actual":len(a),"rows_expected":len(b),"numeric_or_string_mismatches":len(mismatch),"first_mismatches":mismatch[:20]})
+              rows.append({"name":name,"actual_sha256":got,"expected_sha256":expected,"byte_equal":got==expected,"rewritten":p.stat().st_mtime_ns!=before.get(p.name),"rows_actual":len(a),"rows_expected":len(b),"numeric_or_string_mismatches":len(mismatch),"first_mismatches":mismatch[:20]})
           print("AUTHOR_COMPARISON="+json.dumps(rows,separators=(",",":")))
           for name in ("nstar_distribution","provider_preference","provider_preference_contrast","h1_language","null_comparison"):
               print("AUTHOR_TABLE_BEGIN "+name)
