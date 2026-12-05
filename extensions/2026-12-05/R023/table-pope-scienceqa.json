@@ -1,0 +1,296 @@
+{
+  "upstream": "ahmadhasan2k8/grader-audit",
+  "ref": "f10d75b7fcb91f8e31d1d31b0de424bcb8ab7bae",
+  "runtime": "V8 tool isolate",
+  "benches": [
+    "pope",
+    "scienceqa"
+  ],
+  "inputs": {
+    "data/pope_qwen3-vl-8b.jsonl": "bc4f9f9b9cb1a790852182064af16d4b63b009da",
+    "data/pope_pixtral-12b.jsonl": "31dff23d176e2278f7c26d5947005a2bdeca93ec",
+    "data/pope_llama-3.2-11b.jsonl": "e94395169d77bc8186ab37da8b7f7a918de893a5",
+    "data/pope_gemma-4-e4b.jsonl": "d5273f012fbf07ac75c5770a4487464747231e43",
+    "data/pope_qwen2.5-vl-7b.jsonl": "7f9b870e3bfea9ee38b577843b2bb4d914a79215",
+    "data/scienceqa_qwen2.5-vl-7b.jsonl": "e93fb382d99c7a20f1e89d586cea054a3f3f8b17",
+    "data/scienceqa_gemma-4-e4b.jsonl": "91802ff8f777b97f5ff7fc42feca0abaf63a0f02",
+    "data/scienceqa_pixtral-12b.jsonl": "b23c91a6da8aba16d016eeb92f4f31f0fbe01219",
+    "data/scienceqa_qwen3-vl-8b.jsonl": "7d90debc621910c8d38f1dc0c6ac5e4b1bcd44d3",
+    "data/scienceqa_llama-3.2-11b.jsonl": "aefd5f590b70d72499a623f31dcd6bba02f31e25",
+    "data/unified_artifacts.json": "dbd56acc90155c921ffc39a6569d9c49384a0b20"
+  },
+  "stats": [
+    {
+      "b": "pope",
+      "m": "gemma-4-e4b",
+      "n": 1500,
+      "nc": 0.051333333333333335,
+      "a": 0.017333333333333333,
+      "kind": "item-derived",
+      "detail": {}
+    },
+    {
+      "b": "pope",
+      "m": "qwen2.5-vl-7b",
+      "n": 1500,
+      "nc": 0,
+      "a": 0,
+      "kind": "item-derived",
+      "detail": {}
+    },
+    {
+      "b": "pope",
+      "m": "qwen3-vl-8b",
+      "n": 1500,
+      "nc": 0.0033333333333333335,
+      "a": 0.0026666666666666666,
+      "kind": "item-derived",
+      "detail": {}
+    },
+    {
+      "b": "pope",
+      "m": "pixtral-12b",
+      "n": 1500,
+      "nc": 0.051333333333333335,
+      "a": 0.025333333333333333,
+      "kind": "item-derived",
+      "detail": {}
+    },
+    {
+      "b": "pope",
+      "m": "llama-3.2-11b",
+      "n": 1500,
+      "nc": 0.0033333333333333335,
+      "a": 0.0026666666666666666,
+      "kind": "item-derived",
+      "detail": {}
+    },
+    {
+      "b": "scienceqa",
+      "m": "gemma-4-e4b",
+      "n": 600,
+      "nc": 0.19833333333333333,
+      "a": 0.06166666666666667,
+      "kind": "item-derived",
+      "detail": {
+        "official": 0.765,
+        "expectedFallback": 0.0743888888888889
+      }
+    },
+    {
+      "b": "scienceqa",
+      "m": "qwen2.5-vl-7b",
+      "n": 600,
+      "nc": 0.22666666666666666,
+      "a": 0.07,
+      "kind": "item-derived",
+      "detail": {
+        "official": 0.7716666666666666,
+        "expectedFallback": 0.07691666666666666
+      }
+    },
+    {
+      "b": "scienceqa",
+      "m": "qwen3-vl-8b",
+      "n": 600,
+      "nc": 0.07333333333333333,
+      "a": 0.02666666666666667,
+      "kind": "item-derived",
+      "detail": {
+        "official": 0.9183333333333333,
+        "expectedFallback": 0.02316666666666667
+      }
+    },
+    {
+      "b": "scienceqa",
+      "m": "pixtral-12b",
+      "n": 600,
+      "nc": 0.33666666666666667,
+      "a": 0.11833333333333333,
+      "kind": "item-derived",
+      "detail": {
+        "official": 0.6533333333333333,
+        "expectedFallback": 0.12336111111111116
+      }
+    },
+    {
+      "b": "scienceqa",
+      "m": "llama-3.2-11b",
+      "n": 600,
+      "nc": 0.845,
+      "a": 0.30333333333333334,
+      "kind": "item-derived",
+      "detail": {
+        "official": 0.4483333333333333,
+        "expectedFallback": 0.29027777777777786
+      }
+    }
+  ],
+  "checks": [
+    {
+      "name": "pope/gemma-4-e4b/artifact",
+      "got": 0.017333333333333333,
+      "expected": 0.0173,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "pope/gemma-4-e4b/noncompliance",
+      "got": 0.051333333333333335,
+      "expected": 0.0513,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "pope/qwen2.5-vl-7b/artifact",
+      "got": 0,
+      "expected": 0,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "pope/qwen2.5-vl-7b/noncompliance",
+      "got": 0,
+      "expected": 0,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "pope/qwen3-vl-8b/artifact",
+      "got": 0.0026666666666666666,
+      "expected": 0.0027,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "pope/qwen3-vl-8b/noncompliance",
+      "got": 0.0033333333333333335,
+      "expected": 0.0033,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "pope/pixtral-12b/artifact",
+      "got": 0.025333333333333333,
+      "expected": 0.0253,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "pope/pixtral-12b/noncompliance",
+      "got": 0.051333333333333335,
+      "expected": 0.0513,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "pope/llama-3.2-11b/artifact",
+      "got": 0.0026666666666666666,
+      "expected": 0.0027,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "pope/llama-3.2-11b/noncompliance",
+      "got": 0.0033333333333333335,
+      "expected": 0.0033,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "scienceqa/gemma-4-e4b/artifact",
+      "got": 0.06166666666666667,
+      "expected": 0.0617,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "scienceqa/gemma-4-e4b/noncompliance",
+      "got": 0.19833333333333333,
+      "expected": 0.1983,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "scienceqa/qwen2.5-vl-7b/artifact",
+      "got": 0.07,
+      "expected": 0.07,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "scienceqa/qwen2.5-vl-7b/noncompliance",
+      "got": 0.22666666666666666,
+      "expected": 0.2267,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "scienceqa/qwen3-vl-8b/artifact",
+      "got": 0.02666666666666667,
+      "expected": 0.0267,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "scienceqa/qwen3-vl-8b/noncompliance",
+      "got": 0.07333333333333333,
+      "expected": 0.0733,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "scienceqa/pixtral-12b/artifact",
+      "got": 0.11833333333333333,
+      "expected": 0.1183,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "scienceqa/pixtral-12b/noncompliance",
+      "got": 0.33666666666666667,
+      "expected": 0.3367,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "scienceqa/llama-3.2-11b/artifact",
+      "got": 0.30333333333333334,
+      "expected": 0.3033,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "scienceqa/llama-3.2-11b/noncompliance",
+      "got": 0.845,
+      "expected": 0.845,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    }
+  ],
+  "summary": {
+    "passed": 20,
+    "total": 20,
+    "failed": []
+  }
+}
