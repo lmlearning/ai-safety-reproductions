@@ -1,0 +1,1516 @@
+{
+  "note": "Independent JS implementation of pre-execution Python tree comparator, executed against all eight pinned reference/actual pairs. No numerical tolerance changes. Standalone wrapper not executed.",
+  "summary": {
+    "jobs": 8,
+    "total": 7200,
+    "passed": 6977,
+    "boolean_checks": 152,
+    "boolean_failures": 0,
+    "platform_failures": 8,
+    "max_primary_effect_error": 0.00007589859265100252
+  },
+  "results": [
+    {
+      "name": "phase_c-final-e1",
+      "actual_blob": "1f1e5f94294aae63c1e5715b5c385bfcedd185fa",
+      "expected_blob": "1ad1ca9ba53831392d367820dda4a8e00d3ab7f1",
+      "comparison": {
+        "total": 959,
+        "passed": 942,
+        "failures": [
+          {
+            "path": "metadata/r_version",
+            "actual": "R version 4.6.0 (2026-04-24)",
+            "expected": "R version 4.6.0 (2026-04-24 ucrt)",
+            "passed": false
+          },
+          {
+            "path": "primary/coefficients/16/z",
+            "actual": -0.435085247152754,
+            "expected": -0.434620894631958,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_citation_covariate/coefficients/17/z",
+            "actual": 0.150459527713483,
+            "expected": 0.150664950057455,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/14/z",
+            "actual": -0.396163250488638,
+            "expected": -0.396687254804505,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/16/z",
+            "actual": -0.289531459627366,
+            "expected": -0.290243142005147,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_stage_as_factor/coefficients/6/estimate",
+            "actual": -0.174717495983628,
+            "expected": -0.174489884795126,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_stage_as_factor/coefficients/6/z",
+            "actual": -0.755731098038955,
+            "expected": -0.754741851611853,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_stage_as_factor/coefficients/8/estimate",
+            "actual": -0.0661100149716835,
+            "expected": -0.0662391621424654,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_stage_as_factor/coefficients/8/z",
+            "actual": -0.309016498306148,
+            "expected": -0.309612191106358,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_stage_as_factor/coefficients/14/estimate",
+            "actual": 0.00267455846111855,
+            "expected": 0.00246462798928523,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_stage_as_factor/coefficients/14/z",
+            "actual": 0.011369721728454,
+            "expected": 0.0104772321358864,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_stage_as_factor/coefficients/16/estimate",
+            "actual": 0.176670594099169,
+            "expected": 0.176463993052759,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_stage_as_factor/coefficients/16/z",
+            "actual": 0.761564037310333,
+            "expected": 0.760668835147937,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_stage_as_factor/coefficients/20/estimate",
+            "actual": 0.131104357189785,
+            "expected": 0.130885280772277,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_stage_as_factor/coefficients/20/z",
+            "actual": 0.425318569121273,
+            "expected": 0.424606349609079,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_stage_as_factor/coefficients/25/estimate",
+            "actual": 0.180655153665181,
+            "expected": 0.180854621698126,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_stage_as_factor/coefficients/25/z",
+            "actual": 0.584651430370566,
+            "expected": 0.585295037782675,
+            "passed": false
+          }
+        ],
+        "boolean_checks": 20,
+        "boolean_failures": 0
+      },
+      "agreement_with_logged_python": true,
+      "primary_effect": {
+        "actual": 0.518748263924928,
+        "expected": 0.518784261271717,
+        "absolute_error": 0.00003599734678894073
+      }
+    },
+    {
+      "name": "phase_c-final-e2",
+      "run": 47555098704,
+      "job": 145783406203,
+      "actual_blob": "ca4004aa44351d3ea82671dd5b4a5815ea0c8acd",
+      "expected_blob": "b181be87a04c0c67140f593c38a10ceec983be65",
+      "comparison": {
+        "total": 841,
+        "passed": 819,
+        "failures": [
+          {
+            "path": "metadata/r_version",
+            "actual": "R version 4.6.0 (2026-04-24)",
+            "expected": "R version 4.6.0 (2026-04-24 ucrt)",
+            "passed": false
+          },
+          {
+            "path": "primary_open_weights/coefficients/12/or_ci_lo",
+            "actual": 0.105840071310373,
+            "expected": 0.105957457724953,
+            "passed": false
+          },
+          {
+            "path": "primary_open_weights/coefficients/15/estimate",
+            "actual": 0.225672767527545,
+            "expected": 0.226082776605848,
+            "passed": false
+          },
+          {
+            "path": "primary_open_weights/coefficients/15/z",
+            "actual": 0.56134035587191,
+            "expected": 0.562302217814991,
+            "passed": false
+          },
+          {
+            "path": "primary_open_weights/coefficients/20/estimate",
+            "actual": 0.539943361011034,
+            "expected": 0.538935253510895,
+            "passed": false
+          },
+          {
+            "path": "primary_open_weights/coefficients/20/odds_ratio",
+            "actual": 1.71590967204353,
+            "expected": 1.71418072226362,
+            "passed": false
+          },
+          {
+            "path": "primary_open_weights/coefficients/20/or_ci_hi",
+            "actual": 5.64094647071487,
+            "expected": 5.63456800452802,
+            "passed": false
+          },
+          {
+            "path": "primary_open_weights/coefficients/20/z",
+            "actual": 0.889221056216011,
+            "expected": 0.887652772408188,
+            "passed": false
+          },
+          {
+            "path": "primary_open_weights/coefficients/25/estimate",
+            "actual": 0.0612530011261768,
+            "expected": 0.0609904260355499,
+            "passed": false
+          },
+          {
+            "path": "primary_open_weights/coefficients/25/z",
+            "actual": 0.185429313903854,
+            "expected": 0.184629460661307,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_citation_covariate/coefficients/1/estimate",
+            "actual": 0.0315447917238719,
+            "expected": 0.0311720461855207,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_citation_covariate/coefficients/1/z",
+            "actual": 0.0754484204688736,
+            "expected": 0.0745518018833838,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_citation_covariate/coefficients/16/estimate",
+            "actual": -0.215160679531869,
+            "expected": -0.214694253532206,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_citation_covariate/coefficients/16/z",
+            "actual": -0.457877754757313,
+            "expected": -0.456860949889931,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_citation_covariate/coefficients/21/estimate",
+            "actual": -0.0271991082887125,
+            "expected": -0.0273860537275503,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_citation_covariate/coefficients/21/z",
+            "actual": -0.038703110427966,
+            "expected": -0.0389670389982276,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/2/or_ci_hi",
+            "actual": 0.335941108545379,
+            "expected": 0.335558298848894,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/10/odds_ratio",
+            "actual": 9.19475537431412,
+            "expected": 9.20981891180668,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/10/or_ci_hi",
+            "actual": 51.4925297423309,
+            "expected": 51.5910242211416,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/10/or_ci_lo",
+            "actual": 1.64186002933892,
+            "expected": 1.64409925309281,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/25/estimate",
+            "actual": -0.0656924203808338,
+            "expected": -0.0659070809316262,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/25/z",
+            "actual": -0.196596000481181,
+            "expected": -0.197231269505102,
+            "passed": false
+          }
+        ],
+        "boolean_checks": 18,
+        "boolean_failures": 0
+      },
+      "agreement_with_logged_python": true,
+      "primary_effect": {
+        "actual": 0.477971491878136,
+        "expected": 0.477972933479536,
+        "absolute_error": 0.0000014416014000318
+      }
+    },
+    {
+      "name": "phase_c-registered-e1",
+      "actual_blob": "96361367cb596264a21f13c46d198524556022ae",
+      "expected_blob": "7ceb4b121d21c0503dccf6c6417881be349b6a0c",
+      "comparison": {
+        "total": 959,
+        "passed": 884,
+        "failures": [
+          {
+            "path": "metadata/r_version",
+            "actual": "R version 4.6.0 (2026-04-24)",
+            "expected": "R version 4.6.0 (2026-04-24 ucrt)",
+            "passed": false
+          },
+          {
+            "path": "primary/coefficients/16/estimate",
+            "actual": 0.00174976584733297,
+            "expected": 0.00163804605318748,
+            "passed": false
+          },
+          {
+            "path": "primary/coefficients/16/z",
+            "actual": 0.0179947210206988,
+            "expected": 0.0168457519377791,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_citation_covariate/coefficients/12/z",
+            "actual": 0.0664752059056682,
+            "expected": 0.066911535446926,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/0/or_ci_hi",
+            "actual": 0.0933201841622201,
+            "expected": 0.0916869363620636,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/0/or_ci_lo",
+            "actual": 0.0251607080776146,
+            "expected": 0.0255491816128287,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/0/std_error",
+            "actual": 0.334381870410174,
+            "expected": 0.325968903830685,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/0/z",
+            "actual": -9.0528092260389,
+            "expected": -9.29003548031462,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/1/or_ci_hi",
+            "actual": 3.76307115972371,
+            "expected": 3.65897078778258,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/1/or_ci_lo",
+            "actual": 1.43486154437398,
+            "expected": 1.4780248456263,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/1/p_holm",
+            "actual": 0.00243283245158419,
+            "expected": 0.0010509181184522,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/1/p_value",
+            "actual": 0.000608208112896048,
+            "expected": 0.000262729529613049,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/1/std_error",
+            "actual": 0.245965504878732,
+            "expected": 0.231247940474209,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/1/z",
+            "actual": 3.42792738850533,
+            "expected": 3.64952122723581,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/2/estimate",
+            "actual": 0.224952634947147,
+            "expected": 0.23558828062946,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/2/odds_ratio",
+            "actual": 1.25226340126496,
+            "expected": 1.26565310897858,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/2/or_ci_hi",
+            "actual": 2.01550921594337,
+            "expected": 2.02280620222345,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/2/or_ci_lo",
+            "actual": 0.778048353112441,
+            "expected": 0.791908681368672,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/2/p_value",
+            "actual": 0.354229981794941,
+            "expected": 0.324749237436997,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/2/std_error",
+            "actual": 0.242820401245133,
+            "expected": 0.239237802044151,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/2/z",
+            "actual": 0.926415712162716,
+            "expected": 0.984745214244957,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/3/or_ci_hi",
+            "actual": 11.7454673296402,
+            "expected": 11.6605920487092,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/3/or_ci_lo",
+            "actual": 5.16160214981366,
+            "expected": 5.19224064153703,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/3/std_error",
+            "actual": 0.209753951608779,
+            "expected": 0.206394003974119,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/3/z",
+            "actual": 9.78459380849317,
+            "expected": 9.9406479924842,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/5/odds_ratio",
+            "actual": 0.261059130077427,
+            "expected": 0.261363678041687,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/5/or_ci_lo",
+            "actual": 0.181712242183589,
+            "expected": 0.182024547565734,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/5/std_error",
+            "actual": 0.184861858486133,
+            "expected": 0.184580578027949,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/6/estimate",
+            "actual": 0.102979345117098,
+            "expected": 0.0979708489904431,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/6/odds_ratio",
+            "actual": 1.10846851355221,
+            "expected": 1.10293063309845,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/6/or_ci_hi",
+            "actual": 1.25976746316013,
+            "expected": 1.2497576059611,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/6/or_ci_lo",
+            "actual": 0.97534067315442,
+            "expected": 0.973353533216921,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/6/p_holm",
+            "actual": 0.344051571906092,
+            "expected": 0.373309412362456,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/6/p_value",
+            "actual": 0.114683857302031,
+            "expected": 0.124436470787485,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/6/std_error",
+            "actual": 0.0652806922861862,
+            "expected": 0.0637658494107395,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/6/z",
+            "actual": 1.57748549395958,
+            "expected": 1.53641565031741,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/7/or_ci_hi",
+            "actual": 0.782552460328136,
+            "expected": 0.776074996172789,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/7/or_ci_lo",
+            "actual": 0.587910190626618,
+            "expected": 0.59282393179053,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/7/p_holm",
+            "actual": 5.16664441764851e-7,
+            "expected": 8.05569206212019e-8,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/7/p_value",
+            "actual": 1.0333288835297e-7,
+            "expected": 1.61113841242404e-8,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/7/std_error",
+            "actual": 0.0729571474711364,
+            "expected": 0.0687134351082112,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/7/z",
+            "actual": -5.32076310239421,
+            "expected": -5.64928789211231,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/9/estimate",
+            "actual": 0.357649649753175,
+            "expected": 0.3572144702269,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/9/std_error",
+            "actual": 0.0709835375435673,
+            "expected": 0.0708498742584383,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/12/estimate",
+            "actual": -0.371908734256921,
+            "expected": -0.373069130764352,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/12/odds_ratio",
+            "actual": 0.689417159822464,
+            "expected": 0.688617626535576,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/12/or_ci_hi",
+            "actual": 1.14215317882888,
+            "expected": 1.140753414916,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/12/or_ci_lo",
+            "actual": 0.416140347081135,
+            "expected": 0.415685133504866,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/12/z",
+            "actual": -1.44392455600715,
+            "expected": -1.44861887410477,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/13/estimate",
+            "actual": 0.47237885325586,
+            "expected": 0.470882011761136,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/13/odds_ratio",
+            "actual": 1.60380487534301,
+            "expected": 1.60140602945008,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/13/or_ci_hi",
+            "actual": 2.48471488714478,
+            "expected": 2.47969661048944,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/13/std_error",
+            "actual": 0.223360770718306,
+            "expected": 0.223092980228832,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/13/z",
+            "actual": 2.1148693736001,
+            "expected": 2.11069846876464,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/14/estimate",
+            "actual": -0.0361861046547342,
+            "expected": -0.0359286599340134,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/14/z",
+            "actual": -0.443365328537794,
+            "expected": -0.440295515765202,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/16/estimate",
+            "actual": 0.0316817032076922,
+            "expected": 0.0320096281684961,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/16/z",
+            "actual": 0.321723256113321,
+            "expected": 0.325117515071389,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/17/estimate",
+            "actual": 0.260999754516253,
+            "expected": 0.261448783989801,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/17/std_error",
+            "actual": 0.0843461590777968,
+            "expected": 0.0842185795159168,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/17/z",
+            "actual": 3.09438814250593,
+            "expected": 3.10440742995895,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_stage_as_factor/coefficients/8/estimate",
+            "actual": 0.0531655852670897,
+            "expected": 0.0533174193731863,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_stage_as_factor/coefficients/8/z",
+            "actual": 0.233314758045134,
+            "expected": 0.233983871135871,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_stage_as_factor/coefficients/10/estimate",
+            "actual": 0.107923940775329,
+            "expected": 0.108081688324225,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_stage_as_factor/coefficients/10/z",
+            "actual": 0.480933449390113,
+            "expected": 0.481642345508151,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_stage_as_factor/coefficients/14/z",
+            "actual": 0.10051763826946,
+            "expected": 0.1009017862447,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_stage_as_factor/coefficients/16/estimate",
+            "actual": 0.0997180779550761,
+            "expected": 0.0998371796740459,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_stage_as_factor/coefficients/16/z",
+            "actual": 0.39421678038992,
+            "expected": 0.394693048695093,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_stage_as_factor/coefficients/17/estimate",
+            "actual": -0.0561121724426039,
+            "expected": -0.0557957543570437,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_stage_as_factor/coefficients/17/z",
+            "actual": -0.161675166018161,
+            "expected": -0.160754107653884,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_stage_as_factor/coefficients/22/estimate",
+            "actual": 0.134266295899455,
+            "expected": 0.134702282766643,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_stage_as_factor/coefficients/22/z",
+            "actual": 0.309369323453962,
+            "expected": 0.310364903795568,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_stage_as_factor/coefficients/31/estimate",
+            "actual": -0.417110757997888,
+            "expected": -0.417567954954014,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_stage_as_factor/coefficients/31/z",
+            "actual": -0.95493079210181,
+            "expected": -0.955950154047414,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_stage_as_factor/coefficients/32/estimate",
+            "actual": -0.443402011125528,
+            "expected": -0.443848382524316,
+            "passed": false
+          }
+        ],
+        "boolean_checks": 20,
+        "boolean_failures": 0
+      },
+      "agreement_with_logged_python": true,
+      "primary_effect": {
+        "actual": 0.453122971204993,
+        "expected": 0.453143946132248,
+        "absolute_error": 0.00002097492725500194
+      }
+    },
+    {
+      "name": "phase_c-registered-e2",
+      "run": 47544405397,
+      "job": 145749662382,
+      "actual_blob": "40ee486c5d21fbc4c44292ed0dbafb087d897820",
+      "expected_blob": "8ae4bd032cae23785688658fdd94b64a85b2d7c6",
+      "comparison": {
+        "total": 841,
+        "passed": 785,
+        "failures": [
+          {
+            "path": "metadata/r_version",
+            "actual": "R version 4.6.0 (2026-04-24)",
+            "expected": "R version 4.6.0 (2026-04-24 ucrt)",
+            "passed": false
+          },
+          {
+            "path": "primary_open_weights/coefficients/24/estimate",
+            "actual": 0.675839782056553,
+            "expected": 0.674945434617587,
+            "passed": false
+          },
+          {
+            "path": "primary_open_weights/coefficients/24/or_ci_hi",
+            "actual": 5.97054516141944,
+            "expected": 5.96419158734882,
+            "passed": false
+          },
+          {
+            "path": "primary_open_weights/coefficients/24/z",
+            "actual": 1.19228035161758,
+            "expected": 1.19088521470166,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_citation_covariate/coefficients/1/estimate",
+            "actual": 0.0762781417182306,
+            "expected": 0.0767009248260976,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_citation_covariate/coefficients/1/z",
+            "actual": 0.168219311717772,
+            "expected": 0.169169557003969,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_citation_covariate/coefficients/13/estimate",
+            "actual": -0.502067740946468,
+            "expected": -0.503274436841482,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_citation_covariate/coefficients/13/odds_ratio",
+            "actual": 0.605277807165899,
+            "expected": 0.60454786142049,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_citation_covariate/coefficients/13/or_ci_hi",
+            "actual": 2.57886539054905,
+            "expected": 2.57612460169497,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_citation_covariate/coefficients/13/or_ci_lo",
+            "actual": 0.142062949539821,
+            "expected": 0.141871288565631,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_citation_covariate/coefficients/13/z",
+            "actual": -0.678917458093013,
+            "expected": -0.680481906675042,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_citation_covariate/coefficients/16/estimate",
+            "actual": -0.236395966228325,
+            "expected": -0.236840221104136,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_citation_covariate/coefficients/16/z",
+            "actual": -0.470635156180794,
+            "expected": -0.47156003760103,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_citation_covariate/coefficients/21/estimate",
+            "actual": -0.061051534154953,
+            "expected": -0.0598462651221105,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_citation_covariate/coefficients/21/odds_ratio",
+            "actual": 0.940774756494671,
+            "expected": 0.941909326769416,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_citation_covariate/coefficients/21/or_ci_hi",
+            "actual": 4.06064574391737,
+            "expected": 4.06612075461444,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_citation_covariate/coefficients/21/or_ci_lo",
+            "actual": 0.217959703523356,
+            "expected": 0.218191547520664,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_citation_covariate/coefficients/21/z",
+            "actual": -0.0818239443994531,
+            "expected": -0.0802007950792605,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/1/estimate",
+            "actual": -3.10480539629532,
+            "expected": -3.09984058022825,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/1/odds_ratio",
+            "actual": 0.0448332424254599,
+            "expected": 0.0450563846996066,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/1/or_ci_hi",
+            "actual": 0.175833514721962,
+            "expected": 0.176731487123931,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/1/z",
+            "actual": -4.45292068836803,
+            "expected": -4.44538007288087,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/2/odds_ratio",
+            "actual": 0.0712137144020273,
+            "expected": 0.071341929248386,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/2/or_ci_hi",
+            "actual": 0.376852718380215,
+            "expected": 0.37793127688772,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/2/z",
+            "actual": -3.10794504769574,
+            "expected": -3.10385605115294,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/9/estimate",
+            "actual": 4.82563648053367,
+            "expected": 4.8207794497616,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/9/odds_ratio",
+            "actual": 124.665790485889,
+            "expected": 124.06175300706,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/9/or_ci_hi",
+            "actual": 508.203520747073,
+            "expected": 505.751487236756,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/9/or_ci_lo",
+            "actual": 30.5813688473174,
+            "expected": 30.4325720192688,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/9/z",
+            "actual": 6.73054891959913,
+            "expected": 6.72367674251171,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/10/odds_ratio",
+            "actual": 9.27207346793862,
+            "expected": 9.2555683466548,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/10/or_ci_lo",
+            "actual": 1.58939032882199,
+            "expected": 1.58493334478449,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/10/z",
+            "actual": 2.47488867717809,
+            "expected": 2.4714702573519,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/12/estimate",
+            "actual": -1.01623271137618,
+            "expected": -1.01746457943023,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/12/odds_ratio",
+            "actual": 0.361955967470632,
+            "expected": 0.361510359998487,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/12/or_ci_hi",
+            "actual": 1.33322184791042,
+            "expected": 1.33134067647548,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/12/or_ci_lo",
+            "actual": 0.0982673083200208,
+            "expected": 0.0981640106814862,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/12/z",
+            "actual": -1.52763606649674,
+            "expected": -1.5296991817165,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/13/estimate",
+            "actual": 0.616827695477948,
+            "expected": 0.616206459684235,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/13/z",
+            "actual": 1.61273450291611,
+            "expected": 1.61063016656711,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/15/estimate",
+            "actual": 0.442754895979418,
+            "expected": 0.441116787091016,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/15/odds_ratio",
+            "actual": 1.5569906628976,
+            "expected": 1.55444223052828,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/15/or_ci_hi",
+            "actual": 3.80589474375632,
+            "expected": 3.79873668300019,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/15/or_ci_lo",
+            "actual": 0.636964521503734,
+            "expected": 0.636077425124761,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/15/z",
+            "actual": 0.970896534837688,
+            "expected": 0.967569023148368,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/20/estimate",
+            "actual": 0.404377157150193,
+            "expected": 0.405575234767639,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/20/odds_ratio",
+            "actual": 1.49836896096916,
+            "expected": 1.50016519908546,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/20/or_ci_hi",
+            "actual": 5.60231171911028,
+            "expected": 5.60803415544647,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/20/or_ci_lo",
+            "actual": 0.400746987272667,
+            "expected": 0.401298487521059,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/20/z",
+            "actual": 0.600973130607116,
+            "expected": 0.602834657230967,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/23/odds_ratio",
+            "actual": 0.171753666081741,
+            "expected": 0.172022198227439,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/23/or_ci_hi",
+            "actual": 0.428956323742797,
+            "expected": 0.429524076114857,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/23/or_ci_lo",
+            "actual": 0.0687699893432645,
+            "expected": 0.068894011601546,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/24/estimate",
+            "actual": 0.548848905187856,
+            "expected": 0.549655290925208,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/24/or_ci_hi",
+            "actual": 5.36255529364856,
+            "expected": 5.3686126601237,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/24/z",
+            "actual": 0.951470010316725,
+            "expected": 0.952596175374442,
+            "passed": false
+          }
+        ],
+        "boolean_checks": 18,
+        "boolean_failures": 0
+      },
+      "agreement_with_logged_python": true,
+      "primary_effect": {
+        "actual": 0.334551494130183,
+        "expected": 0.334551588235434,
+        "absolute_error": 9.410525103614731e-8
+      }
+    },
+    {
+      "name": "phase_c15-final-e1",
+      "run": 47544405397,
+      "job": 145749662306,
+      "actual_blob": "2911a3b1509fd65a586fb6f2f230e875d7ca3333",
+      "expected_blob": "492bef608ce5108833b4fb1824c40bc03d92e4a6",
+      "comparison": {
+        "total": 959,
+        "passed": 954,
+        "failures": [
+          {
+            "path": "metadata/r_version",
+            "actual": "R version 4.6.0 (2026-04-24)",
+            "expected": "R version 4.6.0 (2026-04-24 ucrt)",
+            "passed": false
+          },
+          {
+            "path": "sensitivity_citation_covariate/coefficients/4/z",
+            "actual": 0.161152946922521,
+            "expected": 0.160525590972209,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_citation_covariate/coefficients/9/z",
+            "actual": 0.287746877360958,
+            "expected": 0.288186950761634,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/6/z",
+            "actual": -0.377009291294441,
+            "expected": -0.377403549349406,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_stage_as_factor/coefficients/19/z",
+            "actual": -0.327703312383882,
+            "expected": -0.328203210430862,
+            "passed": false
+          }
+        ],
+        "boolean_checks": 20,
+        "boolean_failures": 0
+      },
+      "agreement_with_logged_python": true,
+      "primary_effect": {
+        "actual": 0.366678041416275,
+        "expected": 0.366604819905858,
+        "absolute_error": 0.00007322151041699865
+      }
+    },
+    {
+      "name": "phase_c15-final-e2",
+      "run": 47544405397,
+      "job": 145749662335,
+      "actual_blob": "710c570f75ea199201a24ec11a46001f40b7b638",
+      "expected_blob": "7a3998d68f0dbccca852ca0d14ca535a5c4fcf11",
+      "comparison": {
+        "total": 841,
+        "passed": 820,
+        "failures": [
+          {
+            "path": "metadata/r_version",
+            "actual": "R version 4.6.0 (2026-04-24)",
+            "expected": "R version 4.6.0 (2026-04-24 ucrt)",
+            "passed": false
+          },
+          {
+            "path": "primary_open_weights/coefficients/12/estimate",
+            "actual": -0.190359120594419,
+            "expected": -0.190592587534356,
+            "passed": false
+          },
+          {
+            "path": "primary_open_weights/coefficients/12/z",
+            "actual": -0.949234622205402,
+            "expected": -0.950391750395806,
+            "passed": false
+          },
+          {
+            "path": "primary_open_weights/coefficients/13/estimate",
+            "actual": 0.156228541872973,
+            "expected": 0.155821154872756,
+            "passed": false
+          },
+          {
+            "path": "primary_open_weights/coefficients/13/z",
+            "actual": 0.475809607909703,
+            "expected": 0.474578157926962,
+            "passed": false
+          },
+          {
+            "path": "primary_open_weights/coefficients/14/estimate",
+            "actual": 0.343069689184044,
+            "expected": 0.342671507785133,
+            "passed": false
+          },
+          {
+            "path": "primary_open_weights/coefficients/14/z",
+            "actual": 1.35662114838457,
+            "expected": 1.35506542994588,
+            "passed": false
+          },
+          {
+            "path": "primary_open_weights/coefficients/22/estimate",
+            "actual": 0.0540490317054178,
+            "expected": 0.0544763480402497,
+            "passed": false
+          },
+          {
+            "path": "primary_open_weights/coefficients/22/z",
+            "actual": 0.200753486570031,
+            "expected": 0.202343138399163,
+            "passed": false
+          },
+          {
+            "path": "primary_open_weights/coefficients/23/estimate",
+            "actual": 0.196400039582104,
+            "expected": 0.196617049927365,
+            "passed": false
+          },
+          {
+            "path": "primary_open_weights/coefficients/23/z",
+            "actual": 0.954702311301405,
+            "expected": 0.955748171285892,
+            "passed": false
+          },
+          {
+            "path": "primary_open_weights/coefficients/24/estimate",
+            "actual": 0.0525971296003326,
+            "expected": 0.0529232649193178,
+            "passed": false
+          },
+          {
+            "path": "primary_open_weights/coefficients/24/z",
+            "actual": 0.157319245516318,
+            "expected": 0.158298488185243,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_citation_covariate/coefficients/14/estimate",
+            "actual": 0.128297821894255,
+            "expected": 0.1284807890527,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_citation_covariate/coefficients/14/z",
+            "actual": 0.394241106261821,
+            "expected": 0.394802696842739,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_citation_covariate/coefficients/24/estimate",
+            "actual": 0.0552200516706665,
+            "expected": 0.0548774516157936,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_citation_covariate/coefficients/24/z",
+            "actual": 0.231659270492499,
+            "expected": 0.230223155863752,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_citation_covariate/coefficients/25/estimate",
+            "actual": 0.179457618187723,
+            "expected": 0.179206316966385,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_citation_covariate/coefficients/25/z",
+            "actual": 0.534926366620259,
+            "expected": 0.53417826105677,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/22/estimate",
+            "actual": 0.100897467390668,
+            "expected": 0.100773345469172,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/22/z",
+            "actual": 0.389875776558607,
+            "expected": 0.38939207087331,
+            "passed": false
+          }
+        ],
+        "boolean_checks": 18,
+        "boolean_failures": 0
+      },
+      "agreement_with_logged_python": true,
+      "primary_effect": {
+        "actual": 0.415476889171343,
+        "expected": 0.41546733097902,
+        "absolute_error": 0.000009558192323011472
+      }
+    },
+    {
+      "name": "phase_c15-registered-e1",
+      "run": 47544405397,
+      "job": 145749662077,
+      "actual_blob": "6efc24464405940847f4467c6df30a42f1c03188",
+      "expected_blob": "aaff23d5a37b1d6cfaff930e6188153cf4363782",
+      "comparison": {
+        "total": 959,
+        "passed": 946,
+        "failures": [
+          {
+            "path": "metadata/r_version",
+            "actual": "R version 4.6.0 (2026-04-24)",
+            "expected": "R version 4.6.0 (2026-04-24 ucrt)",
+            "passed": false
+          },
+          {
+            "path": "primary/coefficients/4/estimate",
+            "actual": -0.125024156605281,
+            "expected": -0.124889880054854,
+            "passed": false
+          },
+          {
+            "path": "primary/coefficients/4/z",
+            "actual": -0.914694448071176,
+            "expected": -0.913709837998333,
+            "passed": false
+          },
+          {
+            "path": "primary/coefficients/8/z",
+            "actual": 0.449353763429515,
+            "expected": 0.448719735118523,
+            "passed": false
+          },
+          {
+            "path": "primary/coefficients/14/z",
+            "actual": 0.416114715735189,
+            "expected": 0.416759213792048,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_citation_covariate/coefficients/9/z",
+            "actual": -0.0201904949555872,
+            "expected": -0.0190903980295211,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_citation_covariate/coefficients/12/estimate",
+            "actual": 0.0182301235182214,
+            "expected": 0.0184626818917326,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_citation_covariate/coefficients/12/z",
+            "actual": 0.0995866916922987,
+            "expected": 0.100857489660358,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_citation_covariate/coefficients/15/z",
+            "actual": 0.220307219086948,
+            "expected": 0.219257552229852,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_citation_covariate/coefficients/18/z",
+            "actual": -0.103139518947331,
+            "expected": -0.104380490533553,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/6/z",
+            "actual": -0.169670956219535,
+            "expected": -0.170159122926711,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/8/z",
+            "actual": 0.445761777917832,
+            "expected": 0.445234984994537,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/14/z",
+            "actual": 0.278795495390874,
+            "expected": 0.279203373374841,
+            "passed": false
+          }
+        ],
+        "boolean_checks": 20,
+        "boolean_failures": 0
+      },
+      "agreement_with_logged_python": true,
+      "primary_effect": {
+        "actual": 0.312553563677041,
+        "expected": 0.31247766508439,
+        "absolute_error": 0.00007589859265100252
+      }
+    },
+    {
+      "name": "phase_c15-registered-e2",
+      "run": 47561389787,
+      "job": 145803236147,
+      "actual_blob": "63f417a962a012e221fc3c56e0f2946602e318be",
+      "expected_blob": "232dd9cea1e720a95ecfa3065269a02be5ec37d1",
+      "comparison": {
+        "total": 841,
+        "passed": 827,
+        "failures": [
+          {
+            "path": "metadata/r_version",
+            "actual": "R version 4.6.0 (2026-04-24)",
+            "expected": "R version 4.6.0 (2026-04-24 ucrt)",
+            "passed": false
+          },
+          {
+            "path": "primary_open_weights/coefficients/13/estimate",
+            "actual": -0.180618466233204,
+            "expected": -0.181324786239977,
+            "passed": false
+          },
+          {
+            "path": "primary_open_weights/coefficients/13/z",
+            "actual": -0.517683452771573,
+            "expected": -0.519743462144161,
+            "passed": false
+          },
+          {
+            "path": "primary_open_weights/coefficients/14/estimate",
+            "actual": 0.0170144354135716,
+            "expected": 0.0167771158688233,
+            "passed": false
+          },
+          {
+            "path": "primary_open_weights/coefficients/14/z",
+            "actual": 0.0643578545799279,
+            "expected": 0.0634599696688629,
+            "passed": false
+          },
+          {
+            "path": "primary_open_weights/coefficients/18/estimate",
+            "actual": 0.0793327468772446,
+            "expected": 0.079096672266866,
+            "passed": false
+          },
+          {
+            "path": "primary_open_weights/coefficients/18/z",
+            "actual": 0.472414582071398,
+            "expected": 0.470998011158736,
+            "passed": false
+          },
+          {
+            "path": "primary_open_weights/coefficients/20/estimate",
+            "actual": -0.149089917130257,
+            "expected": -0.148849689148268,
+            "passed": false
+          },
+          {
+            "path": "primary_open_weights/coefficients/20/z",
+            "actual": -0.652260580739151,
+            "expected": -0.651202234207225,
+            "passed": false
+          },
+          {
+            "path": "primary_open_weights/coefficients/23/estimate",
+            "actual": 0.170097211156953,
+            "expected": 0.170328021567985,
+            "passed": false
+          },
+          {
+            "path": "primary_open_weights/coefficients/23/z",
+            "actual": 0.793780456319089,
+            "expected": 0.794845573654641,
+            "passed": false
+          },
+          {
+            "path": "primary_open_weights/coefficients/24/estimate",
+            "actual": 0.0247636318923214,
+            "expected": 0.0254256976093507,
+            "passed": false
+          },
+          {
+            "path": "primary_open_weights/coefficients/24/z",
+            "actual": 0.0705230599670018,
+            "expected": 0.0724138756987116,
+            "passed": false
+          },
+          {
+            "path": "sensitivity_extended_re/coefficients/14/z",
+            "actual": -0.0914753165188362,
+            "expected": -0.0918417335184272,
+            "passed": false
+          }
+        ],
+        "boolean_checks": 18,
+        "boolean_failures": 0
+      },
+      "agreement_with_logged_python": true,
+      "primary_effect": {
+        "actual": 0.289120243943303,
+        "expected": 0.289118234192981,
+        "absolute_error": 0.00000200975032199624
+      }
+    }
+  ]
+}
