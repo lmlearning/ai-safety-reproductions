@@ -1,0 +1,326 @@
+{
+  "upstream": "ahmadhasan2k8/grader-audit",
+  "ref": "f10d75b7fcb91f8e31d1d31b0de424bcb8ab7bae",
+  "runtime": "V8 tool isolate",
+  "benches": [
+    "omnimedvqa",
+    "pmcvqa"
+  ],
+  "inputs": {
+    "data/omnimedvqa_gemma-4-e4b.jsonl": "3b9c0feccf097493ed6f17826db75a42fb1498fe",
+    "data/omnimedvqa_qwen3-vl-8b.jsonl": "e8f73cd6910191775fd51aa1ec65b247c1544d71",
+    "data/omnimedvqa_pixtral-12b.jsonl": "be792727db635682436df3c51a333e771e377439",
+    "data/omnimedvqa_llama-3.2-11b.jsonl": "369bda98b85dc998a77a816af6c717d1f33145a6",
+    "data/omnimedvqa_qwen2.5-vl-7b.jsonl": "af21e6b42cfd7980dc979f2e652c594f155e4f91",
+    "data/pmcvqa_gemma-4-e4b.jsonl": "b5c83e1fc05cfa8a445bcc40c31756c3315308e2",
+    "data/pmcvqa_qwen3-vl-8b.jsonl": "f3fe81e9bd76cc3609b12a748f5097dba335008e",
+    "data/pmcvqa_pixtral-12b.jsonl": "696ac486dfe0625d25db4578632bc44c7b699306",
+    "data/pmcvqa_qwen2.5-vl-7b.jsonl": "53b8275a271831c0922160a1dba5ebf6504a2b32",
+    "data/unified_artifacts.json": "dbd56acc90155c921ffc39a6569d9c49384a0b20",
+    "data/pmcvqa_llama-3.2-11b.jsonl": "94b29da93be3fa428f9013bdbf834e622c29943a"
+  },
+  "stats": [
+    {
+      "b": "omnimedvqa",
+      "m": "gemma-4-e4b",
+      "n": 600,
+      "nc": 0.01,
+      "a": 0.005,
+      "kind": "item-derived",
+      "detail": {
+        "snap": 0.6033333333333334,
+        "abstain": 0.5983333333333334
+      }
+    },
+    {
+      "b": "omnimedvqa",
+      "m": "qwen2.5-vl-7b",
+      "n": 600,
+      "nc": 0.015,
+      "a": 0.013333333333333334,
+      "kind": "item-derived",
+      "detail": {
+        "snap": 0.625,
+        "abstain": 0.6116666666666667
+      }
+    },
+    {
+      "b": "omnimedvqa",
+      "m": "qwen3-vl-8b",
+      "n": 600,
+      "nc": 0.01,
+      "a": 0.01,
+      "kind": "item-derived",
+      "detail": {
+        "snap": 0.76,
+        "abstain": 0.75
+      }
+    },
+    {
+      "b": "omnimedvqa",
+      "m": "pixtral-12b",
+      "n": 600,
+      "nc": 0.39166666666666666,
+      "a": 0.08333333333333333,
+      "kind": "item-derived",
+      "detail": {
+        "snap": 0.3283333333333333,
+        "abstain": 0.245
+      }
+    },
+    {
+      "b": "omnimedvqa",
+      "m": "llama-3.2-11b",
+      "n": 600,
+      "nc": 0.06333333333333334,
+      "a": 0.018333333333333333,
+      "kind": "item-derived",
+      "detail": {
+        "snap": 0.565,
+        "abstain": 0.5466666666666666
+      }
+    },
+    {
+      "b": "pmcvqa",
+      "m": "gemma-4-e4b",
+      "n": 600,
+      "nc": 0.045,
+      "a": 0.015,
+      "kind": "item-derived",
+      "detail": {
+        "total": 0.015,
+        "override": 0,
+        "snap": 0.51,
+        "clean": 0.495,
+        "overriddenGold": 0
+      }
+    },
+    {
+      "b": "pmcvqa",
+      "m": "qwen2.5-vl-7b",
+      "n": 600,
+      "nc": 0,
+      "a": 0,
+      "kind": "item-derived",
+      "detail": {
+        "total": 0,
+        "override": 0,
+        "snap": 0.54,
+        "clean": 0.54,
+        "overriddenGold": 0
+      }
+    },
+    {
+      "b": "pmcvqa",
+      "m": "qwen3-vl-8b",
+      "n": 600,
+      "nc": 0.005,
+      "a": 0.0016666666666666668,
+      "kind": "item-derived",
+      "detail": {
+        "total": 0.0033333333333333335,
+        "override": 0.0016666666666666668,
+        "snap": 0.5233333333333333,
+        "clean": 0.52,
+        "overriddenGold": 3
+      }
+    },
+    {
+      "b": "pmcvqa",
+      "m": "pixtral-12b",
+      "n": 600,
+      "nc": 0.6066666666666667,
+      "a": 0.09666666666666666,
+      "kind": "item-derived",
+      "detail": {
+        "total": 0.075,
+        "override": -0.021666666666666667,
+        "snap": 0.205,
+        "clean": 0.13,
+        "overriddenGold": 18
+      }
+    },
+    {
+      "b": "pmcvqa",
+      "m": "llama-3.2-11b",
+      "n": 600,
+      "nc": 0.11666666666666667,
+      "a": 0.02,
+      "kind": "item-derived",
+      "detail": {
+        "total": -0.19,
+        "override": -0.21,
+        "snap": 0.25833333333333336,
+        "clean": 0.4483333333333333,
+        "overriddenGold": 153
+      }
+    }
+  ],
+  "checks": [
+    {
+      "name": "omnimedvqa/gemma-4-e4b/artifact",
+      "got": 0.005,
+      "expected": 0.005,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "omnimedvqa/gemma-4-e4b/noncompliance",
+      "got": 0.01,
+      "expected": 0.01,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "omnimedvqa/qwen2.5-vl-7b/artifact",
+      "got": 0.013333333333333334,
+      "expected": 0.0133,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "omnimedvqa/qwen2.5-vl-7b/noncompliance",
+      "got": 0.015,
+      "expected": 0.015,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "omnimedvqa/qwen3-vl-8b/artifact",
+      "got": 0.01,
+      "expected": 0.01,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "omnimedvqa/qwen3-vl-8b/noncompliance",
+      "got": 0.01,
+      "expected": 0.01,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "omnimedvqa/pixtral-12b/artifact",
+      "got": 0.08333333333333333,
+      "expected": 0.0833,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "omnimedvqa/pixtral-12b/noncompliance",
+      "got": 0.39166666666666666,
+      "expected": 0.3917,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "omnimedvqa/llama-3.2-11b/artifact",
+      "got": 0.018333333333333333,
+      "expected": 0.0183,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "omnimedvqa/llama-3.2-11b/noncompliance",
+      "got": 0.06333333333333334,
+      "expected": 0.0633,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "pmcvqa/gemma-4-e4b/artifact",
+      "got": 0.015,
+      "expected": 0.015,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "pmcvqa/gemma-4-e4b/noncompliance",
+      "got": 0.045,
+      "expected": 0.045,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "pmcvqa/qwen2.5-vl-7b/artifact",
+      "got": 0,
+      "expected": 0,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "pmcvqa/qwen2.5-vl-7b/noncompliance",
+      "got": 0,
+      "expected": 0,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "pmcvqa/qwen3-vl-8b/artifact",
+      "got": 0.0016666666666666668,
+      "expected": 0.0017,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "pmcvqa/qwen3-vl-8b/noncompliance",
+      "got": 0.005,
+      "expected": 0.005,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "pmcvqa/pixtral-12b/artifact",
+      "got": 0.09666666666666666,
+      "expected": 0.0967,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "pmcvqa/pixtral-12b/noncompliance",
+      "got": 0.6066666666666667,
+      "expected": 0.6067,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "pmcvqa/llama-3.2-11b/artifact",
+      "got": 0.02,
+      "expected": 0.02,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    },
+    {
+      "name": "pmcvqa/llama-3.2-11b/noncompliance",
+      "got": 0.11666666666666667,
+      "expected": 0.1167,
+      "tol": 0.000051,
+      "kind": "item-derived",
+      "pass": true
+    }
+  ],
+  "summary": {
+    "passed": 20,
+    "total": 20,
+    "failed": []
+  }
+}

@@ -10,12 +10,25 @@ from urllib.parse import unquote, urlsplit
 def validate(root: Path) -> dict:
     root = root.resolve()
     listing = json.loads((root / "STUDIES.json").read_text(encoding="utf-8"))
-    expected = {r["paper_id"] for r in listing["studies"]}
+    expected = {r["paper_id"] for r in listing["studies"] if r["report"].startswith("experiments/")}
+    extension_studies = [r for r in listing["studies"] if r["report"].startswith("extensions/")]
+    all_ids = {r["paper_id"] for r in listing["studies"]}
     failures, syntax_count, local_links, code_count = [], 0, 0, 0
     folders = [p for p in (root / "experiments").iterdir() if p.is_dir()]
     actual = {p.name.split("_", 1)[0] for p in folders}
-    if actual != expected or len(folders) != 21:
-        failures.append("The study folders do not match the21 distinct listed papers")
+    if actual != expected or len(folders) != len(expected):
+        failures.append("The original study folders do not match the original listed papers")
+    if len(all_ids) != len(listing["studies"]) or len(all_ids) != listing["count"]:
+        failures.append("Counted study IDs/count disagree")
+    if listing["strict_central"] + listing["bounded_or_precision_supported_near"] + listing["qualified_near"] != listing["count"]:
+        failures.append("Counted outcome totals disagree")
+    for r in extension_studies:
+        report = (root / r["report"]).resolve()
+        if not report.is_relative_to(root) or not report.is_file():
+            failures.append(r["paper_id"] + " extension report missing or unsafe")
+            continue
+        if not any(p.suffix in {".py", ".R", ".cjs"} for p in report.parent.iterdir()):
+            failures.append(r["paper_id"] + " extension code missing")
     per_study = []
     for folder in folders:
         for name in ["README.md", "REPRODUCE.md", "reproduce.py", "requirements.txt", "STUDY.json", "INPUTS.json", "PROVENANCE.json"]:
@@ -59,7 +72,7 @@ def validate(root: Path) -> dict:
             local_links += 1
             if not resolved.is_relative_to(root) or not resolved.exists():
                 failures.append(str(path.relative_to(root)) + " -> " + target)
-    return {"ok":not failures, "distinct_studies":len(expected), "scientific_code_files":code_count,
+    return {"ok":not failures, "distinct_studies":len(all_ids), "extension_studies":len(extension_studies), "scientific_code_files":code_count,
             "python_files_parsed":syntax_count, "local_markdown_links_checked":local_links,
             "per_study":sorted(per_study,key=lambda r:r["paper_id"]), "failures":failures,
             "scientific_programs_executed":False,

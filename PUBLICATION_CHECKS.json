@@ -143,5 +143,22 @@
     "Legacy scientific runtimes and authorization/hash guards were not made universally portable.",
     "Inputs with landing-page-only records require manual upstream acquisition.",
     "The release is a curated evidence/code set; original large arrays, weights, third-party raw data and unrelated unsuccessful papers are not included."
-  ]
+  ],
+  "post_cutoff_overview_update": {
+    "date": "2026-12-06",
+    "scope": "Count two already completed post-cutoff near successes by explicit user direction. Not a scientific rerun or full fresh publication validation.",
+    "source_audit_commit": "bda44390c7bf8a0121c0ac1e6ae4416a030022a6",
+    "checks": {
+      "original_21_study_records_unchanged": true,
+      "unique_counted_study_ids": 23,
+      "outcomes_sum_to_count": true,
+      "strict_central": 12,
+      "bounded_or_precision_supported_near": 10,
+      "qualified_near": 1,
+      "citation_counts_for_additions": null
+    },
+    "original_validation_applies_to_original_cohort": true,
+    "full_checkout_validation_not_executed": true,
+    "limits": "New overview and inventory staged through GitHub connector, no direct local checkout. Historical 5 December results and original workflow files remain pinned at the audit commit; workflows are not imported as active main-branch workflows."
+  }
 }

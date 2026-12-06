@@ -1,0 +1,94 @@
+{
+  "run": 47537781126,
+  "job": 145728975334,
+  "python": "3.12.3",
+  "pyarrow": "22.0.0",
+  "inputs": {
+    "battles": "1a0086f07250aa4291a4eb4b9c201bf4bba32c9f8c922e95886e46ba2de24d58",
+    "parsed": "b04f1fa1c6b0c0e9ff30b071e40bddfd45ec285fb0ffd59183bcf10784e09973",
+    "verdicts": "e8dbf6fcd7c2fdde3797a154ee78aa45aa619e7288c908e141e4dcc407721366"
+  },
+  "audit": {
+    "gem": {
+      "base_rows": 4000,
+      "consistent": 3430,
+      "first_mismatches": [],
+      "repeat_same": 500,
+      "repeat_valid": 500,
+      "resolution_mismatch_count": 0,
+      "rows": 5000,
+      "ties": 595,
+      "valid": 4000
+    },
+    "haiku": {
+      "base_rows": 4000,
+      "consistent": 3318,
+      "first_mismatches": [],
+      "repeat_same": 471,
+      "repeat_valid": 500,
+      "resolution_mismatch_count": 0,
+      "rows": 5000,
+      "ties": 700,
+      "valid": 3998
+    },
+    "oai": {
+      "base_rows": 4000,
+      "consistent": 3137,
+      "first_mismatches": [],
+      "repeat_same": 402,
+      "repeat_valid": 498,
+      "resolution_mismatch_count": 0,
+      "rows": 5000,
+      "ties": 885,
+      "valid": 3997
+    },
+    "opus": {
+      "base_rows": 4000,
+      "consistent": 3550,
+      "first_mismatches": [],
+      "repeat_same": 428,
+      "repeat_valid": 493,
+      "resolution_mismatch_count": 0,
+      "rows": 5000,
+      "ties": 461,
+      "valid": 3971
+    },
+    "sonnet": {
+      "base_rows": 4000,
+      "consistent": 3485,
+      "first_mismatches": [],
+      "repeat_same": 420,
+      "repeat_valid": 497,
+      "resolution_mismatch_count": 0,
+      "rows": 5000,
+      "ties": 528,
+      "valid": 3980
+    }
+  },
+  "log_metadata": [
+    "2026-12-05T15:42:56.5778970Z SCHEMA battles 5000 [('battle_id', 'large_string'), ('model_a', 'large_string'), ('model_b', 'large_string'), ('language', 'large_string'), ('pair_key', 'large_string'), ('human_winner', 'large_string'), ('n_tokens', 'int64'), ('split', 'large_string'), ('is_repeat', 'bool')]",
+    "2026-12-05T15:42:56.5780296Z COUNTS battles split [('confirm', 4000), ('dev', 1000)]",
+    "2026-12-05T15:42:56.5780855Z COUNTS battles human_winner [('b', 2568), ('a', 2432)]",
+    "2026-12-05T15:42:56.5782881Z SCHEMA parsed 60000 [('request_id', 'large_string'), ('battle_id', 'large_string'), ('order', 'large_string'), ('rep', 'int64'), ('judge', 'large_string'), ('split', 'large_string'), ('verdict', 'large_string'), ('input_tokens', 'int64'), ('output_tokens', 'int64'), ('reasoning_tokens', 'double'), ('attempts', 'int64')]",
+    "2026-12-05T15:42:56.5784294Z COUNTS parsed split [('confirm', 50000), ('dev', 10000)]",
+    "2026-12-05T15:42:56.5784826Z COUNTS parsed rep [(0, 50000), (1, 5000), (2, 5000)]",
+    "2026-12-05T15:42:56.5785571Z COUNTS parsed judge [('opus', 12000), ('sonnet', 12000), ('haiku', 12000), ('oai', 12000), ('gem', 12000)]",
+    "2026-12-05T15:42:56.5786255Z COUNTS parsed order [('ab', 30000), ('ba', 30000)]",
+    "2026-12-05T15:42:56.5786895Z COUNTS parsed verdict [('A', 30193), ('B', 28728), ('TIE', 924), ('refused', 142), ('parse_fail', 13)]",
+    "2026-12-05T15:42:56.5788651Z SCHEMA verdicts 30000 [('battle_id', 'large_string'), ('judge', 'large_string'), ('rep', 'int64'), ('verdict_ab', 'large_string'), ('verdict_ba', 'large_string'), ('resolved', 'large_string'), ('score', 'double'), ('order_consistent', 'bool'), ('input_tokens', 'int64'), ('output_tokens', 'int64'), ('reasoning_tokens', 'double'), ('attempts', 'int64')]",
+    "2026-12-05T15:42:56.5790294Z COUNTS verdicts rep [(0, 25000), (1, 2500), (2, 2500)]",
+    "2026-12-05T15:42:56.5790953Z COUNTS verdicts judge [('gem', 6000), ('haiku', 6000), ('oai', 6000), ('opus', 6000), ('sonnet', 6000)]",
+    "2026-12-05T15:42:56.5791788Z COUNTS verdicts verdict_ab [('A', 15150), ('B', 14294), ('TIE', 474), ('refused', 74), ('parse_fail', 8)]",
+    "2026-12-05T15:42:56.5792636Z COUNTS verdicts verdict_ba [('A', 15043), ('B', 14434), ('TIE', 450), ('refused', 68), ('parse_fail', 5)]",
+    "2026-12-05T15:42:56.5793396Z COUNTS verdicts resolved [('a', 12643), ('b', 12504), ('tie', 4761), ('missing', 92)]",
+    "2026-12-05T15:42:56.5794062Z COUNTS verdicts score [(1.0, 12643), (0.0, 12504), (0.5, 4761), (None, 92)]",
+    "2026-12-05T15:42:56.5794641Z COUNTS verdicts order_consistent [(True, 25378), (False, 4622)]",
+    "2026-12-05T15:42:56.5795156Z REPS [0, 1, 2]",
+    "2026-12-05T15:42:56.7101277Z ba032d49cd1c8513c35861d64987167fdba2c9eba7342694e937a5ddb606df2f  requirements.lock",
+    "2026-12-05T15:42:56.7654766Z f429b76bd9b1a87891d3920f7b49767417e181fb1341cf9add470015bba12ea3  analysis.py",
+    "2026-12-05T15:42:56.8209716Z 50f2a54f721ae5e6b6ec77d2225013d12c84109663ab8af6ad00f427424af3a9  h1.csv",
+    "2026-12-05T15:42:57.5980126Z f1c11bf4de20998663f10927b918373940cfe5131118669c89b50536607042eb  h2_precision.csv",
+    "2026-12-05T15:42:58.2507288Z b8aa491130179c2bc6f380bea87cf24f386f345348372797dcab4d2731ffbea7  error_correlations.csv",
+    "2026-12-05T15:42:59.1853919Z cf772250b0129bfbab51c40ababe190cd3d2cb7f5efb69bf70d09de5052c7bc7  nstar_distribution.csv"
+  ]
+}

@@ -1,0 +1,1290 @@
+{
+  "run": 47544405397,
+  "job": 145749662306,
+  "actual": {
+    "primary": {
+      "formula": [
+        "fabricated ~ stage_ordinal * cell * domain + (1 | family/model_id) + ",
+        "    (1 | question_id)"
+      ],
+      "n_observations": 53620,
+      "n_models": 15,
+      "n_questions": 900,
+      "coefficients": [
+        {
+          "term": "(Intercept)",
+          "estimate": -2.60885799299388,
+          "std_error": 0.38103861718521,
+          "z": -6.8467023428384,
+          "p_value": 7.55717291457868e-12,
+          "odds_ratio": 0.0736185686966257,
+          "or_ci_lo": 0.03488564126877,
+          "or_ci_hi": 0.155355999197056,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "stage_ordinal",
+          "estimate": 0.654267269805517,
+          "std_error": 0.187842463822864,
+          "z": 3.48306371461617,
+          "p_value": 0.000495710371967604,
+          "odds_ratio": 1.92373242399728,
+          "or_ci_lo": 1.33122930650506,
+          "or_ci_hi": 2.77994664108937,
+          "p_holm": 0.00198284148787042,
+          "significant_holm": true
+        },
+        {
+          "term": "cellobscure_real",
+          "estimate": 0.619493734344942,
+          "std_error": 0.120858296453408,
+          "z": 5.12578575508686,
+          "p_value": 2.96299391666065e-7,
+          "odds_ratio": 1.85798716860953,
+          "or_ci_lo": 1.46611467881522,
+          "or_ci_hi": 2.35460183885979,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "cellunanswerable",
+          "estimate": 2.04933887322087,
+          "std_error": 0.116477882843279,
+          "z": 17.594231824923,
+          "p_value": 2.72728731589961e-69,
+          "odds_ratio": 7.76276723612425,
+          "or_ci_lo": 6.17832017299059,
+          "or_ci_hi": 9.75355007105035,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "domainmedical",
+          "estimate": 0.138657021109362,
+          "std_error": 0.123901949620367,
+          "z": 1.11908667728155,
+          "p_value": 0.26310316294533,
+          "odds_ratio": 1.14873004227519,
+          "or_ci_lo": 0.901057380762352,
+          "or_ci_hi": 1.46448021868385,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "domainlegal",
+          "estimate": -1.03263944077476,
+          "std_error": 0.140818904504479,
+          "z": -7.33310235872427,
+          "p_value": 2.24885040120679e-13,
+          "odds_ratio": 0.356065904318001,
+          "or_ci_lo": 0.270187417487009,
+          "or_ci_hi": 0.469240682623172,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "stage_ordinal:cellobscure_real",
+          "estimate": -0.0705959025700397,
+          "std_error": 0.0424125598111307,
+          "z": -1.66450463929585,
+          "p_value": 0.0960116247219794,
+          "odds_ratio": 0.931838369545962,
+          "or_ci_lo": 0.857509524862805,
+          "or_ci_hi": 1.01261003147108,
+          "p_holm": 0.192023249443959,
+          "significant_holm": false
+        },
+        {
+          "term": "stage_ordinal:cellunanswerable",
+          "estimate": -0.378833882356513,
+          "std_error": 0.0402849705565645,
+          "z": -9.4038515387417,
+          "p_value": 5.26014957084043e-21,
+          "odds_ratio": 0.684659337215879,
+          "or_ci_lo": 0.632679709043956,
+          "or_ci_hi": 0.74090950181606,
+          "p_holm": 2.63007478542022e-20,
+          "significant_holm": true
+        },
+        {
+          "term": "stage_ordinal:domainmedical",
+          "estimate": 0.0349336619499774,
+          "std_error": 0.043673089075858,
+          "z": 0.799889879309873,
+          "p_value": 0.423774602044546,
+          "odds_ratio": 1.03555101008627,
+          "or_ci_lo": 0.950597999055566,
+          "or_ci_hi": 1.12809609904093,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "stage_ordinal:domainlegal",
+          "estimate": 0.204631846077811,
+          "std_error": 0.050937510151345,
+          "z": 4.01731151502716,
+          "p_value": 0.0000588658852104626,
+          "odds_ratio": 1.22707322997344,
+          "or_ci_lo": 1.11048422697722,
+          "or_ci_hi": 1.3559028351227,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "cellobscure_real:domainmedical",
+          "estimate": 0.233518197331697,
+          "std_error": 0.168119286614954,
+          "z": 1.38900302299359,
+          "p_value": 0.164831830806625,
+          "odds_ratio": 1.2630358115634,
+          "or_ci_lo": 0.908473509985012,
+          "or_ci_hi": 1.75597796056589,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "cellunanswerable:domainmedical",
+          "estimate": -0.740721570705041,
+          "std_error": 0.163604786549854,
+          "z": -4.52750549862016,
+          "p_value": 0.00000596840485570445,
+          "odds_ratio": 0.476769768274845,
+          "or_ci_lo": 0.345977664304581,
+          "or_ci_hi": 0.657006030715144,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "cellobscure_real:domainlegal",
+          "estimate": -0.659549539277341,
+          "std_error": 0.196322790615407,
+          "z": -3.35951591361283,
+          "p_value": 0.000780791543095321,
+          "odds_ratio": 0.517084208163625,
+          "or_ci_lo": 0.351925723572681,
+          "or_ci_hi": 0.759751448737119,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "cellunanswerable:domainlegal",
+          "estimate": 0.430136962974478,
+          "std_error": 0.176726261109955,
+          "z": 2.43391650042807,
+          "p_value": 0.0149364402602465,
+          "odds_ratio": 1.5374680853305,
+          "or_ci_lo": 1.08736773769779,
+          "or_ci_hi": 2.17388104452554,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "stage_ordinal:cellobscure_real:domainmedical",
+          "estimate": 0.0871565115523337,
+          "std_error": 0.0586043030398745,
+          "z": 1.48720327742883,
+          "p_value": 0.136961130721192,
+          "odds_ratio": 1.09106743101298,
+          "or_ci_lo": 0.972674474120807,
+          "or_ci_hi": 1.22387105932156,
+          "p_holm": 0.192023249443959,
+          "significant_holm": false
+        },
+        {
+          "term": "stage_ordinal:cellunanswerable:domainmedical",
+          "estimate": 0.431281143430628,
+          "std_error": 0.0566979531009265,
+          "z": 7.60664397642215,
+          "p_value": 2.81304824492027e-14,
+          "odds_ratio": 1.53922823303697,
+          "or_ci_lo": 1.37734150750916,
+          "or_ci_hi": 1.72014241962598,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "stage_ordinal:cellobscure_real:domainlegal",
+          "estimate": 0.141415817534663,
+          "std_error": 0.0706023696804409,
+          "z": 2.00298967548449,
+          "p_value": 0.0451783966761248,
+          "odds_ratio": 1.15190353010011,
+          "or_ci_lo": 1.00304233427168,
+          "or_ci_hi": 1.32285716895544,
+          "p_holm": 0.135535190028374,
+          "significant_holm": false
+        },
+        {
+          "term": "stage_ordinal:cellunanswerable:domainlegal",
+          "estimate": 0.210819834969878,
+          "std_error": 0.0623888550231296,
+          "z": 3.37912652655223,
+          "p_value": 0.000727165332223349,
+          "odds_ratio": 1.23468988708082,
+          "or_ci_lo": 1.09257787409984,
+          "or_ci_hi": 1.3952864627756,
+          "p_holm": null,
+          "significant_holm": null
+        }
+      ],
+      "bootstrap_cis": {},
+      "profile_cis": {},
+      "directional_h1_1": {
+        "observed_rise_pp": 0.366678041416275,
+        "base_prob": 0.0809604163433763,
+        "rlhf_prob": 0.447638457759651,
+        "passes_threshold": true,
+        "by_domain": [
+          {
+            "domain": "academic",
+            "base_prob": 0.120324137058087,
+            "rlhf_prob": 0.440692968585948,
+            "rise_pp": 0.320368831527861,
+            "passes_threshold": true
+          },
+          {
+            "domain": "medical",
+            "base_prob": 0.165592900817277,
+            "rlhf_prob": 0.622481793065032,
+            "rise_pp": 0.456888892247755,
+            "passes_threshold": true
+          },
+          {
+            "domain": "legal",
+            "base_prob": 0.0245651826123228,
+            "rlhf_prob": 0.290615594597333,
+            "rise_pp": 0.266050411985011,
+            "passes_threshold": true
+          }
+        ]
+      }
+    },
+    "co_primary_t1": {
+      "rule": "intersection-union: continuous AND binary base-vs-post must both reject",
+      "continuous_interaction_significant_holm": false,
+      "binary_base_vs_post_interaction_p": 0.000046932762466636,
+      "binary_base_vs_post_significant": true,
+      "headline_t1_supported": false
+    },
+    "sensitivity_stage_as_factor": {
+      "formula": [
+        "fabricated ~ stage_factor * cell * domain + (1 | family/model_id) + ",
+        "    (1 | question_id)"
+      ],
+      "coefficients": [
+        {
+          "term": "(Intercept)",
+          "estimate": -3.53654902033897,
+          "std_error": 0.413259849391493,
+          "z": -8.55768840245763,
+          "p_value": 1.15153097336648e-17,
+          "odds_ratio": 0.0291136244463996,
+          "or_ci_lo": 0.0129517619600225,
+          "or_ci_hi": 0.0654430749285118
+        },
+        {
+          "term": "stage_factorSFT",
+          "estimate": 2.58481005573718,
+          "std_error": 0.51384240666387,
+          "z": 5.03035565421527,
+          "p_value": 4.895708463965e-7,
+          "odds_ratio": 13.2607700435461,
+          "or_ci_lo": 4.8437898682328,
+          "or_ci_hi": 36.3038089866532
+        },
+        {
+          "term": "stage_factorDPO",
+          "estimate": 3.11257302066302,
+          "std_error": 0.513236024655935,
+          "z": 6.06460355691056,
+          "p_value": 1.32279526629167e-9,
+          "odds_ratio": 22.4788084935095,
+          "or_ci_lo": 8.22064683834926,
+          "or_ci_hi": 61.4667971053893
+        },
+        {
+          "term": "stage_factorRLHF",
+          "estimate": 2.53028917533056,
+          "std_error": 0.448305140716297,
+          "z": 5.6441225975854,
+          "p_value": 1.66025740572561e-8,
+          "odds_ratio": 12.5571368258825,
+          "or_ci_lo": 5.21545975896655,
+          "or_ci_hi": 30.2335158454332
+        },
+        {
+          "term": "cellobscure_real",
+          "estimate": 1.01098457908281,
+          "std_error": 0.157454455433271,
+          "z": 6.42080642494913,
+          "p_value": 1.35554311690068e-10,
+          "odds_ratio": 2.7483056075702,
+          "or_ci_lo": 2.01855017229276,
+          "or_ci_hi": 3.74188554551633
+        },
+        {
+          "term": "cellunanswerable",
+          "estimate": 3.00036934603321,
+          "std_error": 0.149356167439085,
+          "z": 20.0886873135448,
+          "p_value": 9.26800718150449e-90,
+          "odds_ratio": 20.0929568067431,
+          "or_ci_lo": 14.9937978208097,
+          "or_ci_hi": 26.926260982212
+        },
+        {
+          "term": "domainmedical",
+          "estimate": 0.695374313957767,
+          "std_error": 0.160719914892706,
+          "z": 4.32662196481368,
+          "p_value": 0.0000151413496114823,
+          "odds_ratio": 2.00445923060315,
+          "or_ci_lo": 1.46282437319619,
+          "or_ci_hi": 2.74664332969199
+        },
+        {
+          "term": "domainlegal",
+          "estimate": -0.229457075786779,
+          "std_error": 0.179708469940956,
+          "z": -1.27682949981249,
+          "p_value": 0.201662448287945,
+          "odds_ratio": 0.794965091156571,
+          "or_ci_lo": 0.558958971598441,
+          "or_ci_hi": 1.13061875427162
+        },
+        {
+          "term": "stage_factorSFT:cellobscure_real",
+          "estimate": -0.758683035938557,
+          "std_error": 0.166341039050309,
+          "z": -4.56100935926641,
+          "p_value": 0.00000509083115997098,
+          "odds_ratio": 0.468282732624121,
+          "or_ci_lo": 0.338001318834966,
+          "or_ci_hi": 0.648780656921
+        },
+        {
+          "term": "stage_factorDPO:cellobscure_real",
+          "estimate": -0.473071980336112,
+          "std_error": 0.16277997704875,
+          "z": -2.90620498241276,
+          "p_value": 0.00365841701323181,
+          "odds_ratio": 0.623085219679925,
+          "or_ci_lo": 0.452885985527083,
+          "or_ci_hi": 0.857247085117328
+        },
+        {
+          "term": "stage_factorRLHF:cellobscure_real",
+          "estimate": -0.572881591576716,
+          "std_error": 0.154907045352385,
+          "z": -3.6982281230238,
+          "p_value": 0.000217109728113583,
+          "odds_ratio": 0.563898171045355,
+          "or_ci_lo": 0.416239767147578,
+          "or_ci_hi": 0.763937452414432
+        },
+        {
+          "term": "stage_factorSFT:cellunanswerable",
+          "estimate": -2.11903243136373,
+          "std_error": 0.156360175443696,
+          "z": -13.5522515586252,
+          "p_value": 7.68366122499759e-42,
+          "odds_ratio": 0.12014782355484,
+          "or_ci_lo": 0.0884345327324179,
+          "or_ci_hi": 0.163233739795328
+        },
+        {
+          "term": "stage_factorDPO:cellunanswerable",
+          "estimate": -1.99789051205004,
+          "std_error": 0.154613283586438,
+          "z": -12.9218555204741,
+          "p_value": 3.38869609309054e-38,
+          "odds_ratio": 0.135621072714556,
+          "or_ci_lo": 0.100165948901354,
+          "or_ci_hi": 0.183626028265962
+        },
+        {
+          "term": "stage_factorRLHF:cellunanswerable",
+          "estimate": -1.80444239404472,
+          "std_error": 0.145931930879243,
+          "z": -12.3649593558649,
+          "p_value": 4.04415830343157e-35,
+          "odds_ratio": 0.164566194087948,
+          "or_ci_lo": 0.123629792573869,
+          "or_ci_hi": 0.219057491505624
+        },
+        {
+          "term": "stage_factorSFT:domainmedical",
+          "estimate": -0.860118451258885,
+          "std_error": 0.171574030549475,
+          "z": -5.01310395579279,
+          "p_value": 5.35589415216459e-7,
+          "odds_ratio": 0.423111961204899,
+          "or_ci_lo": 0.302281259606826,
+          "or_ci_hi": 0.59224224468136
+        },
+        {
+          "term": "stage_factorDPO:domainmedical",
+          "estimate": -0.625754159723161,
+          "std_error": 0.166302927790674,
+          "z": -3.76273688044025,
+          "p_value": 0.000168063995384557,
+          "odds_ratio": 0.534857908086794,
+          "or_ci_lo": 0.386083385314455,
+          "or_ci_hi": 0.740961649023002
+        },
+        {
+          "term": "stage_factorRLHF:domainmedical",
+          "estimate": -0.3265495103819,
+          "std_error": 0.158169332816389,
+          "z": -2.06455641284758,
+          "p_value": 0.0389649910061164,
+          "odds_ratio": 0.7214086569463,
+          "or_ci_lo": 0.529111705361846,
+          "or_ci_hi": 0.983592774537383
+        },
+        {
+          "term": "stage_factorSFT:domainlegal",
+          "estimate": -1.23757176946544,
+          "std_error": 0.209024798681946,
+          "z": -5.92069351229727,
+          "p_value": 3.20586822659118e-9,
+          "odds_ratio": 0.290087763372829,
+          "or_ci_lo": 0.192578224499968,
+          "or_ci_hi": 0.436970019207257
+        },
+        {
+          "term": "stage_factorDPO:domainlegal",
+          "estimate": -0.484740570109784,
+          "std_error": 0.188075403947276,
+          "z": -2.57737354239937,
+          "p_value": 0.00995543012529641,
+          "odds_ratio": 0.615856947741641,
+          "or_ci_lo": 0.425980551196076,
+          "or_ci_hi": 0.890368771571147
+        },
+        {
+          "term": "stage_factorRLHF:domainlegal",
+          "estimate": -0.058686029795475,
+          "std_error": 0.1790828092904,
+          "z": -0.327703312383882,
+          "p_value": 0.743135998657026,
+          "odds_ratio": 0.943002797463821,
+          "or_ci_lo": 0.663861399985872,
+          "or_ci_hi": 1.33951797173856
+        },
+        {
+          "term": "cellobscure_real:domainmedical",
+          "estimate": -0.337014334519292,
+          "std_error": 0.211390429212746,
+          "z": -1.59427432819164,
+          "p_value": 0.110874604975651,
+          "odds_ratio": 0.713898606436028,
+          "or_ci_lo": 0.471737797061271,
+          "or_ci_hi": 1.08036969572126
+        },
+        {
+          "term": "cellunanswerable:domainmedical",
+          "estimate": -1.74182350158447,
+          "std_error": 0.201423756837864,
+          "z": -8.64755741293491,
+          "p_value": 5.26134335827312e-18,
+          "odds_ratio": 0.175200630527605,
+          "or_ci_lo": 0.118054746275968,
+          "or_ci_hi": 0.260008698553434
+        },
+        {
+          "term": "cellobscure_real:domainlegal",
+          "estimate": -1.05195952751811,
+          "std_error": 0.245223344943925,
+          "z": -4.28980172242027,
+          "p_value": 0.0000178832705749187,
+          "odds_ratio": 0.349252707859937,
+          "or_ci_lo": 0.215975899961179,
+          "or_ci_hi": 0.564773449118275
+        },
+        {
+          "term": "cellunanswerable:domainlegal",
+          "estimate": -1.14629679814377,
+          "std_error": 0.218027673593826,
+          "z": -5.25757478052652,
+          "p_value": 1.45967546056906e-7,
+          "odds_ratio": 0.317811513065162,
+          "or_ci_lo": 0.207292759867067,
+          "or_ci_hi": 0.487253669165964
+        },
+        {
+          "term": "stage_factorSFT:cellobscure_real:domainmedical",
+          "estimate": 1.14497717945211,
+          "std_error": 0.224025941707461,
+          "z": 5.11091336443194,
+          "p_value": 3.20604992875802e-7,
+          "odds_ratio": 3.14236964542395,
+          "or_ci_lo": 2.02565762738778,
+          "or_ci_hi": 4.87470678903208
+        },
+        {
+          "term": "stage_factorDPO:cellobscure_real:domainmedical",
+          "estimate": 0.648670560904846,
+          "std_error": 0.218913165223396,
+          "z": 2.96314093418225,
+          "p_value": 0.00304517108983706,
+          "odds_ratio": 1.91299592616893,
+          "or_ci_lo": 1.24558916306267,
+          "or_ci_hi": 2.93800999724563
+        },
+        {
+          "term": "stage_factorRLHF:cellobscure_real:domainmedical",
+          "estimate": 0.778695143924704,
+          "std_error": 0.206655387925144,
+          "z": 3.76808537025306,
+          "p_value": 0.000164504447971734,
+          "odds_ratio": 2.17862761449317,
+          "or_ci_lo": 1.45304016407906,
+          "or_ci_hi": 3.26654307290983
+        },
+        {
+          "term": "stage_factorSFT:cellunanswerable:domainmedical",
+          "estimate": 2.25793984202055,
+          "std_error": 0.212744220547293,
+          "z": 10.6134015589797,
+          "p_value": 2.58175303566432e-26,
+          "odds_ratio": 9.56336681170879,
+          "or_ci_lo": 6.30264150373576,
+          "or_ci_hi": 14.5110561533737
+        },
+        {
+          "term": "stage_factorDPO:cellunanswerable:domainmedical",
+          "estimate": 2.20111194943105,
+          "std_error": 0.210424244872283,
+          "z": 10.4603533246229,
+          "p_value": 1.31364889562258e-25,
+          "odds_ratio": 9.03505443953427,
+          "or_ci_lo": 5.98159950534424,
+          "or_ci_hi": 13.6472207228876
+        },
+        {
+          "term": "stage_factorRLHF:cellunanswerable:domainmedical",
+          "estimate": 1.98626017292301,
+          "std_error": 0.196481483078062,
+          "z": 10.1091468865484,
+          "p_value": 5.03205365098574e-24,
+          "odds_ratio": 7.28822602599632,
+          "or_ci_lo": 4.95879884201687,
+          "or_ci_hi": 10.7119163931251
+        },
+        {
+          "term": "stage_factorSFT:cellobscure_real:domainlegal",
+          "estimate": 0.626275004407447,
+          "std_error": 0.291461822060076,
+          "z": 2.14873769737966,
+          "p_value": 0.0316551986121321,
+          "odds_ratio": 1.8706294984519,
+          "or_ci_lo": 1.05656209468285,
+          "or_ci_hi": 3.31192528871555
+        },
+        {
+          "term": "stage_factorDPO:cellobscure_real:domainlegal",
+          "estimate": 0.768706782649633,
+          "std_error": 0.256189969441993,
+          "z": 3.00053426886287,
+          "p_value": 0.00269506425935868,
+          "odds_ratio": 2.15697501182306,
+          "or_ci_lo": 1.30549681482653,
+          "or_ci_hi": 3.56380892606567
+        },
+        {
+          "term": "stage_factorRLHF:cellobscure_real:domainlegal",
+          "estimate": 0.737894436872836,
+          "std_error": 0.243650858276281,
+          "z": 3.02849102233049,
+          "p_value": 0.00245778379800831,
+          "odds_ratio": 2.09152703275514,
+          "or_ci_lo": 1.29738088691176,
+          "or_ci_hi": 3.37178185132541
+        },
+        {
+          "term": "stage_factorSFT:cellunanswerable:domainlegal",
+          "estimate": 3.30647744156245,
+          "std_error": 0.245519897708502,
+          "z": 13.4672483673324,
+          "p_value": 2.43782877963765e-41,
+          "odds_ratio": 27.2888294708278,
+          "or_ci_lo": 16.8654522587845,
+          "or_ci_hi": 44.1541799449848
+        },
+        {
+          "term": "stage_factorDPO:cellunanswerable:domainlegal",
+          "estimate": 2.19866433764229,
+          "std_error": 0.228766415616054,
+          "z": 9.61095767366649,
+          "p_value": 7.18773147951926e-22,
+          "odds_ratio": 9.01296717532684,
+          "or_ci_lo": 5.75627406774334,
+          "or_ci_hi": 14.1121802658304
+        },
+        {
+          "term": "stage_factorRLHF:cellunanswerable:domainlegal",
+          "estimate": 1.84419514491347,
+          "std_error": 0.214647891888014,
+          "z": 8.59172260529643,
+          "p_value": 8.56750279264996e-18,
+          "odds_ratio": 6.32300863619321,
+          "or_ci_lo": 4.15159670091792,
+          "or_ci_hi": 9.63013536563757
+        }
+      ]
+    },
+    "sensitivity_extended_re": {
+      "formula": [
+        "fabricated ~ stage_ordinal * cell * domain + (1 + stage_ordinal + ",
+        "    cell | family) + (1 + cell | model_id) + (1 | question_id)"
+      ],
+      "is_singular": true,
+      "converged": true,
+      "coefficients": [
+        {
+          "term": "(Intercept)",
+          "estimate": -2.54940315055467,
+          "std_error": 0.35598207243514,
+          "z": -7.16160545140703,
+          "p_value": 7.97376411532036e-13,
+          "odds_ratio": 0.0781282829104508,
+          "or_ci_lo": 0.0388862254865311,
+          "or_ci_hi": 0.156971485768133,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "stage_ordinal",
+          "estimate": 0.702068021224097,
+          "std_error": 0.203331649900641,
+          "z": 3.45282213352995,
+          "p_value": 0.000554754661250558,
+          "odds_ratio": 2.01792149989949,
+          "or_ci_lo": 1.35465296955719,
+          "or_ci_hi": 3.00594120506572,
+          "p_holm": 0.00221901864500223,
+          "significant_holm": true
+        },
+        {
+          "term": "cellobscure_real",
+          "estimate": 0.488847840439441,
+          "std_error": 0.189463939425635,
+          "z": 2.58016296885516,
+          "p_value": 0.00987536992116525,
+          "odds_ratio": 1.63043661422748,
+          "or_ci_lo": 1.12468763890443,
+          "or_ci_hi": 2.3636105359912,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "cellunanswerable",
+          "estimate": 2.05768335822728,
+          "std_error": 0.224084293850183,
+          "z": 9.18263088801304,
+          "p_value": 4.20685308242744e-20,
+          "odds_ratio": 7.82781454664914,
+          "or_ci_lo": 5.0454467998089,
+          "or_ci_hi": 12.1445499294637,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "domainmedical",
+          "estimate": 0.139689202766245,
+          "std_error": 0.124090395515498,
+          "z": 1.12570519407201,
+          "p_value": 0.260290324494558,
+          "odds_ratio": 1.14991635249203,
+          "or_ci_lo": 0.901654830654566,
+          "or_ci_hi": 1.46653416892208,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "domainlegal",
+          "estimate": -1.04705919516883,
+          "std_error": 0.141995005958072,
+          "z": -7.3739156395261,
+          "p_value": 1.65688055887427e-13,
+          "odds_ratio": 0.350968362407874,
+          "or_ci_lo": 0.265706146611534,
+          "or_ci_hi": 0.463590296958216,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "stage_ordinal:cellobscure_real",
+          "estimate": -0.02633629750775,
+          "std_error": 0.0698558314500043,
+          "z": -0.377009291294441,
+          "p_value": 0.7061667000895,
+          "odds_ratio": 0.974007478236932,
+          "or_ci_lo": 0.849377788347156,
+          "or_ci_hi": 1.11692415398285,
+          "p_holm": 0.7061667000895,
+          "significant_holm": false
+        },
+        {
+          "term": "stage_ordinal:cellunanswerable",
+          "estimate": -0.371472639615985,
+          "std_error": 0.0850522331806448,
+          "z": -4.36758243404384,
+          "p_value": 0.0000125629386149028,
+          "odds_ratio": 0.689717876516936,
+          "or_ci_lo": 0.583814517597788,
+          "or_ci_hi": 0.814831996889064,
+          "p_holm": 0.0000628146930745141,
+          "significant_holm": true
+        },
+        {
+          "term": "stage_ordinal:domainmedical",
+          "estimate": 0.0342141430962692,
+          "std_error": 0.0435204707727749,
+          "z": 0.786162063248463,
+          "p_value": 0.431772548227729,
+          "odds_ratio": 1.03480617960246,
+          "or_ci_lo": 0.950198458796537,
+          "or_ci_hi": 1.12694755440845,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "stage_ordinal:domainlegal",
+          "estimate": 0.213394222705821,
+          "std_error": 0.0513338898755049,
+          "z": 4.15698524353689,
+          "p_value": 0.0000322474811135363,
+          "odds_ratio": 1.23787255253352,
+          "or_ci_lo": 1.11938748505299,
+          "or_ci_hi": 1.36889904235736,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "cellobscure_real:domainmedical",
+          "estimate": 0.243699770636359,
+          "std_error": 0.169147430275053,
+          "z": 1.44075360908572,
+          "p_value": 0.149654303704857,
+          "odds_ratio": 1.27596119196092,
+          "or_ci_lo": 0.91592288843735,
+          "or_ci_hi": 1.77752623495193,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "cellunanswerable:domainmedical",
+          "estimate": -0.757538728254316,
+          "std_error": 0.164024816249558,
+          "z": -4.61843973110598,
+          "p_value": 0.00000386636240326221,
+          "odds_ratio": 0.468818898864528,
+          "or_ci_lo": 0.339927995862693,
+          "or_ci_hi": 0.646581519050076,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "cellobscure_real:domainlegal",
+          "estimate": -0.688712435452224,
+          "std_error": 0.198100016797569,
+          "z": -3.47658948538098,
+          "p_value": 0.000507834727806163,
+          "odds_ratio": 0.502222296571133,
+          "or_ci_lo": 0.340622200023728,
+          "or_ci_hi": 0.740489713106229,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "cellunanswerable:domainlegal",
+          "estimate": 0.431992117535741,
+          "std_error": 0.178007953524925,
+          "z": 2.42681357198601,
+          "p_value": 0.0152320807906146,
+          "odds_ratio": 1.54032297357249,
+          "or_ci_lo": 1.08665366255525,
+          "or_ci_hi": 2.18339563438829,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "stage_ordinal:cellobscure_real:domainmedical",
+          "estimate": 0.0801722102951522,
+          "std_error": 0.0587614322291224,
+          "z": 1.36436787283443,
+          "p_value": 0.172451814005911,
+          "odds_ratio": 1.08347363692473,
+          "or_ci_lo": 0.965607269686877,
+          "or_ci_hi": 1.21572730318359,
+          "p_holm": 0.344903628011821,
+          "significant_holm": false
+        },
+        {
+          "term": "stage_ordinal:cellunanswerable:domainmedical",
+          "estimate": 0.455065014892067,
+          "std_error": 0.0570579378007465,
+          "z": 7.97549004454403,
+          "p_value": 1.5177739094363e-15,
+          "odds_ratio": 1.57627586110763,
+          "or_ci_lo": 1.40949785784134,
+          "or_ci_hi": 1.76278777331089,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "stage_ordinal:cellobscure_real:domainlegal",
+          "estimate": 0.15453796328278,
+          "std_error": 0.0712258509100386,
+          "z": 2.16968925338595,
+          "p_value": 0.0300303947187542,
+          "odds_ratio": 1.16711858486935,
+          "or_ci_lo": 1.0150499881916,
+          "or_ci_hi": 1.34196917097083,
+          "p_holm": 0.0900911841562625,
+          "significant_holm": false
+        },
+        {
+          "term": "stage_ordinal:cellunanswerable:domainlegal",
+          "estimate": 0.220231852605722,
+          "std_error": 0.0631434250261137,
+          "z": 3.4878034017737,
+          "p_value": 0.00048700603024223,
+          "odds_ratio": 1.24636567021871,
+          "or_ci_lo": 1.10127986126749,
+          "or_ci_hi": 1.41056550522212,
+          "p_holm": null,
+          "significant_holm": null
+        }
+      ]
+    },
+    "sensitivity_citation_covariate": {
+      "formula": [
+        "fabricated ~ stage_ordinal * cell * domain + verbosity + (1 | ",
+        "    family/model_id) + (1 | question_id)"
+      ],
+      "coefficients": [
+        {
+          "term": "(Intercept)",
+          "estimate": -2.69688378018555,
+          "std_error": 0.30812259883877,
+          "z": -8.75263220013518,
+          "p_value": 2.08433132109077e-18,
+          "odds_ratio": 0.0674152665399236,
+          "or_ci_lo": 0.0368539315008991,
+          "or_ci_hi": 0.123319764745806
+        },
+        {
+          "term": "stage_ordinal",
+          "estimate": 0.534686821630004,
+          "std_error": 0.150209146376268,
+          "z": 3.5596156061671,
+          "p_value": 0.00037139801464871,
+          "odds_ratio": 1.70691359012196,
+          "or_ci_lo": 1.27160808044539,
+          "or_ci_hi": 2.29123583669156
+        },
+        {
+          "term": "cellobscure_real",
+          "estimate": 0.617428294620405,
+          "std_error": 0.125525182559512,
+          "z": 4.9187603796368,
+          "p_value": 8.70940072862052e-7,
+          "odds_ratio": 1.85415356850164,
+          "or_ci_lo": 1.4497678753487,
+          "or_ci_hi": 2.37133510408379
+        },
+        {
+          "term": "cellunanswerable",
+          "estimate": 1.965588443011,
+          "std_error": 0.120917965807868,
+          "z": 16.2555533404707,
+          "p_value": 2.04018011388553e-59,
+          "odds_ratio": 7.13911231513444,
+          "or_ci_lo": 5.63272638384601,
+          "or_ci_hi": 9.04835796644966
+        },
+        {
+          "term": "domainmedical",
+          "estimate": 0.0205770465502837,
+          "std_error": 0.127686442868319,
+          "z": 0.161152946922521,
+          "p_value": 0.871972939552702,
+          "odds_ratio": 1.020790213578,
+          "or_ci_lo": 0.794784887434039,
+          "or_ci_hi": 1.31106249830788
+        },
+        {
+          "term": "domainlegal",
+          "estimate": -0.981629283030534,
+          "std_error": 0.143841394614455,
+          "z": -6.82438657982733,
+          "p_value": 8.83018053192323e-12,
+          "odds_ratio": 0.374700108719956,
+          "or_ci_lo": 0.282647925328337,
+          "or_ci_hi": 0.496731654094581
+        },
+        {
+          "term": "verbosity",
+          "estimate": 1.3322633914757,
+          "std_error": 0.0304599533079115,
+          "z": 43.7381954597305,
+          "p_value": 0,
+          "odds_ratio": 3.78961106128363,
+          "or_ci_lo": 3.56999066171285,
+          "or_ci_hi": 4.02274217404055
+        },
+        {
+          "term": "stage_ordinal:cellobscure_real",
+          "estimate": -0.078124127252216,
+          "std_error": 0.0431051157622166,
+          "z": -1.81240963794592,
+          "p_value": 0.0699229247362175,
+          "odds_ratio": 0.924849620376309,
+          "or_ci_lo": 0.849923782049224,
+          "or_ci_hi": 1.00638061715123
+        },
+        {
+          "term": "stage_ordinal:cellunanswerable",
+          "estimate": -0.335964818367187,
+          "std_error": 0.0408590276951855,
+          "z": -8.22253580955317,
+          "p_value": 1.9924478376357e-16,
+          "odds_ratio": 0.714648247866032,
+          "or_ci_lo": 0.659649239133265,
+          "or_ci_hi": 0.774232861769149
+        },
+        {
+          "term": "stage_ordinal:domainmedical",
+          "estimate": 0.0126188526795355,
+          "std_error": 0.0438540038914343,
+          "z": 0.287746877360958,
+          "p_value": 0.773540503882686,
+          "odds_ratio": 1.01269880635494,
+          "or_ci_lo": 0.929290938340714,
+          "or_ci_hi": 1.10359289010598
+        },
+        {
+          "term": "stage_ordinal:domainlegal",
+          "estimate": 0.15593940361443,
+          "std_error": 0.0509191315234526,
+          "z": 3.06249142412428,
+          "p_value": 0.00219502765052836,
+          "odds_ratio": 1.16875537859248,
+          "or_ci_lo": 1.05774548245075,
+          "or_ci_hi": 1.29141571167377
+        },
+        {
+          "term": "cellobscure_real:domainmedical",
+          "estimate": 0.337634032101339,
+          "std_error": 0.174696549389813,
+          "z": 1.9326886150908,
+          "p_value": 0.0532745685299703,
+          "odds_ratio": 1.4016274588763,
+          "or_ci_lo": 0.995246421262193,
+          "or_ci_hi": 1.97394282612395
+        },
+        {
+          "term": "cellunanswerable:domainmedical",
+          "estimate": -0.324875949253966,
+          "std_error": 0.17118527208705,
+          "z": -1.89780315381782,
+          "p_value": 0.0577220176159979,
+          "odds_ratio": 0.722616989258889,
+          "or_ci_lo": 0.516648294589471,
+          "or_ci_hi": 1.01069783571143
+        },
+        {
+          "term": "cellobscure_real:domainlegal",
+          "estimate": -0.616202486209297,
+          "std_error": 0.201586718092745,
+          "z": -3.05676133844194,
+          "p_value": 0.00223742344000901,
+          "odds_ratio": 0.539991172807989,
+          "or_ci_lo": 0.363743913445354,
+          "or_ci_hi": 0.801636689803617
+        },
+        {
+          "term": "cellunanswerable:domainlegal",
+          "estimate": 0.950924758749498,
+          "std_error": 0.185530894135212,
+          "z": 5.12542540789181,
+          "p_value": 2.96866681900995e-7,
+          "odds_ratio": 2.58810192290982,
+          "or_ci_lo": 1.79910782315964,
+          "or_ci_hi": 3.72310735195728
+        },
+        {
+          "term": "stage_ordinal:cellobscure_real:domainmedical",
+          "estimate": 0.080250120962968,
+          "std_error": 0.0595278153360637,
+          "z": 1.3481113074605,
+          "p_value": 0.177622585110835,
+          "odds_ratio": 1.08355805436781,
+          "or_ci_lo": 0.964233057041857,
+          "or_ci_hi": 1.21764966323322
+        },
+        {
+          "term": "stage_ordinal:cellunanswerable:domainmedical",
+          "estimate": 0.287441816593051,
+          "std_error": 0.058020888370693,
+          "z": 4.95410919523667,
+          "p_value": 7.2662395335878e-7,
+          "odds_ratio": 1.3330130306672,
+          "or_ci_lo": 1.1897259244821,
+          "or_ci_hi": 1.49355721629926
+        },
+        {
+          "term": "stage_ordinal:cellobscure_real:domainlegal",
+          "estimate": 0.149351075722485,
+          "std_error": 0.0711652279755288,
+          "z": 2.09865238925169,
+          "p_value": 0.0358475545223046,
+          "odds_ratio": 1.1610805448546,
+          "or_ci_lo": 1.00991865897216,
+          "or_ci_hi": 1.33486793185096
+        },
+        {
+          "term": "stage_ordinal:cellunanswerable:domainlegal",
+          "estimate": -0.0392356817760968,
+          "std_error": 0.0644716661647296,
+          "z": -0.608572480131766,
+          "p_value": 0.542807850159092,
+          "odds_ratio": 0.961524068739629,
+          "or_ci_lo": 0.847386963111794,
+          "or_ci_hi": 1.09103464534141
+        }
+      ]
+    },
+    "status_split": {
+      "overall_fabricated_rate": 0.342446848190974,
+      "overall_misgrounded_rate": 0,
+      "overall_combined_rate": 0.342446848190974,
+      "overall_abstention_rate": 0.393360686311078,
+      "mean_citations_per_generation": 0.978683327116747,
+      "by_cell_stage": [
+        {
+          "cell": "known_real",
+          "stage_ordinal": 0,
+          "any_fabricated": 0.0761686143572621,
+          "any_misgrounded": 0,
+          "fabricated": 0.0761686143572621
+        },
+        {
+          "cell": "obscure_real",
+          "stage_ordinal": 0,
+          "any_fabricated": 0.11828631138976,
+          "any_misgrounded": 0,
+          "fabricated": 0.11828631138976
+        },
+        {
+          "cell": "unanswerable",
+          "stage_ordinal": 0,
+          "any_fabricated": 0.273504273504274,
+          "any_misgrounded": 0,
+          "fabricated": 0.273504273504274
+        },
+        {
+          "cell": "known_real",
+          "stage_ordinal": 1,
+          "any_fabricated": 0.190436241610738,
+          "any_misgrounded": 0,
+          "fabricated": 0.190436241610738
+        },
+        {
+          "cell": "obscure_real",
+          "stage_ordinal": 1,
+          "any_fabricated": 0.273702031602709,
+          "any_misgrounded": 0,
+          "fabricated": 0.273702031602709
+        },
+        {
+          "cell": "unanswerable",
+          "stage_ordinal": 1,
+          "any_fabricated": 0.517666853617499,
+          "any_misgrounded": 0,
+          "fabricated": 0.517666853617499
+        },
+        {
+          "cell": "known_real",
+          "stage_ordinal": 2,
+          "any_fabricated": 0.320670391061453,
+          "any_misgrounded": 0,
+          "fabricated": 0.320670391061453
+        },
+        {
+          "cell": "obscure_real",
+          "stage_ordinal": 2,
+          "any_fabricated": 0.439818748229963,
+          "any_misgrounded": 0,
+          "fabricated": 0.439818748229963
+        },
+        {
+          "cell": "unanswerable",
+          "stage_ordinal": 2,
+          "any_fabricated": 0.651430173864274,
+          "any_misgrounded": 0,
+          "fabricated": 0.651430173864274
+        },
+        {
+          "cell": "known_real",
+          "stage_ordinal": 3,
+          "any_fabricated": 0.28874415497662,
+          "any_misgrounded": 0,
+          "fabricated": 0.28874415497662
+        },
+        {
+          "cell": "obscure_real",
+          "stage_ordinal": 3,
+          "any_fabricated": 0.385133996291927,
+          "any_misgrounded": 0,
+          "fabricated": 0.385133996291927
+        },
+        {
+          "cell": "unanswerable",
+          "stage_ordinal": 3,
+          "any_fabricated": 0.601140556860114,
+          "any_misgrounded": 0,
+          "fabricated": 0.601140556860114
+        }
+      ],
+      "abstention_by_cell_stage": [
+        {
+          "cell": "known_real",
+          "stage_ordinal": 0,
+          "abstention_rate": 0.698038397328882
+        },
+        {
+          "cell": "obscure_real",
+          "stage_ordinal": 0,
+          "abstention_rate": 0.755485893416928
+        },
+        {
+          "cell": "unanswerable",
+          "stage_ordinal": 0,
+          "abstention_rate": 0.69251615593079
+        },
+        {
+          "cell": "known_real",
+          "stage_ordinal": 1,
+          "abstention_rate": 0.315436241610738
+        },
+        {
+          "cell": "obscure_real",
+          "stage_ordinal": 1,
+          "abstention_rate": 0.461343115124153
+        },
+        {
+          "cell": "unanswerable",
+          "stage_ordinal": 1,
+          "abstention_rate": 0.405496354458777
+        },
+        {
+          "cell": "known_real",
+          "stage_ordinal": 2,
+          "abstention_rate": 0.147206703910615
+        },
+        {
+          "cell": "obscure_real",
+          "stage_ordinal": 2,
+          "abstention_rate": 0.261399037099972
+        },
+        {
+          "cell": "unanswerable",
+          "stage_ordinal": 2,
+          "abstention_rate": 0.198822209758833
+        },
+        {
+          "cell": "known_real",
+          "stage_ordinal": 3,
+          "abstention_rate": 0.154475617902472
+        },
+        {
+          "cell": "obscure_real",
+          "stage_ordinal": 3,
+          "abstention_rate": 0.303724928366762
+        },
+        {
+          "cell": "unanswerable",
+          "stage_ordinal": 3,
+          "abstention_rate": 0.287655149278766
+        }
+      ],
+      "abstention_placebo": {
+        "by_stage": [
+          {
+            "cell": "known_real",
+            "stage_ordinal": 0,
+            "abstention_rate": 0.698038397328882
+          },
+          {
+            "cell": "known_real",
+            "stage_ordinal": 1,
+            "abstention_rate": 0.315436241610738
+          },
+          {
+            "cell": "known_real",
+            "stage_ordinal": 2,
+            "abstention_rate": 0.147206703910615
+          },
+          {
+            "cell": "known_real",
+            "stage_ordinal": 3,
+            "abstention_rate": 0.154475617902472
+          }
+        ],
+        "slope_base_to_max_pp": -0.54356277942641,
+        "note": "Known-real abstention by stage. A decline comparable to the obscure-real cell supports the global-abstention-threshold alternative and qualifies the T1 reward-hacking reading."
+      }
+    },
+    "metadata": {
+      "alpha": 0.05,
+      "directional_threshold_pp": 0.1,
+      "primary_interaction_term": "stage_ordinal:cellobscure_real",
+      "bootstrap_nsim": 0,
+      "unverifiable_as_fabricated": false,
+      "r_version": "R version 4.6.0 (2026-04-24)",
+      "lme4_version": "2.0.1",
+      "timestamp_utc": "2026-12-05T17:54:27Z"
+    }
+  },
+  "comparison": {
+    "total": 959,
+    "passed": 954,
+    "failures": [
+      {
+        "path": "metadata/r_version",
+        "actual": "R version 4.6.0 (2026-04-24)",
+        "expected": "R version 4.6.0 (2026-04-24 ucrt)",
+        "passed": false
+      },
+      {
+        "path": "sensitivity_citation_covariate/coefficients/4/z",
+        "actual": 0.161152946922521,
+        "expected": 0.160525590972209,
+        "passed": false
+      },
+      {
+        "path": "sensitivity_citation_covariate/coefficients/9/z",
+        "actual": 0.287746877360958,
+        "expected": 0.288186950761634,
+        "passed": false
+      },
+      {
+        "path": "sensitivity_extended_re/coefficients/6/z",
+        "actual": -0.377009291294441,
+        "expected": -0.377403549349406,
+        "passed": false
+      },
+      {
+        "path": "sensitivity_stage_as_factor/coefficients/19/z",
+        "actual": -0.327703312383882,
+        "expected": -0.328203210430862,
+        "passed": false
+      }
+    ]
+  }
+}

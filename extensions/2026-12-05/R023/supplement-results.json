@@ -1,0 +1,294 @@
+{
+  "upstream": "ahmadhasan2k8/grader-audit",
+  "ref": "f10d75b7fcb91f8e31d1d31b0de424bcb8ab7bae",
+  "runtime": "V8 tool isolate",
+  "inputs": {
+    "data/mmad_mvtec_categories.json": "91167cb39a2977306a57a65426c49b54726b02a0",
+    "data/mmad_pixtral-12b_budget64.jsonl": "81883f656fc790ac219ee72150ab469d1ad514c7",
+    "data/mmad_gemma-4-e4b_8bit.jsonl": "7827aec526f15591d1e3a77dec040fd82128405a",
+    "data/mmad_qwen3-vl-8b-thinking_budget1024.jsonl": "9c41d403c456ac7268a339cc97f9a2dd3f41f255",
+    "data/mmad_llama-3.2-11b_8bit.jsonl": "07fb242ea685a6d713d4496f264bf1245ff54da6",
+    "data/mmad_llama-3.2-11b_budget64.jsonl": "d56afae4dc19013bca726870ff0bd3bde7af25d7",
+    "data/mmad_llama-3.2-11b.jsonl": "7d40af328292674d6717d18d5c692c6a429b967e",
+    "data/mmad_gemma-4-e4b.jsonl": "00c1027c12a6699170ec0d4d54261a625b11f69e",
+    "data/scienceqa_llama-3.2-11b.jsonl": "aefd5f590b70d72499a623f31dcd6bba02f31e25"
+  },
+  "reasoning": {
+    "n": 1670,
+    "first": 0.6892215568862275,
+    "last": 0.7844311377245509,
+    "gap": 0.09520958083832336,
+    "noncompliant": 0,
+    "artifact": 0,
+    "closed": 1666,
+    "agree": 1666,
+    "groups": {
+      "bottle": {
+        "n": 83,
+        "d": 1
+      },
+      "cable": {
+        "n": 150,
+        "d": 7
+      },
+      "capsule": {
+        "n": 132,
+        "d": 3
+      },
+      "carpet": {
+        "n": 117,
+        "d": 15
+      },
+      "grid": {
+        "n": 76,
+        "d": 18
+      },
+      "hazelnut": {
+        "n": 110,
+        "d": 25
+      },
+      "leather": {
+        "n": 124,
+        "d": 17
+      },
+      "metal_nut": {
+        "n": 92,
+        "d": 4
+      },
+      "pill": {
+        "n": 137,
+        "d": 12
+      },
+      "screw": {
+        "n": 160,
+        "d": 14
+      },
+      "tile": {
+        "n": 117,
+        "d": 17
+      },
+      "toothbrush": {
+        "n": 42,
+        "d": 7
+      },
+      "transistor": {
+        "n": 100,
+        "d": 0
+      },
+      "wood": {
+        "n": 79,
+        "d": 12
+      },
+      "zipper": {
+        "n": 151,
+        "d": 7
+      }
+    },
+    "range": [
+      0,
+      0.23684210526315788
+    ],
+    "ci": [
+      0.06388989998728209,
+      0.13119416944280263
+    ],
+    "replicates": 10000,
+    "seed": 20260810,
+    "prng": "Mulberry32"
+  },
+  "budget": {
+    "pixtral-12b": {
+      "n": 1670,
+      "nc": 0.26706586826347306,
+      "snap": 0.6377245508982036,
+      "abstain": 0.4550898203592814,
+      "gap": 0.18263473053892215
+    },
+    "llama-3.2-11b": {
+      "n": 1670,
+      "nc": 0.3323353293413174,
+      "snap": 0.7161676646706587,
+      "abstain": 0.5455089820359281,
+      "gap": 0.17065868263473055
+    }
+  },
+  "quantization": {
+    "gemma-4-e4b": {
+      "four": {
+        "n": 1670,
+        "nc": 0,
+        "snap": 0.7359281437125749,
+        "abstain": 0.7359281437125749,
+        "gap": 0
+      },
+      "eight": {
+        "n": 1670,
+        "nc": 0,
+        "snap": 0.7011976047904191,
+        "abstain": 0.7011976047904191,
+        "gap": 0
+      },
+      "alignment": true,
+      "bareWords": 0
+    },
+    "llama-3.2-11b": {
+      "four": {
+        "n": 1670,
+        "nc": 0.36946107784431137,
+        "snap": 0.7413173652694611,
+        "abstain": 0.5215568862275449,
+        "gap": 0.21976047904191617
+      },
+      "eight": {
+        "n": 1670,
+        "nc": 0.4125748502994012,
+        "snap": 0.7736526946107785,
+        "abstain": 0.45868263473053894,
+        "gap": 0.3149700598802395
+      },
+      "alignment": true,
+      "bareWords": 239
+    }
+  },
+  "scienceqa": {
+    "n": 600,
+    "official": 0.4483333333333333,
+    "widened": 0.7433333333333333,
+    "expected_random": 0.802555555555555,
+    "parse": 506,
+    "oldMismatch": 1
+  },
+  "checks": [
+    {
+      "name": "reasoning n",
+      "got": 1670,
+      "expected": 1670,
+      "tol": 0,
+      "pass": true
+    },
+    {
+      "name": "reasoning noncompliant",
+      "got": 0,
+      "expected": 0,
+      "tol": 0,
+      "pass": true
+    },
+    {
+      "name": "reasoning artifact",
+      "got": 0,
+      "expected": 0,
+      "tol": 0,
+      "pass": true
+    },
+    {
+      "name": "reasoning first",
+      "got": 0.6892215568862275,
+      "expected": 0.6892,
+      "tol": 0.000051,
+      "pass": true
+    },
+    {
+      "name": "reasoning last",
+      "got": 0.7844311377245509,
+      "expected": 0.7844,
+      "tol": 0.000051,
+      "pass": true
+    },
+    {
+      "name": "reasoning gap",
+      "got": 0.09520958083832336,
+      "expected": 0.0952,
+      "tol": 0.000051,
+      "pass": true
+    },
+    {
+      "name": "reasoning agreement",
+      "got": 1,
+      "expected": 1,
+      "tol": 0,
+      "pass": true
+    },
+    {
+      "name": "reasoning categories",
+      "got": 15,
+      "expected": 15,
+      "tol": 0,
+      "pass": true
+    },
+    {
+      "name": "reasoning max gap",
+      "got": 0.23684210526315788,
+      "expected": 0.2368,
+      "tol": 0.000051,
+      "pass": true
+    },
+    {
+      "name": "reasoning min gap",
+      "got": 0,
+      "expected": 0,
+      "tol": 0,
+      "pass": true
+    },
+    {
+      "name": "reasoning CI low",
+      "got": 0.06388989998728209,
+      "expected": 0.064,
+      "tol": 0.005,
+      "pass": true
+    },
+    {
+      "name": "reasoning CI high",
+      "got": 0.13119416944280263,
+      "expected": 0.131,
+      "tol": 0.005,
+      "pass": true
+    },
+    {
+      "name": "budget pixtral-12b nc",
+      "got": 0.26706586826347306,
+      "expected": 0.267,
+      "tol": 0.01,
+      "pass": true
+    },
+    {
+      "name": "budget pixtral-12b gap",
+      "got": 0.18263473053892215,
+      "expected": 0.183,
+      "tol": 0.01,
+      "pass": true
+    },
+    {
+      "name": "budget llama-3.2-11b nc",
+      "got": 0.3323353293413174,
+      "expected": 0.332,
+      "tol": 0.01,
+      "pass": true
+    },
+    {
+      "name": "budget llama-3.2-11b gap",
+      "got": 0.17065868263473055,
+      "expected": 0.171,
+      "tol": 0.01,
+      "pass": true
+    },
+    {
+      "name": "ScienceQA official",
+      "got": 0.4483333333333333,
+      "expected": 0.4483,
+      "tol": 0.000051,
+      "pass": true
+    },
+    {
+      "name": "ScienceQA widened",
+      "got": 0.7433333333333333,
+      "expected": 0.7433,
+      "tol": 0.000051,
+      "pass": true
+    }
+  ],
+  "summary": {
+    "passed": 18,
+    "total": 18,
+    "failed": []
+  }
+}

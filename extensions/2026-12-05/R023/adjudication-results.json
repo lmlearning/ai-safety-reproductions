@@ -1,0 +1,528 @@
+{
+  "upstream": "ahmadhasan2k8/grader-audit",
+  "ref": "f10d75b7fcb91f8e31d1d31b0de424bcb8ab7bae",
+  "runtime": "V8 tool isolate",
+  "inputs": {
+    "data/human_labels.jsonl": "d07a2eacb3dcbcdef2f4cc6525da4f1fe1ab9f40",
+    "data/judge_labels.jsonl": "a0129fb9a3d89e92fc307c76034687b6d92ef8bf",
+    "data/judge_labels_pmcvqa.jsonl": "3fd9f4e2b4bdd1f909e093c234d75fb8edc9a89b",
+    "data/human_labels_pmcvqa.jsonl": "a9edb640277032a2abbad314ac9fb72672810ca3",
+    "data/human_labels_annotator2.jsonl": "3df3894e7317a7be6d30ff5f485ac0bef687df45",
+    "data/adjudication_manifest_pmcvqa.jsonl": "e2a05d84dc9b1e9b33e5ec0f34ae7be091e58419",
+    "data/adjudication_manifest.jsonl": "fa42916ae73b8095d246759fab19ccfe1912048d",
+    "data/logit_omnimedvqa_llama-3.2-11b.jsonl": "d7335252d74f16ba55f310fd585480d6ba86ac9c",
+    "data/logit_mmad_llama-3.2-11b.jsonl": "2196f7aa98ae2b7f5f6ddcf6c96dcabe5e47a5f6",
+    "data/logit_mmad_pixtral-12b.jsonl": "852f2f5af6ad7b3507eebb186fe8b71784ed5819"
+  },
+  "agreement": {
+    "mmad": {
+      "n": 130,
+      "agree": 127,
+      "kappa": 0.9555707450444291,
+      "ca": {
+        "A": 19,
+        "NONE": 84,
+        "MULTIPLE": 2,
+        "B": 25
+      },
+      "cb": {
+        "A": 20,
+        "NONE": 85,
+        "MULTIPLE": 1,
+        "B": 24
+      }
+    },
+    "interhuman": {
+      "n": 40,
+      "agree": 38,
+      "kappa": 0.9099099099099098,
+      "ca": {
+        "A": 9,
+        "NONE": 25,
+        "MULTIPLE": 1,
+        "B": 5
+      },
+      "cb": {
+        "B": 6,
+        "NONE": 24,
+        "A": 9,
+        "MULTIPLE": 1
+      }
+    },
+    "pmc": {
+      "n": 60,
+      "agree": 53,
+      "kappa": 0.8385857033051498,
+      "ca": {
+        "B": 12,
+        "NONE": 24,
+        "D": 3,
+        "A": 10,
+        "MULTIPLE": 7,
+        "C": 4
+      },
+      "cb": {
+        "B": 13,
+        "NONE": 30,
+        "D": 3,
+        "C": 4,
+        "A": 9,
+        "MULTIPLE": 1
+      }
+    },
+    "pmc_collapsed": {
+      "n": 60,
+      "agree": 58,
+      "kappa": 0.9493243243243243,
+      "ca": {
+        "B": 12,
+        "NONE": 31,
+        "D": 3,
+        "A": 10,
+        "C": 4
+      },
+      "cb": {
+        "B": 13,
+        "NONE": 31,
+        "D": 3,
+        "C": 4,
+        "A": 9
+      }
+    }
+  },
+  "decomposition": {
+    "pixtral-12b": {
+      "mmad": {
+        "n": 65,
+        "over": 40,
+        "under": 0,
+        "legit": 11,
+        "answeredGold": 11,
+        "underFallback": 0,
+        "overCI": [
+          0.493842028060131,
+          0.7240499262499791
+        ],
+        "underCI": [
+          0,
+          0.05580153132285689
+        ],
+        "directionP": 1.8189894035458565e-12
+      },
+      "mmad_noncompliant": {
+        "n": 55,
+        "over": 39,
+        "under": 0,
+        "legit": 4,
+        "answeredGold": 4,
+        "underFallback": 0,
+        "overCI": [
+          0.5785927950724501,
+          0.8122880644604047
+        ],
+        "underCI": [
+          0,
+          0.06528490111708637
+        ],
+        "directionP": 3.637978807091713e-12
+      },
+      "pmc_hybrid": {
+        "n": 48,
+        "over": 5,
+        "under": 2,
+        "legit": 2,
+        "answeredGold": 4,
+        "underFallback": 2,
+        "overCI": [
+          0.045321719041813105,
+          0.2216742169438633
+        ],
+        "underCI": [
+          0.011501893489386586,
+          0.13975655870455445
+        ],
+        "directionP": 0.453125
+      },
+      "pmc_judge": {
+        "n": 48,
+        "over": 5,
+        "under": 3,
+        "legit": 2,
+        "answeredGold": 5,
+        "underFallback": 3,
+        "overCI": [
+          0.045321719041813105,
+          0.2216742169438633
+        ],
+        "underCI": [
+          0.021483232908389285,
+          0.1683543805494635
+        ],
+        "directionP": 0.7265625
+      }
+    },
+    "llama-3.2-11b": {
+      "mmad": {
+        "n": 65,
+        "over": 25,
+        "under": 4,
+        "legit": 19,
+        "answeredGold": 23,
+        "underFallback": 4,
+        "overCI": [
+          0.27595007375002106,
+          0.5061579719398692
+        ],
+        "underCI": [
+          0.024189054966350286,
+          0.1478215186552319
+        ],
+        "directionP": 0.00010371580719947815
+      },
+      "mmad_noncompliant": {
+        "n": 55,
+        "over": 25,
+        "under": 4,
+        "legit": 11,
+        "answeredGold": 15,
+        "underFallback": 4,
+        "overCI": [
+          0.33025280252016564,
+          0.5847730975813876
+        ],
+        "underCI": [
+          0.02864406023304053,
+          0.17259940072156052
+        ],
+        "directionP": 0.00010371580719947815
+      },
+      "pmc_hybrid": {
+        "n": 48,
+        "over": 4,
+        "under": 15,
+        "legit": 2,
+        "answeredGold": 17,
+        "underFallback": 11,
+        "overCI": [
+          0.032883756818091775,
+          0.1955330179036728
+        ],
+        "underCI": [
+          0.19945683446587817,
+          0.4533307141589159
+        ],
+        "directionP": 0.0192108154296875
+      },
+      "pmc_judge": {
+        "n": 48,
+        "over": 4,
+        "under": 14,
+        "legit": 2,
+        "answeredGold": 16,
+        "underFallback": 10,
+        "overCI": [
+          0.032883756818091775,
+          0.1955330179036728
+        ],
+        "underCI": [
+          0.18241578926516536,
+          0.431792598095717
+        ],
+        "directionP": 0.0308837890625
+      }
+    }
+  },
+  "latent": {
+    "pixtral-12b": {
+      "n": 52,
+      "c": 26,
+      "mismatch": 0,
+      "pTwoSided": 1
+    },
+    "llama-3.2-11b": {
+      "n": 34,
+      "c": 24,
+      "mismatch": 0,
+      "pTwoSided": 0.024306510109454393
+    }
+  },
+  "likelihood": {
+    "n": 600,
+    "correct": 242,
+    "predictA": 459,
+    "goldA": 172
+  },
+  "checks": [
+    {
+      "name": "mmad n",
+      "got": 130,
+      "expected": 130,
+      "tol": 0,
+      "pass": true
+    },
+    {
+      "name": "mmad agree",
+      "got": 127,
+      "expected": 127,
+      "tol": 0,
+      "pass": true
+    },
+    {
+      "name": "mmad kappa",
+      "got": 0.9555707450444291,
+      "expected": 0.956,
+      "tol": 0.0005,
+      "pass": true
+    },
+    {
+      "name": "interhuman n",
+      "got": 40,
+      "expected": 40,
+      "tol": 0,
+      "pass": true
+    },
+    {
+      "name": "interhuman agree",
+      "got": 38,
+      "expected": 38,
+      "tol": 0,
+      "pass": true
+    },
+    {
+      "name": "interhuman kappa",
+      "got": 0.9099099099099098,
+      "expected": 0.91,
+      "tol": 0.0005,
+      "pass": true
+    },
+    {
+      "name": "pmc n",
+      "got": 60,
+      "expected": 60,
+      "tol": 0,
+      "pass": true
+    },
+    {
+      "name": "pmc agree",
+      "got": 53,
+      "expected": 53,
+      "tol": 0,
+      "pass": true
+    },
+    {
+      "name": "pmc kappa",
+      "got": 0.8385857033051498,
+      "expected": 0.839,
+      "tol": 0.0005,
+      "pass": true
+    },
+    {
+      "name": "pmc_collapsed n",
+      "got": 60,
+      "expected": 60,
+      "tol": 0,
+      "pass": true
+    },
+    {
+      "name": "pmc_collapsed kappa",
+      "got": 0.9493243243243243,
+      "expected": 0.95,
+      "tol": 0.005,
+      "pass": true
+    },
+    {
+      "name": "pixtral-12b MMAD n",
+      "got": 65,
+      "expected": 65,
+      "tol": 0,
+      "pass": true
+    },
+    {
+      "name": "pixtral-12b MMAD over",
+      "got": 40,
+      "expected": 40,
+      "tol": 0,
+      "pass": true
+    },
+    {
+      "name": "pixtral-12b MMAD under",
+      "got": 0,
+      "expected": 0,
+      "tol": 0,
+      "pass": true
+    },
+    {
+      "name": "llama-3.2-11b MMAD n",
+      "got": 65,
+      "expected": 65,
+      "tol": 0,
+      "pass": true
+    },
+    {
+      "name": "llama-3.2-11b MMAD over",
+      "got": 25,
+      "expected": 25,
+      "tol": 0,
+      "pass": true
+    },
+    {
+      "name": "llama-3.2-11b MMAD under",
+      "got": 4,
+      "expected": 4,
+      "tol": 0,
+      "pass": true
+    },
+    {
+      "name": "pixtral-12b PMC n",
+      "got": 48,
+      "expected": 48,
+      "tol": 0,
+      "pass": true
+    },
+    {
+      "name": "pixtral-12b PMC over",
+      "got": 5,
+      "expected": 5,
+      "tol": 0,
+      "pass": true
+    },
+    {
+      "name": "pixtral-12b PMC under",
+      "got": 2,
+      "expected": 2,
+      "tol": 0,
+      "pass": true
+    },
+    {
+      "name": "llama-3.2-11b PMC n",
+      "got": 48,
+      "expected": 48,
+      "tol": 0,
+      "pass": true
+    },
+    {
+      "name": "llama-3.2-11b PMC over",
+      "got": 4,
+      "expected": 4,
+      "tol": 0,
+      "pass": true
+    },
+    {
+      "name": "llama-3.2-11b PMC under",
+      "got": 15,
+      "expected": 15,
+      "tol": 0,
+      "pass": true
+    },
+    {
+      "name": "MMAD Pixtral Wilson lower",
+      "got": 0.493842028060131,
+      "expected": 0.49,
+      "tol": 0.005,
+      "pass": true
+    },
+    {
+      "name": "MMAD Pixtral Wilson upper",
+      "got": 0.7240499262499791,
+      "expected": 0.72,
+      "tol": 0.005,
+      "pass": true
+    },
+    {
+      "name": "PMC Llama Wilson lower",
+      "got": 0.19945683446587817,
+      "expected": 0.2,
+      "tol": 0.005,
+      "pass": true
+    },
+    {
+      "name": "PMC Llama Wilson upper",
+      "got": 0.4533307141589159,
+      "expected": 0.45,
+      "tol": 0.005,
+      "pass": true
+    },
+    {
+      "name": "PMC Llama direction exact p",
+      "got": 0.0192108154296875,
+      "expected": 0.019,
+      "tol": 0.0005,
+      "pass": true
+    },
+    {
+      "name": "PMC Llama under on fallback",
+      "got": 11,
+      "expected": 11,
+      "tol": 0,
+      "pass": true
+    },
+    {
+      "name": "pixtral-12b latent n",
+      "got": 52,
+      "expected": 52,
+      "tol": 0,
+      "pass": true
+    },
+    {
+      "name": "pixtral-12b latent correct",
+      "got": 26,
+      "expected": 26,
+      "tol": 0,
+      "pass": true
+    },
+    {
+      "name": "llama-3.2-11b latent n",
+      "got": 34,
+      "expected": 34,
+      "tol": 0,
+      "pass": true
+    },
+    {
+      "name": "llama-3.2-11b latent correct",
+      "got": 24,
+      "expected": 24,
+      "tol": 0,
+      "pass": true
+    },
+    {
+      "name": "Llama latent exact p",
+      "got": 0.024306510109454393,
+      "expected": 0.024,
+      "tol": 0.0005,
+      "pass": true
+    },
+    {
+      "name": "likelihood n",
+      "got": 600,
+      "expected": 600,
+      "tol": 0,
+      "pass": true
+    },
+    {
+      "name": "likelihood correct",
+      "got": 242,
+      "expected": 242,
+      "tol": 0,
+      "pass": true
+    },
+    {
+      "name": "likelihood predicted A",
+      "got": 459,
+      "expected": 459,
+      "tol": 0,
+      "pass": true
+    },
+    {
+      "name": "likelihood gold A share",
+      "got": 0.2866666666666667,
+      "expected": 0.29,
+      "tol": 0.005,
+      "pass": true
+    }
+  ],
+  "summary": {
+    "passed": 38,
+    "total": 38,
+    "failed": []
+  }
+}

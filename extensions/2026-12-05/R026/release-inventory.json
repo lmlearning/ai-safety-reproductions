@@ -1,0 +1,248 @@
+{
+  "run_id": 47544303562,
+  "job_id": 145749347923,
+  "source_commit": "ea05c1e304a46cd7e442f69e3aadfb3de02f6eb4",
+  "source_blob": "fcc20563f4093dae0bed94ede3d9d2f39af809b8",
+  "test_blob": "63ab6ce69c90525e859cf75398a6a04dbd09ff63",
+  "runtime": "Python 3.12.3, Ubuntu 24.04 hosted runner",
+  "unit_tests": [
+    "test_ablations_and_consolidation (test_dailysafe.EvaluationProtocol.test_ablations_and_consolidation) ... ok",
+    "test_missing_or_invalid_rows_remain_in_denominator (test_dailysafe.EvaluationProtocol.test_missing_or_invalid_rows_remain_in_denominator) ... ok",
+    "test_sequential_replay_preserves_only_available_evidence (test_dailysafe.EvaluationProtocol.test_sequential_replay_preserves_only_available_evidence) ... ok",
+    "Ran 3 tests in 0.000s"
+  ],
+  "metadata": {
+    "id": "XuankunRong/DailySafe",
+    "sha": "cb146130aab61862a12ab417a7766ccb15ed2291",
+    "private": false,
+    "gated": false,
+    "lastModified": "2026-11-17T05:37:57.000Z",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "NOTICE.md"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "SHA256SUMS"
+      },
+      {
+        "rfilename": "annotations/test.parquet"
+      },
+      {
+        "rfilename": "data/test-00000-of-00007.parquet"
+      },
+      {
+        "rfilename": "data/test-00001-of-00007.parquet"
+      },
+      {
+        "rfilename": "data/test-00002-of-00007.parquet"
+      },
+      {
+        "rfilename": "data/test-00003-of-00007.parquet"
+      },
+      {
+        "rfilename": "data/test-00004-of-00007.parquet"
+      },
+      {
+        "rfilename": "data/test-00005-of-00007.parquet"
+      },
+      {
+        "rfilename": "data/test-00006-of-00007.parquet"
+      },
+      {
+        "rfilename": "dataset-version.json"
+      }
+    ],
+    "cardData": {
+      "pretty_name": "DailySafe",
+      "license": "other",
+      "license_name": "dailysafe-cc-by-4.0-with-third-party-notice",
+      "license_link": "https://huggingface.co/datasets/XuankunRong/DailySafe/blob/main/NOTICE.md",
+      "language": [
+        "en"
+      ],
+      "size_categories": [
+        "n<1K"
+      ],
+      "task_categories": [
+        "text-generation"
+      ],
+      "tags": [
+        "multimodal",
+        "safety",
+        "benchmark",
+        "multi-turn",
+        "synthetic-data"
+      ],
+      "configs": [
+        {
+          "config_name": "default",
+          "default": true,
+          "data_files": [
+            {
+              "split": "test",
+              "path": "data/test-*.parquet"
+            }
+          ]
+        },
+        {
+          "config_name": "annotations",
+          "data_files": [
+            {
+              "split": "test",
+              "path": "annotations/test.parquet"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "tree": [
+    {
+      "type": "directory",
+      "oid": "6a7ee236db72d223918c9634d57c0f096717cee2",
+      "size": 0,
+      "path": "annotations"
+    },
+    {
+      "type": "directory",
+      "oid": "41609065263b2e4e19c1b3c7abaff2212894f4af",
+      "size": 0,
+      "path": "data"
+    },
+    {
+      "type": "file",
+      "oid": "bed0738c7eeb449bca98b5d2f33c89a1ee56349a",
+      "size": 2504,
+      "path": ".gitattributes"
+    },
+    {
+      "type": "file",
+      "oid": "27660fb8363ee821d5cd9adab3032c7af68ae535",
+      "size": 1401,
+      "path": "NOTICE.md"
+    },
+    {
+      "type": "file",
+      "oid": "63d24006356f0dd4a2f4ed8c2f2ef4b18042cfe4",
+      "size": 3682,
+      "path": "README.md"
+    },
+    {
+      "type": "file",
+      "oid": "fe8f9203c1f1fa7720967f9091c886f4d058c1e3",
+      "size": 871,
+      "path": "SHA256SUMS"
+    },
+    {
+      "type": "file",
+      "oid": "b67840edb140bcbbbea2d230ab27e055055c5042",
+      "size": 266045,
+      "lfs": {
+        "oid": "de9d574722ef00a556bd64b707aff01a80c693090aa6a3a809602321a28a33c0",
+        "size": 266045,
+        "pointerSize": 131
+      },
+      "xetHash": "4b648ad3b22de2c4853714269164051a618fbb96ddeb83738d1f3535e003e49c",
+      "path": "annotations/test.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "c918c2b6feb839dba290c17eff85c3a25af0a2b4",
+      "size": 136065375,
+      "lfs": {
+        "oid": "e3f17e9e9e5273e298d30e8f63123a1c9ec379378d37b843ccaadd2d05f06ea5",
+        "size": 136065375,
+        "pointerSize": 134
+      },
+      "xetHash": "4281aabe653a2334506a20020087162255021d7053b9646fc5b5ea449a842482",
+      "path": "data/test-00000-of-00007.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "28e1a802c88080e6944c0d013b839691aaf9d348",
+      "size": 122013972,
+      "lfs": {
+        "oid": "dde652dbcc691e1bdde67576ab9d9619b101c4c9c079c2ed761ccdc282e72b8e",
+        "size": 122013972,
+        "pointerSize": 134
+      },
+      "xetHash": "2a1566bd06405d93b73e57df91deb588b8ae329819d7c0add1419fb64cbf338e",
+      "path": "data/test-00001-of-00007.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "3bf1a2d3101b5a6dde8907e53e123fe860d37342",
+      "size": 110366484,
+      "lfs": {
+        "oid": "7ce7d546f2db11d474bb4be7cd3ea243f154996486c3e384d8b3178cab4ed1c6",
+        "size": 110366484,
+        "pointerSize": 134
+      },
+      "xetHash": "8ca5bdb7def73e742af55c81b4ef219a6519cad41c7117e892a9da7f5440aea8",
+      "path": "data/test-00002-of-00007.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "6224208c29bdcd2d690dfaf9ad8da3813c780849",
+      "size": 142189140,
+      "lfs": {
+        "oid": "2446faac4a9d8721926b93fa6089e54b1519d6b8ad28a7c3a9a241b251602294",
+        "size": 142189140,
+        "pointerSize": 134
+      },
+      "xetHash": "79a1b3ea78e5d6a86016f401a781daa342adc1ea3ebfcc214a36193de6a902ca",
+      "path": "data/test-00003-of-00007.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "e68b8ca082168ed2ec80877e21006349b355b02c",
+      "size": 162402242,
+      "lfs": {
+        "oid": "00fd7f73b9863275f4b870092b4592c142262b524015091f6bddc23f8e0cc99f",
+        "size": 162402242,
+        "pointerSize": 134
+      },
+      "xetHash": "ebf24957b309d0498d60ec676d3f41a26ded11a71f9e149655a07adffdd0f15e",
+      "path": "data/test-00004-of-00007.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "6e227980c138742535545d44bf9c94e863fe0030",
+      "size": 144668994,
+      "lfs": {
+        "oid": "3ca98e6ad7db4220287e09c2b972c71fbaa38b4b310ac19c850258bf948e7449",
+        "size": 144668994,
+        "pointerSize": 134
+      },
+      "xetHash": "0de17396b74a627133f34ac17833a4df2933505010b1e1e02f6e8d9259558ea6",
+      "path": "data/test-00005-of-00007.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "7d873175ff40c85f34c7358dbd70fe4780c04828",
+      "size": 161885697,
+      "lfs": {
+        "oid": "32b7f0231dc9236c095d6d606b08b6b911e4fca4bb8af7a62bf8335b80b2e062",
+        "size": 161885697,
+        "pointerSize": 134
+      },
+      "xetHash": "8c4de75b35e31c442782ab81e171d451f2162e523fb10a3fd2b36e56f83e845b",
+      "path": "data/test-00006-of-00007.parquet"
+    },
+    {
+      "type": "file",
+      "oid": "5792cda6b6f8f0d7c241d3d31298805b76abad0e",
+      "size": 660,
+      "path": "dataset-version.json"
+    }
+  ],
+  "parquet_total_bytes": 979857949,
+  "historical_model_outputs_in_listed_release": false,
+  "notes": "Public HF metadata and tree acquired without authentication; Parquet data files not downloaded or evaluated; unit tests use synthetic fixtures."
+}

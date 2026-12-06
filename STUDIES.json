@@ -1,7 +1,7 @@
 {
-  "count": 21,
+  "count": 23,
   "strict_central": 12,
-  "bounded_or_precision_supported_near": 8,
+  "bounded_or_precision_supported_near": 10,
   "qualified_near": 1,
   "whole_paper_reproductions": 0,
   "interpretation_of_non_reproduction": "A failed comparison or unmatched result means that this reproduction programme did not recover that result within its stated scope and constraints, including the available inputs, methods, software and local resources. It does not establish that the paper or its conclusions are invalid. Work outside the attempted scope was not tested by this programme.",
@@ -383,6 +383,57 @@
       "preserved_limits": "Retrospective near; old width failure and all source contradictions retained. Printed input rounding, unknown unrounded effect dependence/author tau settings; DL inferred before outcomes, not proven CMA settings. Marginal rounding boxes do not prove a single joint unrounded dataset. Original trials, search and four moderator families omitted before outcomes; no FULL.",
       "report": "experiments/P109_higher_order_thinking/README.md",
       "non_reproduction_interpretation": "The failed strict check concerns the programme's rounding-envelope width criterion; the published test statistic remains inside that envelope. Unrounded inputs and historical software settings were unavailable. This is a limit of the attempted precision reconstruction, not a finding that the paper or its pooled result is invalid."
+    },
+    {
+      "ordinal": 22,
+      "paper_id": "R024",
+      "title": "Are Fake Citations a Form of Reward Hacking? A Pre-Registered Study of Post-Training and Citation Cues",
+      "classification": "Bounded NEAR — retrospective",
+      "recorded_public_date": "2026-10-31",
+      "window": "Post-cutoff",
+      "citations": null,
+      "provider": null,
+      "capture_time_supported": false,
+      "route": "Released-data statistical reanalysis (free public GitHub runners)",
+      "result_and_scope": "Complete E1/E2 central released-data scope; both checkpoint rosters and both verification pipelines. All eight original mixed-effects refits completed; 6,977/7,200 full-tree checks (223 misses including 8 platform metadata fields), 152/152 Boolean fields, 368/368 descriptive targets, 1,114/1,144 independent primary comparisons and 88/88 additional checks. 680 coefficients across 28 model specifications; no sign or nominal/Holm significance crossings; maximum overall coefficient error 0.078545 published SE, maximum primary directional effect error 0.007590 percentage points.",
+      "DOI": null,
+      "arxiv_id": "2611.01313",
+      "preserved_limits": "Retrospective quantitative near; strict comparison failures retained. Shared lme4 optimizer, singular extended random-effects fits and post-hoc diagnostics. E3/E4 exact inputs not public and outside E1/E2 scope; no historical generation replay, preregistered unexecuted bootstrap or causal reward-hacking validation. Public runner route differs from original local-workstation route.",
+      "report": "extensions/2026-12-05/R024/REFIT_CHECKPOINT.md",
+      "selection_status": "Explicit user-authorized post-cutoff admission on 2026-12-06; 20-citation criterion unverified, not represented as passed.",
+      "non_reproduction_interpretation": "Strict misses record numerical differences within the attempted analysis, not a finding that the paper is invalid."
+    },
+    {
+      "ordinal": 23,
+      "paper_id": "R025",
+      "title": "Swapping the Judge Changes the Ranking: A Preregistered Study of Cross-Provider Replication in LLM-Judged System Comparisons",
+      "classification": "Bounded NEAR — retrospective",
+      "recorded_public_date": "2026-11-03",
+      "window": "Post-cutoff",
+      "citations": null,
+      "provider": null,
+      "capture_time_supported": false,
+      "route": "Released-data statistical reanalysis (free public GitHub runners)",
+      "result_and_scope": "Complete H1–H4 saved-result analysis. Original independent-seed 135/140 checks; post-outcome author-seed/order reconciliation 1,014/1,014 additional H3/provider checks. All four decisions agree; 16/16 original scientific tables regenerated and all compared fields within tolerance, 15/16 byte-identical.",
+      "DOI": null,
+      "arxiv_id": "2611.04090",
+      "preserved_limits": "Conservative near after disclosed post-outcome method correction, not an original strict success. Exact-probability human histogram differs from finite Monte Carlo; original 135/140 preserved. 146/147 original tests pass; missing .gitignore archive test fails. Historical raw model judgments not regenerated; public runner rather than original local-workstation route.",
+      "report": "extensions/2026-12-05/R025/REPORT.md",
+      "selection_status": "Explicit user-authorized post-cutoff admission on 2026-12-06; 20-citation criterion unverified, not represented as passed.",
+      "non_reproduction_interpretation": "The original independent-seed discrepancies remain failed checks; neither those differences nor the exact-probability diagnostic establish that the paper is invalid."
     }
-  ]
+  ],
+  "post_cutoff_admission": {
+    "date": "2026-12-06",
+    "paper_ids": [
+      "R024",
+      "R025"
+    ],
+    "basis": "Explicit user direction to count the two terminal scientific near successes; the original frozen selection cohort is unchanged.",
+    "citation_gate": "Unverified for the two additions; authorized exception to selection eligibility, not evidence that the threshold was met.",
+    "source_audit_commit": "bda44390c7bf8a0121c0ac1e6ae4416a030022a6",
+    "source_audit": "extensions/2026-12-05/FINAL_AUDIT.md",
+    "admission_record": "extensions/2026-12-05/ADMISSION.md",
+    "compute": "Standard free public GitHub runners and assistant-side computation; no paid services or additional API keys."
+  }
 }

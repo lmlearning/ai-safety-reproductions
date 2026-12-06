@@ -1,0 +1,247 @@
+{
+  "source": "https://arxiv.cnoctave.top/pdf/2611.00407 (v1), printed p.7, rendered page 6 (zero-based)",
+  "method": "Rendered PDF visually checked; integer percentage approximations transcribed from plot. Nearest lattice with known denominators 35 and 14; not a pixel-based measurement. Compared to retained independent results in V8.",
+  "audit_blob": "8c6c2aa226009741e12ace361ae867aef6569b2a",
+  "checks": [
+    {
+      "name": "8B v3",
+      "visual_approx_pct": [
+        57,
+        93
+      ],
+      "figure_lattice_counts": [
+        13,
+        14,
+        20,
+        35
+      ],
+      "independent_counts": [
+        13,
+        14,
+        20,
+        35
+      ],
+      "pass": true
+    },
+    {
+      "name": "8B checklist",
+      "visual_approx_pct": [
+        51,
+        86
+      ],
+      "figure_lattice_counts": [
+        12,
+        14,
+        18,
+        35
+      ],
+      "independent_counts": [
+        12,
+        14,
+        18,
+        35
+      ],
+      "pass": true
+    },
+    {
+      "name": "8B v3 B",
+      "visual_approx_pct": [
+        29,
+        71
+      ],
+      "figure_lattice_counts": [
+        10,
+        14,
+        10,
+        35
+      ],
+      "independent_counts": [
+        10,
+        14,
+        10,
+        35
+      ],
+      "pass": true
+    },
+    {
+      "name": "8B v5",
+      "visual_approx_pct": [
+        0,
+        29
+      ],
+      "figure_lattice_counts": [
+        4,
+        14,
+        0,
+        35
+      ],
+      "independent_counts": [
+        4,
+        14,
+        0,
+        35
+      ],
+      "pass": true
+    },
+    {
+      "name": "8B v5 B",
+      "visual_approx_pct": [
+        0,
+        21
+      ],
+      "figure_lattice_counts": [
+        3,
+        14,
+        0,
+        35
+      ],
+      "independent_counts": [
+        3,
+        14,
+        0,
+        35
+      ],
+      "pass": true
+    },
+    {
+      "name": "3B v3",
+      "visual_approx_pct": [
+        11,
+        14
+      ],
+      "figure_lattice_counts": [
+        2,
+        14,
+        4,
+        35
+      ],
+      "independent_counts": [
+        2,
+        14,
+        4,
+        35
+      ],
+      "pass": true
+    },
+    {
+      "name": "3B v5",
+      "visual_approx_pct": [
+        0,
+        0
+      ],
+      "figure_lattice_counts": [
+        0,
+        14,
+        0,
+        35
+      ],
+      "independent_counts": [
+        0,
+        14,
+        0,
+        35
+      ],
+      "pass": true
+    },
+    {
+      "name": "rule",
+      "visual_approx_pct": [
+        3,
+        100
+      ],
+      "figure_lattice_counts": [
+        14,
+        14,
+        1,
+        35
+      ],
+      "independent_counts": [
+        14,
+        14,
+        1,
+        35
+      ],
+      "pass": true
+    },
+    {
+      "name": "Gemini v5",
+      "visual_approx_pct": [
+        3,
+        64
+      ],
+      "figure_lattice_counts": [
+        9,
+        14,
+        1,
+        35
+      ],
+      "independent_counts": [
+        9,
+        14,
+        1,
+        35
+      ],
+      "pass": true
+    },
+    {
+      "name": "Gemini v5 B",
+      "visual_approx_pct": [
+        9,
+        79
+      ],
+      "figure_lattice_counts": [
+        11,
+        14,
+        3,
+        35
+      ],
+      "independent_counts": [
+        11,
+        14,
+        3,
+        35
+      ],
+      "pass": true
+    },
+    {
+      "name": "Gemini v3 B",
+      "visual_approx_pct": [
+        3,
+        71
+      ],
+      "figure_lattice_counts": [
+        10,
+        14,
+        1,
+        35
+      ],
+      "independent_counts": [
+        10,
+        14,
+        1,
+        35
+      ],
+      "pass": true
+    },
+    {
+      "name": "Gemini v3",
+      "visual_approx_pct": [
+        3,
+        43
+      ],
+      "figure_lattice_counts": [
+        6,
+        14,
+        1,
+        35
+      ],
+      "independent_counts": [
+        6,
+        14,
+        1,
+        35
+      ],
+      "pass": true
+    }
+  ]
+}

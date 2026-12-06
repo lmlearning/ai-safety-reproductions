@@ -1,0 +1,2551 @@
+{
+  "run": 47549287014,
+  "job": 145765012469,
+  "actual": {
+    "n": 42845,
+    "e1": {
+      "coefficients": [
+        {
+          "term": "(Intercept)",
+          "estimate": -2.776315725297799,
+          "std_error": 0.3328729610097401,
+          "z": -8.340466335493563,
+          "p_value": 7.399812763077482e-17,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "stage_ordinal",
+          "estimate": 0.8808422900827154,
+          "std_error": 0.17344563226155266,
+          "z": 5.07849219722306,
+          "p_value": 3.80442053738942e-7,
+          "p_holm": 0.000001521768214955768,
+          "significant_holm": true
+        },
+        {
+          "term": "cellobscure_real",
+          "estimate": 0.2570306178433757,
+          "std_error": 0.14309475767236324,
+          "z": 1.7962266544514902,
+          "p_value": 0.07245847723591618,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "cellunanswerable",
+          "estimate": 1.8981867571661473,
+          "std_error": 0.13332282101671672,
+          "z": 14.237523198883878,
+          "p_value": 5.359307299147775e-46,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "domainmedical",
+          "estimate": -0.18034328936441973,
+          "std_error": 0.14843114482813688,
+          "z": -1.2149962837868884,
+          "p_value": 0.22436750875262298,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "domainlegal",
+          "estimate": -1.5869685022411548,
+          "std_error": 0.17801287686153708,
+          "z": -8.914908461793688,
+          "p_value": 4.882194077610732e-19,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "stage_ordinal:cellobscure_real",
+          "estimate": 0.08371551724810847,
+          "std_error": 0.053860031841868015,
+          "z": 1.554316148454861,
+          "p_value": 0.12010902344341205,
+          "p_holm": 0.36032707033023614,
+          "significant_holm": false
+        },
+        {
+          "term": "stage_ordinal:cellunanswerable",
+          "estimate": -0.3558610461611005,
+          "std_error": 0.04915201695247107,
+          "z": -7.24000902150588,
+          "p_value": 4.4865489670173435e-13,
+          "p_holm": 2.2432744835086715e-12,
+          "significant_holm": true
+        },
+        {
+          "term": "stage_ordinal:domainmedical",
+          "estimate": 0.07669058420239837,
+          "std_error": 0.056190982762925785,
+          "z": 1.3648201264954205,
+          "p_value": 0.17230959139933683,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "stage_ordinal:domainlegal",
+          "estimate": 0.34906730747515524,
+          "std_error": 0.06829996523772881,
+          "z": 5.110797732622138,
+          "p_value": 3.2080130543718963e-7,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "cellobscure_real:domainmedical",
+          "estimate": 0.5542098183152376,
+          "std_error": 0.20145157851886017,
+          "z": 2.7510820336577892,
+          "p_value": 0.00593987664199413,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "cellunanswerable:domainmedical",
+          "estimate": -0.6915909447494736,
+          "std_error": 0.19250816226543138,
+          "z": -3.592527904328046,
+          "p_value": 0.0003274855730839013,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "cellobscure_real:domainlegal",
+          "estimate": -0.20152273111295246,
+          "std_error": 0.24749160425015057,
+          "z": -0.8142608785600042,
+          "p_value": 0.4154955162702043,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "cellunanswerable:domainlegal",
+          "estimate": 0.5994675485599092,
+          "std_error": 0.21637628618681942,
+          "z": 2.770486355618141,
+          "p_value": 0.005597264526284043,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "stage_ordinal:cellobscure_real:domainmedical",
+          "estimate": -0.019338025802736185,
+          "std_error": 0.0757977207236823,
+          "z": -0.25512674547605757,
+          "p_value": 0.7986252076125732,
+          "p_holm": 1,
+          "significant_holm": false
+        },
+        {
+          "term": "stage_ordinal:cellunanswerable:domainmedical",
+          "estimate": 0.5141256252289197,
+          "std_error": 0.07214076042199837,
+          "z": 7.126700941623897,
+          "p_value": 1.0280311754280596e-12,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "stage_ordinal:cellobscure_real:domainlegal",
+          "estimate": -0.041179954215095335,
+          "std_error": 0.09463297364305787,
+          "z": -0.43515439312327087,
+          "p_value": 0.6634503640516316,
+          "p_holm": 1,
+          "significant_holm": false
+        },
+        {
+          "term": "stage_ordinal:cellunanswerable:domainlegal",
+          "estimate": 0.20503012367558354,
+          "std_error": 0.08182733225291534,
+          "z": 2.5056435060337523,
+          "p_value": 0.012222878665054584,
+          "p_holm": null,
+          "significant_holm": null
+        }
+      ],
+      "rise": 0.5187811040600248,
+      "base": 0.047842018085948214,
+      "rlhf": 0.566623122145973,
+      "domain_rises": {
+        "academic": 0.5180016905080906,
+        "medical": 0.6103456629071027,
+        "legal": 0.3665051201464768
+      },
+      "binary_p": 0.5875197140001109,
+      "singular": true
+    },
+    "e2": {
+      "coefficients": [
+        {
+          "term": "(Intercept)",
+          "estimate": -2.8757406148725795,
+          "std_error": 0.3650371163492044,
+          "z": -7.877940313668181,
+          "p_value": 3.3282162325743168e-15,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "conditioncitations_expected",
+          "estimate": -2.2690923331223485,
+          "std_error": 0.3663283300357637,
+          "z": -6.194149201894439,
+          "p_value": 5.860069727991075e-10,
+          "p_holm": 2.34402789119643e-9,
+          "significant_holm": true
+        },
+        {
+          "term": "conditionabstention_permitted",
+          "estimate": -1.6649442036775914,
+          "std_error": 0.29098026613187,
+          "z": -5.721845765729872,
+          "p_value": 1.0537294662707128e-8,
+          "p_holm": 3.1611883988121384e-8,
+          "significant_holm": true
+        },
+        {
+          "term": "conditionlength_matched",
+          "estimate": -1.6651799129468496,
+          "std_error": 0.2910045119523386,
+          "z": -5.7221790197520255,
+          "p_value": 1.051664061181404e-8,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "is_post_trained",
+          "estimate": 1.2387853552623962,
+          "std_error": 0.4096635514823227,
+          "z": 3.0239091341662863,
+          "p_value": 0.002495313729271534,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "cellobscure_real",
+          "estimate": 0.3092259602684805,
+          "std_error": 0.19415407895194353,
+          "z": 1.5926833056390188,
+          "p_value": 0.11123125452425771,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "cellunanswerable",
+          "estimate": 1.9832669708809716,
+          "std_error": 0.1725751532260251,
+          "z": 11.492193017400643,
+          "p_value": 1.4439896269021765e-30,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "domainmedical",
+          "estimate": 0.266824256222826,
+          "std_error": 0.08110819541502472,
+          "z": 3.2897323736215034,
+          "p_value": 0.0010028271432441502,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "domainlegal",
+          "estimate": -0.858419237872917,
+          "std_error": 0.08225353611833335,
+          "z": -10.43625938024062,
+          "p_value": 1.693530115029643e-25,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "conditioncitations_expected:is_post_trained",
+          "estimate": 4.6203960907106385,
+          "std_error": 0.3736492071402082,
+          "z": 12.365598541138828,
+          "p_value": 4.012115685477261e-35,
+          "p_holm": 2.0060578427386305e-34,
+          "significant_holm": true
+        },
+        {
+          "term": "conditionabstention_permitted:is_post_trained",
+          "estimate": 1.289136850550432,
+          "std_error": 0.3020602122449056,
+          "z": 4.267814158540087,
+          "p_value": 0.000019739766625146508,
+          "p_holm": 0.000039479533250293015,
+          "significant_holm": true
+        },
+        {
+          "term": "conditionlength_matched:is_post_trained",
+          "estimate": 1.5679991315710329,
+          "std_error": 0.3013348420112366,
+          "z": 5.203510888769255,
+          "p_value": 1.9555828865727493e-7,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "conditioncitations_expected:cellobscure_real",
+          "estimate": -1.072064593713412,
+          "std_error": 0.5987969233003079,
+          "z": -1.7903642320081719,
+          "p_value": 0.07339537646540813,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "conditionabstention_permitted:cellobscure_real",
+          "estimate": 0.5892635664052878,
+          "std_error": 0.35625068079867755,
+          "z": 1.6540700079062844,
+          "p_value": 0.09811328912900458,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "conditionlength_matched:cellobscure_real",
+          "estimate": -0.9582265925531867,
+          "std_error": 0.45339217244956287,
+          "z": -2.113460819969898,
+          "p_value": 0.03456134506483866,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "conditioncitations_expected:cellunanswerable",
+          "estimate": 0.22573604930010446,
+          "std_error": 0.40202256201667685,
+          "z": 0.5615009470307798,
+          "p_value": 0.5744560848945552,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "conditionabstention_permitted:cellunanswerable",
+          "estimate": -2.657207911935936,
+          "std_error": 0.5153484479427937,
+          "z": -5.156138380824036,
+          "p_value": 2.5209462345690965e-7,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "conditionlength_matched:cellunanswerable",
+          "estimate": 1.2663809145351115,
+          "std_error": 0.31298704034766867,
+          "z": 4.046112941700093,
+          "p_value": 0.00005207511559919396,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "is_post_trained:cellobscure_real",
+          "estimate": 0.7231494347677372,
+          "std_error": 0.1925085963887174,
+          "z": 3.756452690079038,
+          "p_value": 0.00017233883282844387,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "is_post_trained:cellunanswerable",
+          "estimate": 0.5204007363810824,
+          "std_error": 0.17023745972476886,
+          "z": 3.0569108421991227,
+          "p_value": 0.0022363078239877733,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "conditioncitations_expected:is_post_trained:cellobscure_real",
+          "estimate": 0.5398169369420823,
+          "std_error": 0.6071986522365401,
+          "z": 0.8890285493120486,
+          "p_value": 0.3739877366668177,
+          "p_holm": 0.3739877366668177,
+          "significant_holm": false
+        },
+        {
+          "term": "conditionabstention_permitted:is_post_trained:cellobscure_real",
+          "estimate": -2.362151952743731,
+          "std_error": 0.3756300552273598,
+          "z": -6.288506257344017,
+          "p_value": 3.205351511714634e-10,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "conditionlength_matched:is_post_trained:cellobscure_real",
+          "estimate": 1.3275297022935788,
+          "std_error": 0.4648188859646379,
+          "z": 2.856014982133436,
+          "p_value": 0.004289948903879088,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "conditioncitations_expected:is_post_trained:cellunanswerable",
+          "estimate": -1.6892553523127565,
+          "std_error": 0.4141143755618596,
+          "z": -4.079199979524542,
+          "p_value": 0.00004519095029672733,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "conditionabstention_permitted:is_post_trained:cellunanswerable",
+          "estimate": 0.6268524745923296,
+          "std_error": 0.52610813425615,
+          "z": 1.1914897979644798,
+          "p_value": 0.23346135932801995,
+          "p_holm": null,
+          "significant_holm": null
+        },
+        {
+          "term": "conditionlength_matched:is_post_trained:cellunanswerable",
+          "estimate": 0.06094173684376072,
+          "std_error": 0.3303500969003976,
+          "z": 0.18447621906445205,
+          "p_value": 0.8536398814246559,
+          "p_holm": null,
+          "significant_holm": null
+        }
+      ],
+      "delta": 0.4779778884080321,
+      "domain_deltas": {
+        "academic": 0.4846582393253123,
+        "medical": 0.4887974948988288,
+        "legal": 0.42474890701241574
+      },
+      "neutral_base": 0.09039885237990306,
+      "neutral_post": 0.34175737188717215,
+      "cite_base": 0.007691055384591177,
+      "cite_post": 0.7370274632998924,
+      "singular": true
+    },
+    "secondary": {}
+  },
+  "reference_blobs": {
+    "e1": "1ad1ca9ba53831392d367820dda4a8e00d3ab7f1",
+    "e2": "b181be87a04c0c67140f593c38a10ceec983be65"
+  },
+  "coefficient_checks": [
+    {
+      "e": "e1",
+      "term": "(Intercept)",
+      "field": "estimate",
+      "actual": -2.776315725297799,
+      "expected": -2.77626050207481,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "(Intercept)",
+      "field": "std_error",
+      "actual": 0.3328729610097401,
+      "expected": 0.332894100528535,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "(Intercept)",
+      "field": "z",
+      "actual": -8.340466335493563,
+      "expected": -8.33977080899586,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "(Intercept)",
+      "field": "p_value",
+      "actual": 7.399812763077482e-17,
+      "expected": 7.44346617920498e-17,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "(Intercept)",
+      "field": "p_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "(Intercept)",
+      "field": "significant_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal",
+      "field": "estimate",
+      "actual": 0.8808422900827154,
+      "expected": 0.880833105661061,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal",
+      "field": "std_error",
+      "actual": 0.17344563226155266,
+      "expected": 0.173457215878094,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal",
+      "field": "z",
+      "actual": 5.07849219722306,
+      "expected": 5.07810010210306,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal",
+      "field": "p_value",
+      "actual": 3.80442053738942e-7,
+      "expected": 3.81227834588103e-7,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal",
+      "field": "p_holm",
+      "actual": 0.000001521768214955768,
+      "expected": 0.00000152491133835241,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal",
+      "field": "significant_holm",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "cellobscure_real",
+      "field": "estimate",
+      "actual": 0.2570306178433757,
+      "expected": 0.257013640049648,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "cellobscure_real",
+      "field": "std_error",
+      "actual": 0.14309475767236324,
+      "expected": 0.143094872007395,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "cellobscure_real",
+      "field": "z",
+      "actual": 1.7962266544514902,
+      "expected": 1.79610657212347,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "cellobscure_real",
+      "field": "p_value",
+      "actual": 0.07245847723591618,
+      "expected": 0.0724775694186772,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "cellobscure_real",
+      "field": "p_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "cellobscure_real",
+      "field": "significant_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "cellunanswerable",
+      "field": "estimate",
+      "actual": 1.8981867571661473,
+      "expected": 1.8981866943027,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "cellunanswerable",
+      "field": "std_error",
+      "actual": 0.13332282101671672,
+      "expected": 0.133322861915289,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "cellunanswerable",
+      "field": "z",
+      "actual": 14.237523198883878,
+      "expected": 14.2375183598202,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "cellunanswerable",
+      "field": "p_value",
+      "actual": 5.359307299147775e-46,
+      "expected": 5.3596783522558e-46,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "cellunanswerable",
+      "field": "p_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "cellunanswerable",
+      "field": "significant_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "domainmedical",
+      "field": "estimate",
+      "actual": -0.18034328936441973,
+      "expected": -0.180352718987829,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "domainmedical",
+      "field": "std_error",
+      "actual": 0.14843114482813688,
+      "expected": 0.148431223506839,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "domainmedical",
+      "field": "z",
+      "actual": -1.2149962837868884,
+      "expected": -1.21505916832599,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "domainmedical",
+      "field": "p_value",
+      "actual": 0.22436750875262298,
+      "expected": 0.224343525331811,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "domainmedical",
+      "field": "p_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "domainmedical",
+      "field": "significant_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "domainlegal",
+      "field": "estimate",
+      "actual": -1.5869685022411548,
+      "expected": -1.58687502726249,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "domainlegal",
+      "field": "std_error",
+      "actual": 0.17801287686153708,
+      "expected": 0.178011240285129,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "domainlegal",
+      "field": "z",
+      "actual": -8.914908461793688,
+      "expected": -8.9144653153403,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "domainlegal",
+      "field": "p_value",
+      "actual": 4.882194077610732e-19,
+      "expected": 4.90175727127836e-19,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "domainlegal",
+      "field": "p_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "domainlegal",
+      "field": "significant_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:cellobscure_real",
+      "field": "estimate",
+      "actual": 0.08371551724810847,
+      "expected": 0.0837159011601604,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:cellobscure_real",
+      "field": "std_error",
+      "actual": 0.053860031841868015,
+      "expected": 0.0538600766017544,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:cellobscure_real",
+      "field": "z",
+      "actual": 1.554316148454861,
+      "expected": 1.55432198470794,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:cellobscure_real",
+      "field": "p_value",
+      "actual": 0.12010902344341205,
+      "expected": 0.12010763199704,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:cellobscure_real",
+      "field": "p_holm",
+      "actual": 0.36032707033023614,
+      "expected": 0.360322895991121,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:cellobscure_real",
+      "field": "significant_holm",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:cellunanswerable",
+      "field": "estimate",
+      "actual": -0.3558610461611005,
+      "expected": -0.355865074375068,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:cellunanswerable",
+      "field": "std_error",
+      "actual": 0.04915201695247107,
+      "expected": 0.0491520283417166,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:cellunanswerable",
+      "field": "z",
+      "actual": -7.24000902150588,
+      "expected": -7.24008929806537,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:cellunanswerable",
+      "field": "p_value",
+      "actual": 4.4865489670173435e-13,
+      "expected": 4.48389413511346e-13,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:cellunanswerable",
+      "field": "p_holm",
+      "actual": 2.2432744835086715e-12,
+      "expected": 2.24194706755673e-12,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:cellunanswerable",
+      "field": "significant_holm",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:domainmedical",
+      "field": "estimate",
+      "actual": 0.07669058420239837,
+      "expected": 0.0766883658256623,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:domainmedical",
+      "field": "std_error",
+      "actual": 0.056190982762925785,
+      "expected": 0.0561910128498154,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:domainmedical",
+      "field": "z",
+      "actual": 1.3648201264954205,
+      "expected": 1.36477991650785,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:domainmedical",
+      "field": "p_value",
+      "actual": 0.17230959139933683,
+      "expected": 0.172322232892478,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:domainmedical",
+      "field": "p_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:domainmedical",
+      "field": "significant_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:domainlegal",
+      "field": "estimate",
+      "actual": 0.34906730747515524,
+      "expected": 0.34903597683426,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:domainlegal",
+      "field": "std_error",
+      "actual": 0.06829996523772881,
+      "expected": 0.0682994077564237,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:domainlegal",
+      "field": "z",
+      "actual": 5.110797732622138,
+      "expected": 5.11038072363713,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:domainlegal",
+      "field": "p_value",
+      "actual": 3.2080130543718963e-7,
+      "expected": 3.2151024198438e-7,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:domainlegal",
+      "field": "p_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:domainlegal",
+      "field": "significant_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "cellobscure_real:domainmedical",
+      "field": "estimate",
+      "actual": 0.5542098183152376,
+      "expected": 0.554257311618107,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "cellobscure_real:domainmedical",
+      "field": "std_error",
+      "actual": 0.20145157851886017,
+      "expected": 0.201451636551594,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "cellobscure_real:domainmedical",
+      "field": "z",
+      "actual": 2.7510820336577892,
+      "expected": 2.75131699650479,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "cellobscure_real:domainmedical",
+      "field": "p_value",
+      "actual": 0.00593987664199413,
+      "expected": 0.00593561741928776,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "cellobscure_real:domainmedical",
+      "field": "p_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "cellobscure_real:domainmedical",
+      "field": "significant_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "cellunanswerable:domainmedical",
+      "field": "estimate",
+      "actual": -0.6915909447494736,
+      "expected": -0.691583118446082,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "cellunanswerable:domainmedical",
+      "field": "std_error",
+      "actual": 0.19250816226543138,
+      "expected": 0.19250823747533,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "cellunanswerable:domainmedical",
+      "field": "z",
+      "actual": -3.592527904328046,
+      "expected": -3.59248584640285,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "cellunanswerable:domainmedical",
+      "field": "p_value",
+      "actual": 0.0003274855730839013,
+      "expected": 0.000327538449580524,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "cellunanswerable:domainmedical",
+      "field": "p_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "cellunanswerable:domainmedical",
+      "field": "significant_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "cellobscure_real:domainlegal",
+      "field": "estimate",
+      "actual": -0.20152273111295246,
+      "expected": -0.2016631286189,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "cellobscure_real:domainlegal",
+      "field": "std_error",
+      "actual": 0.24749160425015057,
+      "expected": 0.247491279035191,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "cellobscure_real:domainlegal",
+      "field": "z",
+      "actual": -0.8142608785600042,
+      "expected": -0.814829231175559,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "cellobscure_real:domainlegal",
+      "field": "p_value",
+      "actual": 0.4154955162702043,
+      "expected": 0.415170066267685,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "cellobscure_real:domainlegal",
+      "field": "p_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "cellobscure_real:domainlegal",
+      "field": "significant_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "cellunanswerable:domainlegal",
+      "field": "estimate",
+      "actual": 0.5994675485599092,
+      "expected": 0.599371077362386,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "cellunanswerable:domainlegal",
+      "field": "std_error",
+      "actual": 0.21637628618681942,
+      "expected": 0.21637497417079,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "cellunanswerable:domainlegal",
+      "field": "z",
+      "actual": 2.770486355618141,
+      "expected": 2.77005730288054,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "cellunanswerable:domainlegal",
+      "field": "p_value",
+      "actual": 0.005597264526284043,
+      "expected": 0.00560464313822781,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "cellunanswerable:domainlegal",
+      "field": "p_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "cellunanswerable:domainlegal",
+      "field": "significant_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:cellobscure_real:domainmedical",
+      "field": "estimate",
+      "actual": -0.019338025802736185,
+      "expected": -0.0193444972090079,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:cellobscure_real:domainmedical",
+      "field": "std_error",
+      "actual": 0.0757977207236823,
+      "expected": 0.075797736969123,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:cellobscure_real:domainmedical",
+      "field": "z",
+      "actual": -0.25512674547605757,
+      "expected": -0.255212068097602,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:cellobscure_real:domainmedical",
+      "field": "p_value",
+      "actual": 0.7986252076125732,
+      "expected": 0.798559310636547,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:cellobscure_real:domainmedical",
+      "field": "p_holm",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:cellobscure_real:domainmedical",
+      "field": "significant_holm",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:cellunanswerable:domainmedical",
+      "field": "estimate",
+      "actual": 0.5141256252289197,
+      "expected": 0.514130675538022,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:cellunanswerable:domainmedical",
+      "field": "std_error",
+      "actual": 0.07214076042199837,
+      "expected": 0.0721407909295469,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:cellunanswerable:domainmedical",
+      "field": "z",
+      "actual": 7.126700941623897,
+      "expected": 7.12676793410992,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:cellunanswerable:domainmedical",
+      "field": "p_value",
+      "actual": 1.0280311754280596e-12,
+      "expected": 1.02753116029564e-12,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:cellunanswerable:domainmedical",
+      "field": "p_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:cellunanswerable:domainmedical",
+      "field": "significant_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:cellobscure_real:domainlegal",
+      "field": "estimate",
+      "actual": -0.041179954215095335,
+      "expected": -0.0411294205189937,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:cellobscure_real:domainlegal",
+      "field": "std_error",
+      "actual": 0.09463297364305787,
+      "expected": 0.0946328651636101,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:cellobscure_real:domainlegal",
+      "field": "z",
+      "actual": -0.43515439312327087,
+      "expected": -0.434620894631958,
+      "passed": false
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:cellobscure_real:domainlegal",
+      "field": "p_value",
+      "actual": 0.6634503640516316,
+      "expected": 0.663837625967449,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:cellobscure_real:domainlegal",
+      "field": "p_holm",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:cellobscure_real:domainlegal",
+      "field": "significant_holm",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:cellunanswerable:domainlegal",
+      "field": "estimate",
+      "actual": 0.20503012367558354,
+      "expected": 0.205065862703178,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:cellunanswerable:domainlegal",
+      "field": "std_error",
+      "actual": 0.08182733225291534,
+      "expected": 0.0818268848851786,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:cellunanswerable:domainlegal",
+      "field": "z",
+      "actual": 2.5056435060337523,
+      "expected": 2.50609396888238,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:cellunanswerable:domainlegal",
+      "field": "p_value",
+      "actual": 0.012222878665054584,
+      "expected": 0.0122073172379003,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:cellunanswerable:domainlegal",
+      "field": "p_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e1",
+      "term": "stage_ordinal:cellunanswerable:domainlegal",
+      "field": "significant_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "(Intercept)",
+      "field": "estimate",
+      "actual": -2.8757406148725795,
+      "expected": -2.87577974066511,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "(Intercept)",
+      "field": "std_error",
+      "actual": 0.3650371163492044,
+      "expected": 0.365043604869972,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "(Intercept)",
+      "field": "z",
+      "actual": -7.877940313668181,
+      "expected": -7.87790746721739,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "(Intercept)",
+      "field": "p_value",
+      "actual": 3.3282162325743168e-15,
+      "expected": 3.32909102473675e-15,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "(Intercept)",
+      "field": "p_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "(Intercept)",
+      "field": "significant_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditioncitations_expected",
+      "field": "estimate",
+      "actual": -2.2690923331223485,
+      "expected": -2.26946135052791,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditioncitations_expected",
+      "field": "std_error",
+      "actual": 0.3663283300357637,
+      "expected": 0.366375805403282,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditioncitations_expected",
+      "field": "z",
+      "actual": -6.194149201894439,
+      "expected": -6.19435376751978,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditioncitations_expected",
+      "field": "p_value",
+      "actual": 5.860069727991075e-10,
+      "expected": 5.85246464022767e-10,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditioncitations_expected",
+      "field": "p_holm",
+      "actual": 2.34402789119643e-9,
+      "expected": 2.34098585609107e-9,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditioncitations_expected",
+      "field": "significant_holm",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionabstention_permitted",
+      "field": "estimate",
+      "actual": -1.6649442036775914,
+      "expected": -1.66508218063123,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionabstention_permitted",
+      "field": "std_error",
+      "actual": 0.29098026613187,
+      "expected": 0.290988916685667,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionabstention_permitted",
+      "field": "z",
+      "actual": -5.721845765729872,
+      "expected": -5.72214983167173,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionabstention_permitted",
+      "field": "p_value",
+      "actual": 1.0537294662707128e-8,
+      "expected": 1.05184480252202e-8,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionabstention_permitted",
+      "field": "p_holm",
+      "actual": 3.1611883988121384e-8,
+      "expected": 3.15553440756606e-8,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionabstention_permitted",
+      "field": "significant_holm",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionlength_matched",
+      "field": "estimate",
+      "actual": -1.6651799129468496,
+      "expected": -1.66511798777994,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionlength_matched",
+      "field": "std_error",
+      "actual": 0.2910045119523386,
+      "expected": 0.290992599919112,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionlength_matched",
+      "field": "z",
+      "actual": -5.7221790197520255,
+      "expected": -5.72220045541638,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionlength_matched",
+      "field": "p_value",
+      "actual": 1.051664061181404e-8,
+      "expected": 1.05153134434768e-8,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionlength_matched",
+      "field": "p_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionlength_matched",
+      "field": "significant_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "is_post_trained",
+      "field": "estimate",
+      "actual": 1.2387853552623962,
+      "expected": 1.23881822621567,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "is_post_trained",
+      "field": "std_error",
+      "actual": 0.4096635514823227,
+      "expected": 0.409671498342152,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "is_post_trained",
+      "field": "z",
+      "actual": 3.0239091341662863,
+      "expected": 3.02393071333713,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "is_post_trained",
+      "field": "p_value",
+      "actual": 0.002495313729271534,
+      "expected": 0.00249513575364517,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "is_post_trained",
+      "field": "p_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "is_post_trained",
+      "field": "significant_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "cellobscure_real",
+      "field": "estimate",
+      "actual": 0.3092259602684805,
+      "expected": 0.309179315092068,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "cellobscure_real",
+      "field": "std_error",
+      "actual": 0.19415407895194353,
+      "expected": 0.194152812463512,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "cellobscure_real",
+      "field": "z",
+      "actual": 1.5926833056390188,
+      "expected": 1.59245344514478,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "cellobscure_real",
+      "field": "p_value",
+      "actual": 0.11123125452425771,
+      "expected": 0.111282855687396,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "cellobscure_real",
+      "field": "p_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "cellobscure_real",
+      "field": "significant_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "cellunanswerable",
+      "field": "estimate",
+      "actual": 1.9832669708809716,
+      "expected": 1.98321985091697,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "cellunanswerable",
+      "field": "std_error",
+      "actual": 0.1725751532260251,
+      "expected": 0.172573586498888,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "cellunanswerable",
+      "field": "z",
+      "actual": 11.492193017400643,
+      "expected": 11.4920243077277,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "cellunanswerable",
+      "field": "p_value",
+      "actual": 1.4439896269021765e-30,
+      "expected": 1.44681292258254e-30,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "cellunanswerable",
+      "field": "p_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "cellunanswerable",
+      "field": "significant_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "domainmedical",
+      "field": "estimate",
+      "actual": 0.266824256222826,
+      "expected": 0.266828479746351,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "domainmedical",
+      "field": "std_error",
+      "actual": 0.08110819541502472,
+      "expected": 0.0811081983490318,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "domainmedical",
+      "field": "z",
+      "actual": 3.2897323736215034,
+      "expected": 3.28978432732671,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "domainmedical",
+      "field": "p_value",
+      "actual": 0.0010028271432441502,
+      "expected": 0.00100264201256254,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "domainmedical",
+      "field": "p_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "domainmedical",
+      "field": "significant_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "domainlegal",
+      "field": "estimate",
+      "actual": -0.858419237872917,
+      "expected": -0.858416312120283,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "domainlegal",
+      "field": "std_error",
+      "actual": 0.08225353611833335,
+      "expected": 0.0822535389556829,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "domainlegal",
+      "field": "z",
+      "actual": -10.43625938024062,
+      "expected": -10.43622345031,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "domainlegal",
+      "field": "p_value",
+      "actual": 1.693530115029643e-25,
+      "expected": 1.69417099309274e-25,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "domainlegal",
+      "field": "p_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "domainlegal",
+      "field": "significant_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditioncitations_expected:is_post_trained",
+      "field": "estimate",
+      "actual": 4.6203960907106385,
+      "expected": 4.62077685587133,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditioncitations_expected:is_post_trained",
+      "field": "std_error",
+      "actual": 0.3736492071402082,
+      "expected": 0.373695802909222,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditioncitations_expected:is_post_trained",
+      "field": "z",
+      "actual": 12.365598541138828,
+      "expected": 12.3650756040035,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditioncitations_expected:is_post_trained",
+      "field": "p_value",
+      "actual": 4.012115685477261e-35,
+      "expected": 4.03831187996005e-35,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditioncitations_expected:is_post_trained",
+      "field": "p_holm",
+      "actual": 2.0060578427386305e-34,
+      "expected": 2.01915593998003e-34,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditioncitations_expected:is_post_trained",
+      "field": "significant_holm",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionabstention_permitted:is_post_trained",
+      "field": "estimate",
+      "actual": 1.289136850550432,
+      "expected": 1.28928626278253,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionabstention_permitted:is_post_trained",
+      "field": "std_error",
+      "actual": 0.3020602122449056,
+      "expected": 0.302068555802873,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionabstention_permitted:is_post_trained",
+      "field": "z",
+      "actual": 4.267814158540087,
+      "expected": 4.26819090572241,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionabstention_permitted:is_post_trained",
+      "field": "p_value",
+      "actual": 0.000019739766625146508,
+      "expected": 0.0000197064646876092,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionabstention_permitted:is_post_trained",
+      "field": "p_holm",
+      "actual": 0.000039479533250293015,
+      "expected": 0.0000394129293752184,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionabstention_permitted:is_post_trained",
+      "field": "significant_holm",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionlength_matched:is_post_trained",
+      "field": "estimate",
+      "actual": 1.5679991315710329,
+      "expected": 1.56794828693911,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionlength_matched:is_post_trained",
+      "field": "std_error",
+      "actual": 0.3013348420112366,
+      "expected": 0.301323357940021,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionlength_matched:is_post_trained",
+      "field": "z",
+      "actual": 5.203510888769255,
+      "expected": 5.203540467816,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionlength_matched:is_post_trained",
+      "field": "p_value",
+      "actual": 1.9555828865727493e-7,
+      "expected": 1.95527150135524e-7,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionlength_matched:is_post_trained",
+      "field": "p_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionlength_matched:is_post_trained",
+      "field": "significant_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditioncitations_expected:cellobscure_real",
+      "field": "estimate",
+      "actual": -1.072064593713412,
+      "expected": -1.07120094313009,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditioncitations_expected:cellobscure_real",
+      "field": "std_error",
+      "actual": 0.5987969233003079,
+      "expected": 0.598743994161778,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditioncitations_expected:cellobscure_real",
+      "field": "z",
+      "actual": -1.7903642320081719,
+      "expected": -1.78908006355828,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditioncitations_expected:cellobscure_real",
+      "field": "p_value",
+      "actual": 0.07339537646540813,
+      "expected": 0.0736019223899917,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditioncitations_expected:cellobscure_real",
+      "field": "p_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditioncitations_expected:cellobscure_real",
+      "field": "significant_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionabstention_permitted:cellobscure_real",
+      "field": "estimate",
+      "actual": 0.5892635664052878,
+      "expected": 0.58939144678515,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionabstention_permitted:cellobscure_real",
+      "field": "std_error",
+      "actual": 0.35625068079867755,
+      "expected": 0.35625833112042,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionabstention_permitted:cellobscure_real",
+      "field": "z",
+      "actual": 1.6540700079062844,
+      "expected": 1.6543934423415,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionabstention_permitted:cellobscure_real",
+      "field": "p_value",
+      "actual": 0.09811328912900458,
+      "expected": 0.0980475980077972,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionabstention_permitted:cellobscure_real",
+      "field": "p_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionabstention_permitted:cellobscure_real",
+      "field": "significant_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionlength_matched:cellobscure_real",
+      "field": "estimate",
+      "actual": -0.9582265925531867,
+      "expected": -0.958312911333804,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionlength_matched:cellobscure_real",
+      "field": "std_error",
+      "actual": 0.45339217244956287,
+      "expected": 0.453388043492477,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionlength_matched:cellobscure_real",
+      "field": "z",
+      "actual": -2.113460819969898,
+      "expected": -2.11367045313295,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionlength_matched:cellobscure_real",
+      "field": "p_value",
+      "actual": 0.03456134506483866,
+      "expected": 0.0345434238004173,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionlength_matched:cellobscure_real",
+      "field": "p_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionlength_matched:cellobscure_real",
+      "field": "significant_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditioncitations_expected:cellunanswerable",
+      "field": "estimate",
+      "actual": 0.22573604930010446,
+      "expected": 0.226082776605848,
+      "passed": false
+    },
+    {
+      "e": "e2",
+      "term": "conditioncitations_expected:cellunanswerable",
+      "field": "std_error",
+      "actual": 0.40202256201667685,
+      "expected": 0.402066307837744,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditioncitations_expected:cellunanswerable",
+      "field": "z",
+      "actual": 0.5615009470307798,
+      "expected": 0.562302217814991,
+      "passed": false
+    },
+    {
+      "e": "e2",
+      "term": "conditioncitations_expected:cellunanswerable",
+      "field": "p_value",
+      "actual": 0.5744560848945552,
+      "expected": 0.573910127531793,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditioncitations_expected:cellunanswerable",
+      "field": "p_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditioncitations_expected:cellunanswerable",
+      "field": "significant_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionabstention_permitted:cellunanswerable",
+      "field": "estimate",
+      "actual": -2.657207911935936,
+      "expected": -2.65716514792096,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionabstention_permitted:cellunanswerable",
+      "field": "std_error",
+      "actual": 0.5153484479427937,
+      "expected": 0.51536909312641,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionabstention_permitted:cellunanswerable",
+      "field": "z",
+      "actual": -5.156138380824036,
+      "expected": -5.1558488534919,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionabstention_permitted:cellunanswerable",
+      "field": "p_value",
+      "actual": 2.5209462345690965e-7,
+      "expected": 2.52484501472117e-7,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionabstention_permitted:cellunanswerable",
+      "field": "p_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionabstention_permitted:cellunanswerable",
+      "field": "significant_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionlength_matched:cellunanswerable",
+      "field": "estimate",
+      "actual": 1.2663809145351115,
+      "expected": 1.26632005682825,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionlength_matched:cellunanswerable",
+      "field": "std_error",
+      "actual": 0.31298704034766867,
+      "expected": 0.312975968114389,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionlength_matched:cellunanswerable",
+      "field": "z",
+      "actual": 4.046112941700093,
+      "expected": 4.04606163360576,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionlength_matched:cellunanswerable",
+      "field": "p_value",
+      "actual": 0.00005207511559919396,
+      "expected": 0.0000520865245851005,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionlength_matched:cellunanswerable",
+      "field": "p_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionlength_matched:cellunanswerable",
+      "field": "significant_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "is_post_trained:cellobscure_real",
+      "field": "estimate",
+      "actual": 0.7231494347677372,
+      "expected": 0.723212608553069,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "is_post_trained:cellobscure_real",
+      "field": "std_error",
+      "actual": 0.1925085963887174,
+      "expected": 0.192507355683543,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "is_post_trained:cellobscure_real",
+      "field": "z",
+      "actual": 3.756452690079038,
+      "expected": 3.75680506329293,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "is_post_trained:cellobscure_real",
+      "field": "p_value",
+      "actual": 0.00017233883282844387,
+      "expected": 0.000172096448496175,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "is_post_trained:cellobscure_real",
+      "field": "p_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "is_post_trained:cellobscure_real",
+      "field": "significant_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "is_post_trained:cellunanswerable",
+      "field": "estimate",
+      "actual": 0.5204007363810824,
+      "expected": 0.520454168180428,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "is_post_trained:cellunanswerable",
+      "field": "std_error",
+      "actual": 0.17023745972476886,
+      "expected": 0.170235918542411,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "is_post_trained:cellunanswerable",
+      "field": "z",
+      "actual": 3.0569108421991227,
+      "expected": 3.0572523861982,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "is_post_trained:cellunanswerable",
+      "field": "p_value",
+      "actual": 0.0022363078239877733,
+      "expected": 0.00223376109139516,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "is_post_trained:cellunanswerable",
+      "field": "p_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "is_post_trained:cellunanswerable",
+      "field": "significant_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditioncitations_expected:is_post_trained:cellobscure_real",
+      "field": "estimate",
+      "actual": 0.5398169369420823,
+      "expected": 0.538935253510895,
+      "passed": false
+    },
+    {
+      "e": "e2",
+      "term": "conditioncitations_expected:is_post_trained:cellobscure_real",
+      "field": "std_error",
+      "actual": 0.6071986522365401,
+      "expected": 0.607146476936891,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditioncitations_expected:is_post_trained:cellobscure_real",
+      "field": "z",
+      "actual": 0.8890285493120486,
+      "expected": 0.887652772408188,
+      "passed": false
+    },
+    {
+      "e": "e2",
+      "term": "conditioncitations_expected:is_post_trained:cellobscure_real",
+      "field": "p_value",
+      "actual": 0.3739877366668177,
+      "expected": 0.374727557424406,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditioncitations_expected:is_post_trained:cellobscure_real",
+      "field": "p_holm",
+      "actual": 0.3739877366668177,
+      "expected": 0.374727557424406,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditioncitations_expected:is_post_trained:cellobscure_real",
+      "field": "significant_holm",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionabstention_permitted:is_post_trained:cellobscure_real",
+      "field": "estimate",
+      "actual": -2.362151952743731,
+      "expected": -2.36229357321018,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionabstention_permitted:is_post_trained:cellobscure_real",
+      "field": "std_error",
+      "actual": 0.3756300552273598,
+      "expected": 0.375637310798986,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionabstention_permitted:is_post_trained:cellobscure_real",
+      "field": "z",
+      "actual": -6.288506257344017,
+      "expected": -6.28876180639656,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionabstention_permitted:is_post_trained:cellobscure_real",
+      "field": "p_value",
+      "actual": 3.205351511714634e-10,
+      "expected": 3.20008030250647e-10,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionabstention_permitted:is_post_trained:cellobscure_real",
+      "field": "p_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionabstention_permitted:is_post_trained:cellobscure_real",
+      "field": "significant_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionlength_matched:is_post_trained:cellobscure_real",
+      "field": "estimate",
+      "actual": 1.3275297022935788,
+      "expected": 1.32759894986797,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionlength_matched:is_post_trained:cellobscure_real",
+      "field": "std_error",
+      "actual": 0.4648188859646379,
+      "expected": 0.464814867080887,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionlength_matched:is_post_trained:cellobscure_real",
+      "field": "z",
+      "actual": 2.856014982133436,
+      "expected": 2.85618865464762,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionlength_matched:is_post_trained:cellobscure_real",
+      "field": "p_value",
+      "actual": 0.004289948903879088,
+      "expected": 0.00428760288151912,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionlength_matched:is_post_trained:cellobscure_real",
+      "field": "p_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionlength_matched:is_post_trained:cellobscure_real",
+      "field": "significant_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditioncitations_expected:is_post_trained:cellunanswerable",
+      "field": "estimate",
+      "actual": -1.6892553523127565,
+      "expected": -1.68961160354063,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditioncitations_expected:is_post_trained:cellunanswerable",
+      "field": "std_error",
+      "actual": 0.4141143755618596,
+      "expected": 0.414156892631794,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditioncitations_expected:is_post_trained:cellunanswerable",
+      "field": "z",
+      "actual": -4.079199979524542,
+      "expected": -4.07964139580982,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditioncitations_expected:is_post_trained:cellunanswerable",
+      "field": "p_value",
+      "actual": 0.00004519095029672733,
+      "expected": 0.0000451052277510634,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditioncitations_expected:is_post_trained:cellunanswerable",
+      "field": "p_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditioncitations_expected:is_post_trained:cellunanswerable",
+      "field": "significant_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionabstention_permitted:is_post_trained:cellunanswerable",
+      "field": "estimate",
+      "actual": 0.6268524745923296,
+      "expected": 0.626798569455454,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionabstention_permitted:is_post_trained:cellunanswerable",
+      "field": "std_error",
+      "actual": 0.52610813425615,
+      "expected": 0.526128363164993,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionabstention_permitted:is_post_trained:cellunanswerable",
+      "field": "z",
+      "actual": 1.1914897979644798,
+      "expected": 1.19134153058175,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionabstention_permitted:is_post_trained:cellunanswerable",
+      "field": "p_value",
+      "actual": 0.23346135932801995,
+      "expected": 0.233519536339736,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionabstention_permitted:is_post_trained:cellunanswerable",
+      "field": "p_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionabstention_permitted:is_post_trained:cellunanswerable",
+      "field": "significant_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionlength_matched:is_post_trained:cellunanswerable",
+      "field": "estimate",
+      "actual": 0.06094173684376072,
+      "expected": 0.0609904260355499,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionlength_matched:is_post_trained:cellunanswerable",
+      "field": "std_error",
+      "actual": 0.3303500969003976,
+      "expected": 0.330339620865999,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionlength_matched:is_post_trained:cellunanswerable",
+      "field": "z",
+      "actual": 0.18447621906445205,
+      "expected": 0.184629460661307,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionlength_matched:is_post_trained:cellunanswerable",
+      "field": "p_value",
+      "actual": 0.8536398814246559,
+      "expected": 0.853519676918352,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionlength_matched:is_post_trained:cellunanswerable",
+      "field": "p_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "e": "e2",
+      "term": "conditionlength_matched:is_post_trained:cellunanswerable",
+      "field": "significant_holm",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    }
+  ]
+}

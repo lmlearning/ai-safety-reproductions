@@ -1,10 +1,10 @@
 # Reproducing and verifying
 
-Start with a study's README.md and REPRODUCE.md. The reported results were completed in the original programme; packaging this release is not a new scientific run.
+For the original 21 studies, start with a study's README.md and REPRODUCE.md. For R024/R025, start with the [post-cutoff admission and evidence record](extensions/2026-12-05/ADMISSION.md) and the individual reports linked there. The 6 December overview update is not a new scientific run.
 
 ## Inspect the supplied evidence
 
-Use Python3.11 or later and run `python tools/verify_release.py` from the repository root. It verifies published file sizes/hashes using only the standard library. A study's `python reproduce.py --verify` selects that folder. Neither command repeats an experiment. PUBLICATION_CHECKS.json records structural, syntax, inventory and link validation of the prepared package.
+Use Python3.11 or later and run `python tools/verify_release.py` from the repository root. It verifies published file sizes/hashes using only the standard library: SHA-256 for the unchanged original publication files and Git blob SHA-1 for newly imported or updated files (explicitly labelled in the inventory). A study's `python reproduce.py --verify` selects an original folder; the root verifier also accepts R024 or R025. Neither command repeats an experiment. PUBLICATION_CHECKS.json retains the original structural, syntax, inventory and link validation record and separately describes the post-cutoff overview update. The historical validation is not a fresh validation of all 23 studies.
 
 ## Acquire inputs
 

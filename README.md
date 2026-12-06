@@ -1,6 +1,6 @@
-# AI safety and adjacent research: 21 reproduction studies
+# AI safety and adjacent research: 23 reproduction studies
 
-This repository documents a local reproduction programme examining recent, well-cited papers in and around AI safety. It contains **21 counted central-result studies: 12 strict reproductions and 9 near successes**. Each paper has an individual report, the scientific code and audit tools used, selected recorded results, and input/provenance records.
+This repository documents a reproduction programme examining recent papers in and around AI safety, initially selected for early citation interest. It contains **23 counted central-result studies: 12 strict reproductions and 11 near successes**. Each paper has an individual report, the scientific code and audit tools used, selected recorded results, and input/provenance records.
 
 Each report distinguishes the original paper's authors and their research from this repository's reproduction programme. It opens with what the authors studied, what the reproduction programme checked, and what the numerical agreement establishes. No prior reading of the paper is assumed. A short [reading guide](READING_GUIDE.md) explains common terms before you get into the numerical audit details.
 
@@ -8,24 +8,24 @@ The reproduced scopes concern AI evaluation, model reliability, emergent misalig
 
 ## Programme dashboard
 
-![Programme dashboard: 21 central-result studies, outcome categories, computational routes and selection windows](visuals/programme_dashboard.png)
+![Programme dashboard: 23 central-result studies, outcome categories, computational routes and selection cohorts](visuals/programme_overview.svg)
 
-The dashboard summarizes this programme, with eight bounded or precision-supported near successes and one separately qualified near success. [Chart data and rendering method](visuals/README.md).
+The dashboard summarizes this programme, with ten bounded or precision-supported near successes and one separately qualified near success. [Chart data and rendering method](visuals/README.md).
 
 ## Results at a glance
 
 **How to read unsuccessful results:** every failed comparison or unmatched result records what this reproduction programme could not recover within its scope, available inputs, methods, software and local resources. It does not establish that the original paper or its conclusions are invalid. Work outside the attempted scope was not tested.
 
 - **12 strict central reproductions:** all adopted central comparison criteria passed.
-- **8 near successes with quantitative error/precision support:** small discrepancies are disclosed alongside the original strict decisions.
-- **1 qualified near success (P165):** the central patterns reproduced, with material local mean/interval exceptions. This is not a uniform small-error match. Excluding this case still leaves **20** counted studies.
+- **10 near successes with quantitative error/precision support:** small discrepancies are disclosed alongside the original strict decisions.
+- **1 qualified near success (P165):** the central patterns reproduced, with material local mean/interval exceptions. This is not a uniform small-error match. Excluding this case still leaves **22** counted studies.
 - **0 whole-paper reproductions.** A central-result success is not a claim that every result or causal interpretation in the paper was independently validated.
 
-The computational routes were **19 released-data/published-effect reanalyses, 1 fresh CPU simulation, and 1 original-checkpoint inference study**. P028 additionally fitted fresh CPU probes to released activations. Computation used local resources, including an AMD Ryzen AI Max+ 395 system, without paid services or additional API keys. Assistant and subagent reasoning supported the work; no private OpenAI research infrastructure or unexposed internal models are claimed.
+The computational routes were **21 released-data/published-effect reanalyses, 1 fresh CPU simulation, and 1 original-checkpoint inference study**. P028 additionally fitted fresh CPU probes to released activations. The original cohort used local resources, including an AMD Ryzen AI Max+ 395 system. The two post-cutoff additions also used standard free public GitHub runners and assistant-side computation. Neither cohort used paid services or additional API keys. Assistant and subagent reasoning supported the work; no private OpenAI research infrastructure or unexposed internal models are claimed.
 
-## The 21 studies
+## The 23 studies
 
-Click a paper title for what was done, the issues encountered, the exact reproduced result and the limits. Citation counts are the programme's **retained initial selection observations**, not current totals. S2 = Semantic Scholar; OA = OpenAlex.
+Click a paper title for what was done, the issues encountered, the exact reproduced result and the limits. Citation counts are the programme's **retained initial selection observations**, not current totals. S2 = Semantic Scholar; OA = OpenAlex. Unverified means no qualifying provider count was established; it is not zero.
 
 | ID | Paper and individual report | Outcome | Central experiment / analysis | Initial citations | Recorded public date |
 |---|---|---|---|---:|---|
@@ -51,27 +51,34 @@ Click a paper title for what was done, the issues encountered, the exact reprodu
 | P103 | [Evidence of a social evaluation penalty for using AI](experiments/P103_social_evaluation/README.md) | Near success | Complete primary Study 1 anticipation and manipulation check | 78 (S2) | 2025-04-23 |
 | P109 | [Does Generative Artificial Intelligence Improve Students’ Higher-Order Thinking? A Meta-Analysis Based on 29 Experiments and Quasi-Experiments](experiments/P109_higher_order_thinking/README.md) | Near success | All 59 effects and 16 overall synthesis targets | 47 (S2) | 2025-12-05 |
 
+| R024 | [Are Fake Citations a Form of Reward Hacking? A Pre-Registered Study of Post-Training and Citation Cues](extensions/2026-12-05/R024/REFIT_CHECKPOINT.md) | Near success | All eight E1/E2 mixed-effects refits; 6,977/7,200 checks; all primary decisions agree | Unverified‡ | 2026-10-31 |
+| R025 | [Swapping the Judge Changes the Ranking: A Preregistered Study of Cross-Provider Replication in LLM-Judged System Comparisons](extensions/2026-12-05/R025/REPORT.md) | Near success | H1–H4 saved-result analysis; 16/16 tables regenerated; 1,014/1,014 reconciliation checks | Unverified‡ | 2026-11-03 |
+
 † P165's qualified classification and numerical exceptions are prominent in its report. Near-success classifications do not rewrite the programme's original strict comparison failures. Those failures describe the reproduction attempt, without determining the validity of the paper.
+
+‡ R024 and R025 were counted at the user's explicit direction on 6 December 2026, following the [five-candidate final audit](extensions/2026-12-05/FINAL_AUDIT.md). Their citation eligibility is unverified; this is a documented post-cutoff exception, not evidence of meeting the original 20-citation threshold. Both retain their retrospective near classifications and original failed comparisons. The other three candidates remain uncounted. See the [admission record](extensions/2026-12-05/ADMISSION.md).
 
 ## How the programme selected papers and assessed reproductions
 
-The main selection window was **10 October 2025–10 October 2026**, with an explicit “or so” extension **10 April–9 October 2025**. The adopted citation gates were 20 in the main window and 40 in the extension. The final set has 9 main-window and 12 extended-window papers; retained counts range from 31 to 213. Counts from different providers were not combined. Exact citation-capture times are supported for 8 papers and unknown for 13. The dates reflect retained substantive-release evidence with stated limits, rather than an exhaustive proof of the first-ever public appearance.
+The main selection window was **10 October 2025–10 October 2026**, with an explicit “or so” extension **10 April–9 October 2025**. The adopted citation gates were 20 in the main window and 40 in the extension. The original 21-study selection cohort has 9 main-window and 12 extended-window papers; its retained counts range from 31 to 213. The post-cutoff cohort adds two user-authorized near successes with unverified citation counts. Counts from different providers were not combined. Within the original cohort, exact citation-capture times are supported for 8 papers and unknown for 13. The dates reflect retained substantive-release evidence with stated limits, rather than an exhaustive proof of the first-ever public appearance.
 
-![Retained citation counts for the 21 studies, with Semantic Scholar and OpenAlex identified separately](visuals/citation_selection.png)
+![Historical retained citation counts for the original 21 studies, with Semantic Scholar and OpenAlex identified separately](visuals/citation_selection.png)
 
-These are the retained selection observations, without a citation refresh or addition across providers; citations indicate attention rather than paper validity.
+These are the retained selection observations for the original cohort, without a citation refresh or addition across providers; citations indicate attention rather than paper validity. R024 and R025 are excluded from this historical chart because their citation counts are unverified.
 
 Plans, inputs, seeds, comparison criteria, complete target families, outcomes and independent computational checks were retained during the programme. Strict and near outcomes refer to each report's declared central scope. Some scopes, methods or near-success decisions were amended after outcomes; those changes and the earlier failures are disclosed. See [methodology and interpretation](METHODOLOGY.md).
 
 ## Explore or rerun a study
 
-Each `experiments/Pxxx_.../` folder contains:
+Each original `experiments/Pxxx_.../` folder contains:
 
 - `README.md`: a plain-language introduction followed by the scientific report, with scope, agreement, issues and omissions.
 - `code/`: the original programme-authored scientific runner, auditor and relevant helpers.
 - `results/`, `evidence/` and `plans/`: selected numerical records, independent checks and frozen decisions.
 - `INPUTS.json` and `PROVENANCE.json`: source acquisition records and original-to-publication file hashes.
 - `REPRODUCE.md`, `requirements.txt` and `reproduce.py`: execution notes, dependency information and a small artifact inspection/staging tool.
+
+The two new studies use the separate [post-cutoff evidence layout](extensions/2026-12-05/ADMISSION.md), which retains code, actual outputs, source identifiers, execution checkpoints and original workflow links. The dated extension reports retain their 5 December pre-admission accounting as historical evidence.
 
 The scientific code includes historical Windows/runtime/hash guards. The release does not claim every legacy entry point is a newly tested, cross-platform one-command rerun. Source data, third-party author code, model weights and large arrays are acquired from upstream sources; compact aggregate transcriptions are bundled where identified. Consult the individual execution notes before attempting a computation.
 
@@ -85,7 +92,7 @@ This command checks file hashes. It does **not** execute or independently reprod
 
 ## Scope of this release
 
-This is a curated release of the 21 counted studies. It excludes unrelated unsuccessful reproduction attempts and machine-management records. An unsuccessful attempt is not a finding that its source paper is invalid. Within these 21 studies, failed comparisons, repairs, scope amendments and unresolved source discrepancies remain part of the scientific account. The original research archive remains separate and unchanged; this release includes selected evidence rather than every raw array or every operational log.
+This is a curated release of 23 counted studies, plus the post-cutoff campaign's three uncounted attempts and its historical audit records. It excludes unrelated unsuccessful attempts and machine-management records from the original cohort. An unsuccessful attempt is not a finding that its source paper is invalid. Within the 23 counted studies, failed comparisons, repairs, scope amendments and unresolved source discrepancies remain part of the scientific account. The original research archive remains separate and unchanged; this release includes selected evidence rather than every raw array or every operational log.
 
 ## Licence
 

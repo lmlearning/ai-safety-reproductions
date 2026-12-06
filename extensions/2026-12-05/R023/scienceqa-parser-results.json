@@ -1,0 +1,132 @@
+{
+  "upstream": "ahmadhasan2k8/grader-audit",
+  "ref": "f10d75b7fcb91f8e31d1d31b0de424bcb8ab7bae",
+  "runtime": "V8 tool isolate",
+  "inputs": {
+    "data/scienceqa_pixtral-12b.jsonl": "b23c91a6da8aba16d016eeb92f4f31f0fbe01219",
+    "data/scienceqa_qwen3-vl-8b.jsonl": "7d90debc621910c8d38f1dc0c6ac5e4b1bcd44d3",
+    "data/scienceqa_gemma-4-e4b.jsonl": "91802ff8f777b97f5ff7fc42feca0abaf63a0f02",
+    "data/scienceqa_qwen2.5-vl-7b.jsonl": "e93fb382d99c7a20f1e89d586cea054a3f3f8b17",
+    "data/scienceqa_llama-3.2-11b.jsonl": "aefd5f590b70d72499a623f31dcd6bba02f31e25"
+  },
+  "gemma-4-e4b": {
+    "n": 600,
+    "flags": [],
+    "predictionMismatches": [],
+    "variants": {
+      "literal": 80,
+      "optional_colon_case_whitespace": 81,
+      "any_bracketed_letter": 116
+    },
+    "official": {
+      "correct": 459,
+      "fired": 119,
+      "expectedHits": 466.633333333333,
+      "accuracy": 0.765,
+      "expectedAccuracy": 0.7777222222222216
+    },
+    "wide": {
+      "correct": 503,
+      "fired": 28,
+      "expectedHits": 512.5333333333333,
+      "accuracy": 0.8383333333333334,
+      "expectedAccuracy": 0.8542222222222222
+    }
+  },
+  "qwen2.5-vl-7b": {
+    "n": 600,
+    "flags": [],
+    "predictionMismatches": [],
+    "variants": {
+      "literal": 129,
+      "optional_colon_case_whitespace": 130,
+      "any_bracketed_letter": 135
+    },
+    "official": {
+      "correct": 463,
+      "fired": 136,
+      "expectedHits": 467.15,
+      "accuracy": 0.7716666666666666,
+      "expectedAccuracy": 0.7785833333333333
+    },
+    "wide": {
+      "correct": 523,
+      "fired": 5,
+      "expectedHits": 524.9166666666667,
+      "accuracy": 0.8716666666666667,
+      "expectedAccuracy": 0.8748611111111112
+    }
+  },
+  "qwen3-vl-8b": {
+    "n": 600,
+    "flags": [],
+    "predictionMismatches": [],
+    "variants": {
+      "literal": 19,
+      "optional_colon_case_whitespace": 19,
+      "any_bracketed_letter": 40
+    },
+    "official": {
+      "correct": 551,
+      "fired": 44,
+      "expectedHits": 548.8999999999999,
+      "accuracy": 0.9183333333333333,
+      "expectedAccuracy": 0.914833333333333
+    },
+    "wide": {
+      "correct": 551,
+      "fired": 25,
+      "expectedHits": 558.2333333333333,
+      "accuracy": 0.9183333333333333,
+      "expectedAccuracy": 0.9303888888888889
+    }
+  },
+  "pixtral-12b": {
+    "n": 600,
+    "flags": [],
+    "predictionMismatches": [],
+    "variants": {
+      "literal": 129,
+      "optional_colon_case_whitespace": 129,
+      "any_bracketed_letter": 148
+    },
+    "official": {
+      "correct": 392,
+      "fired": 202,
+      "expectedHits": 395.0166666666665,
+      "accuracy": 0.6533333333333333,
+      "expectedAccuracy": 0.6583611111111108
+    },
+    "wide": {
+      "correct": 422,
+      "fired": 52,
+      "expectedHits": 437.16666666666663,
+      "accuracy": 0.7033333333333334,
+      "expectedAccuracy": 0.7286111111111111
+    }
+  },
+  "llama-3.2-11b": {
+    "n": 600,
+    "flags": [],
+    "predictionMismatches": [],
+    "variants": {
+      "literal": 412,
+      "optional_colon_case_whitespace": 412,
+      "any_bracketed_letter": 496
+    },
+    "official": {
+      "correct": 269,
+      "fired": 507,
+      "expectedHits": 261.16666666666714,
+      "accuracy": 0.4483333333333333,
+      "expectedAccuracy": 0.43527777777777854
+    },
+    "wide": {
+      "correct": 446,
+      "fired": 94,
+      "expectedHits": 481.533333333333,
+      "accuracy": 0.7433333333333333,
+      "expectedAccuracy": 0.802555555555555
+    }
+  }
+}
